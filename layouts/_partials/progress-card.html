@@ -1,0 +1,9 @@
+{{ $area := .Params.area }}
+<article class="progress-card">
+  <time class="progress-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
+  <div class="progress-body">
+    {{ with site.GetPage (printf "research/%s" $area) }}<a class="pill pill-link" href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
+    <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+    {{ with .Params.brief }}<p>{{ . }}</p>{{ end }}
+  </div>
+</article>

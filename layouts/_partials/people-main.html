@@ -1,0 +1,23 @@
+{{ $groups := slice "pi" "faculty" "postdoc" "phd" "master" "alumni" }}
+<header class="page-head">
+  <div class="wrap">
+    <p class="eyebrow">{{ i18n "eyebrow_people" }}</p>
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.lead }}<p class="lead">{{ . }}</p>{{ end }}
+  </div>
+</header>
+<div class="wrap section-body">
+  {{ with .Content }}<div class="prose section-intro">{{ . }}</div>{{ end }}
+  {{ range $g := $groups }}
+    {{ $visible := slice }}
+    {{ range where hugo.Data.people "group" $g }}
+      {{ if or (not .sample) (site.Params.preview) }}{{ $visible = $visible | append . }}{{ end }}
+    {{ end }}
+    {{ with $visible }}
+    <section class="people-group">
+      <h2 class="group-title">{{ i18n (printf "group_%s" $g) }} <span class="count">{{ len . }}</span></h2>
+      <div class="people-grid">{{ range . }}{{ partial "person-card.html" . }}{{ end }}</div>
+    </section>
+    {{ end }}
+  {{ end }}
+</div>

@@ -1,0 +1,28 @@
+{{ $sec := .Section }}
+<header class="page-head">
+  <div class="wrap">
+    <p class="eyebrow">{{ i18n (printf "eyebrow_%s" $sec) }}</p>
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.lead }}<p class="lead">{{ . }}</p>{{ end }}
+  </div>
+</header>
+<div class="wrap section-body">
+  {{ with .Content }}<div class="prose section-intro">{{ . }}</div>{{ end }}
+  {{ if eq $sec "research" }}
+    <div class="card-grid card-grid-research">
+      {{ range .Pages.ByWeight }}{{ partial "research-card.html" . }}{{ end }}
+    </div>
+  {{ else if eq $sec "progress" }}
+    {{ $items := slice }}
+    {{ range .Pages.ByDate.Reverse }}
+      {{ if or (not .Params.sample) (site.Params.preview) }}{{ $items = $items | append . }}{{ end }}
+    {{ end }}
+    {{ if $items }}
+      <div class="progress-list">
+        {{ range $items }}{{ partial "progress-card.html" . }}{{ end }}
+      </div>
+    {{ else }}
+      <p class="empty-state">{{ i18n "progress_empty" }}</p>
+    {{ end }}
+  {{ end }}
+</div>

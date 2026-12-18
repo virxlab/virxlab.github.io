@@ -1,0 +1,22 @@
+{{ $lang := site.Language.Lang }}
+{{ $name := index .name $lang | default (index .name "en") }}
+<article class="person-card group-{{ .group }}">
+  {{ with .photo }}
+    <img class="avatar avatar-photo" src="{{ . | relURL }}" alt="{{ $name }}">
+  {{ else }}
+    <div class="avatar" aria-hidden="true">{{ .initials }}</div>
+  {{ end }}
+  <div class="person-info">
+    <h3>{{ $name }}</h3>
+    {{ with index .role $lang }}<p class="role">{{ . }}</p>{{ end }}
+    {{ with .interests }}{{ with index . $lang }}<p class="interests">{{ . }}</p>{{ end }}{{ end }}
+    {{ if or .email .links }}
+    <div class="person-foot">
+      {{ with .email }}<a href="mailto:{{ . }}">{{ . }}</a>{{ end }}
+      {{ with .links }}
+        {{ range $k, $v := . }}<a href="{{ $v }}" target="_blank" rel="noopener">{{ $k | title }}</a>{{ end }}
+      {{ end }}
+    </div>
+    {{ end }}
+  </div>
+</article>

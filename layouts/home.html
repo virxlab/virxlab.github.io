@@ -1,0 +1,98 @@
+{{ define "main" }}
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">{{ i18n "hero_eyebrow" }}</p>
+      <h1>{{ site.Params.labName }}</h1>
+      <p class="lead">{{ site.Params.tagline }}</p>
+      <div class="hero-actions">
+        {{ with site.GetPage "research" }}<a class="btn btn-primary" href="{{ .RelPermalink }}">{{ i18n "hero_cta_research" }}</a>{{ end }}
+        {{ with site.GetPage "people" }}<a class="btn btn-ghost" href="{{ .RelPermalink }}">{{ i18n "hero_cta_people" }}</a>{{ end }}
+      </div>
+    </div>
+    <div class="hero-art">{{ partial "hero-art.html" . }}</div>
+  </div>
+</section>
+
+{{ with site.GetPage "research" }}
+{{ $list := .Pages.ByWeight }}
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">{{ i18n "home_research_kicker" }}</p>
+        <h2>{{ i18n "home_research_title" }}</h2>
+      </div>
+      <a class="text-link" href="{{ .RelPermalink }}">{{ i18n "home_research_more" }} <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="card-grid">
+      {{ range first 4 $list }}{{ partial "research-card.html" . }}{{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}
+
+{{ $pubs := where hugo.Data.publications "selected" true }}
+{{ if $pubs }}
+{{ $pubs = sort $pubs "year" "desc" }}
+<section class="section section-alt">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">{{ i18n "home_pubs_kicker" }}</p>
+        <h2>{{ i18n "home_pubs_title" }}</h2>
+      </div>
+      {{ with site.GetPage "publications" }}<a class="text-link" href="{{ .RelPermalink }}">{{ i18n "home_pubs_more" }} <span aria-hidden="true">→</span></a>{{ end }}
+    </div>
+    <div class="pub-list">{{ range first 3 $pubs }}{{ partial "pub-item.html" . }}{{ end }}</div>
+  </div>
+</section>
+{{ end }}
+
+{{ with site.GetPage "progress" }}
+{{ $items := slice }}
+{{ range .Pages.ByDate.Reverse }}
+  {{ if or (not .Params.sample) (site.Params.preview) }}{{ $items = $items | append . }}{{ end }}
+{{ end }}
+{{ if $items }}
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">{{ i18n "home_progress_kicker" }}</p>
+        <h2>{{ i18n "home_progress_title" }}</h2>
+      </div>
+      <a class="text-link" href="{{ .RelPermalink }}">{{ i18n "home_progress_more" }} <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="progress-list">{{ range first 2 $items }}{{ partial "progress-card.html" . }}{{ end }}</div>
+  </div>
+</section>
+{{ end }}
+{{ end }}
+
+{{ $science := partial "science-items.html" . }}
+{{ if $science }}
+<section class="section section-alt">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">{{ i18n "home_science_kicker" }}</p>
+        <h2>{{ i18n "home_science_title" }}</h2>
+      </div>
+      {{ with site.GetPage "science" }}<a class="text-link" href="{{ .RelPermalink }}">{{ i18n "home_science_more" }} <span aria-hidden="true">→</span></a>{{ end }}
+    </div>
+    <div class="science-grid">{{ range first 2 $science }}{{ partial "science-card.html" . }}{{ end }}</div>
+  </div>
+</section>
+{{ end }}
+
+<section class="cta-band">
+  <div class="wrap cta-inner">
+    <div>
+      <h2>{{ i18n "home_contact_title" }}</h2>
+      <p>{{ i18n "home_contact_text" }}</p>
+    </div>
+    <a class="btn btn-light" href="mailto:{{ site.Params.email }}">{{ i18n "home_contact_cta" }}</a>
+  </div>
+</section>
+{{ end }}

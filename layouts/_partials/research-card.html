@@ -1,0 +1,6 @@
+<article class="research-card">
+  <span class="research-num">{{ printf "%02d" .Weight }}</span>
+  <h3><a class="stretched-link" href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+  <p>{{ .Params.brief }}</p>
+  <span class="card-arrow" aria-hidden="true">→</span>
+</article>

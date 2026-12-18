@@ -1,0 +1,23 @@
+{{ $pubs := sort hugo.Data.publications "year" "desc" }}
+<header class="page-head">
+  <div class="wrap">
+    <p class="eyebrow">{{ i18n "eyebrow_publications" }}</p>
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.lead }}<p class="lead">{{ . }}</p>{{ end }}
+  </div>
+</header>
+<div class="wrap section-body">
+  {{ with .Content }}<div class="prose section-intro">{{ . }}</div>{{ end }}
+  <div class="filter-bar" role="group" aria-label="{{ i18n "filter_label" }}">
+    <button class="chip is-active" type="button" data-filter="all">{{ i18n "filter_all" }}</button>
+    {{ with site.GetPage "research" }}{{ range .Pages.ByWeight }}<button class="chip" type="button" data-filter="{{ .Params.area }}">{{ .Title }}</button>{{ end }}{{ end }}
+  </div>
+  {{ $years := slice }}
+  {{ range $pubs }}{{ $years = $years | append .year }}{{ end }}
+  {{ range $y := uniq $years }}
+    <section class="pub-year">
+      <h2>{{ $y }}</h2>
+      {{ range where $pubs "year" $y }}{{ partial "pub-item.html" . }}{{ end }}
+    </section>
+  {{ end }}
+</div>

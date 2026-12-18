@@ -1,0 +1,135 @@
+skip_to_content = "Skip to content"
+
+[nav_research]
+other = "Research"
+[nav_progress]
+other = "Progress"
+[nav_people]
+other = "People"
+[nav_publications]
+other = "Publications"
+[nav_science]
+other = "Science"
+[nav_contact]
+other = "Contact"
+
+[hero_eyebrow]
+other = "Virome & Molecular Diagnostics"
+[hero_cta_research]
+other = "Explore research"
+[hero_cta_people]
+other = "Meet the lab"
+
+[home_research_kicker]
+other = "What we do"
+[home_research_title]
+other = "Research directions"
+[home_research_more]
+other = "All directions"
+
+[home_pubs_kicker]
+other = "Selected work"
+[home_pubs_title]
+other = "Selected publications"
+[home_pubs_more]
+other = "All publications"
+
+[home_progress_kicker]
+other = "Latest"
+[home_progress_title]
+other = "Research progress"
+[home_progress_more]
+other = "All updates"
+
+[home_science_kicker]
+other = "For everyone"
+[home_science_title]
+other = "Science, explained"
+[home_science_more]
+other = "All popular science"
+
+[home_contact_title]
+other = "Work with us"
+[home_contact_text]
+other = "We welcome questions from prospective students, and collaborations with labs and clinicians."
+[home_contact_cta]
+other = "Get in touch"
+
+[eyebrow_research]
+other = "Research"
+[eyebrow_progress]
+other = "Progress"
+[eyebrow_people]
+other = "People"
+[eyebrow_publications]
+other = "Publications"
+[eyebrow_science]
+other = "Popular science"
+[eyebrow_contact]
+other = "Contact"
+
+[badge_selected]
+other = "Selected"
+[filter_label]
+other = "Filter publications by direction"
+[filter_all]
+other = "All"
+[bibtex]
+other = "BibTeX"
+[link_pdf]
+other = "PDF"
+[link_doi]
+other = "DOI"
+[link_arxiv]
+other = "arXiv"
+[link_code]
+other = "Code"
+[link_article]
+other = "Article"
+
+[group_pi]
+other = "Principal Investigator"
+[group_faculty]
+other = "Faculty"
+[group_postdoc]
+other = "Postdoctoral researchers"
+[group_phd]
+other = "PhD students"
+[group_master]
+other = "Master's students"
+[group_alumni]
+other = "Alumni"
+
+[science_read]
+other = "Read on WeChat"
+[science_note]
+other = "These posts first appeared on our WeChat official account and are collected here."
+[science_empty]
+other = "Popular science articles are being moved here — check back soon."
+[progress_empty]
+other = "Research updates are being prepared — check back soon."
+
+[contact_email]
+other = "Email"
+[contact_github]
+other = "GitHub"
+[contact_address]
+other = "Address"
+[contact_wechat]
+other = "WeChat"
+[contact_wechat_tbd]
+other = "QR code to be added"
+
+[back_research]
+other = "All research"
+[back_progress]
+other = "All updates"
+[related_publications]
+other = "Related publications"
+
+[footer_explore]
+other = "Explore"
+[footer_contact]
+other = "Contact"
+[footer_note]
+other = "Built with Hugo · Hosted on GitHub Pages"

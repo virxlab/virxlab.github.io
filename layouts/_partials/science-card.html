@@ -1,0 +1,10 @@
+{{ $lang := site.Language.Lang }}
+<article class="science-card">
+  <div class="science-meta">
+    <span class="pill">{{ index .tag $lang }}</span>
+    <time datetime="{{ .date }}">{{ .date }}</time>
+  </div>
+  <h3>{{ index .title $lang }}</h3>
+  <p>{{ index .summary $lang }}</p>
+  <a class="science-link" href="{{ .url }}" target="_blank" rel="noopener">{{ i18n "science_read" }} <span aria-hidden="true">↗</span></a>
+</article>

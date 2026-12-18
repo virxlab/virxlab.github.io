@@ -1,0 +1,19 @@
+{{ $items := partial "science-items.html" . }}
+<header class="page-head">
+  <div class="wrap">
+    <p class="eyebrow">{{ i18n "eyebrow_science" }}</p>
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.lead }}<p class="lead">{{ . }}</p>{{ end }}
+  </div>
+</header>
+<div class="wrap section-body">
+  {{ with .Content }}<div class="prose section-intro">{{ . }}</div>{{ end }}
+  {{ if $items }}
+    <div class="science-grid science-grid-all">
+      {{ range $items }}{{ partial "science-card.html" . }}{{ end }}
+    </div>
+    <p class="note">{{ i18n "science_note" }}</p>
+  {{ else }}
+    <p class="empty-state">{{ i18n "science_empty" }}</p>
+  {{ end }}
+</div>

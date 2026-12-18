@@ -1,0 +1,28 @@
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <div class="footer-brand"><span class="brand-mark brand-mark-sm" aria-hidden="true">Vx</span> {{ site.Params.labShort }}</div>
+      <p class="footer-about">{{ site.Params.labName }}<br>{{ site.Params.tagline }}</p>
+    </div>
+    <div>
+      <h3>{{ i18n "footer_explore" }}</h3>
+      <ul>
+        {{ range $name := slice "research" "progress" "people" "publications" "science" "contact" }}
+          {{ with site.GetPage $name }}<li><a href="{{ .RelPermalink }}">{{ i18n (printf "nav_%s" $name) }}</a></li>{{ end }}
+        {{ end }}
+      </ul>
+    </div>
+    <div>
+      <h3>{{ i18n "footer_contact" }}</h3>
+      <ul>
+        <li><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></li>
+        <li><a href="{{ site.Params.github }}" target="_blank" rel="noopener">GitHub</a></li>
+        <li>{{ site.Params.wechatName }}</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© {{ now.Year }} {{ site.Params.labShort }} · {{ site.Params.labName }}</span>
+    <span>virxlab.org · {{ i18n "footer_note" }}</span>
+  </div>
+</footer>

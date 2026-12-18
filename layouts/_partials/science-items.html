@@ -1,0 +1,5 @@
+{{ $items := slice }}
+{{ range hugo.Data.science }}
+  {{ if or (not .sample) (site.Params.preview) }}{{ $items = $items | append . }}{{ end }}
+{{ end }}
+{{ return $items }}

@@ -1,0 +1,55 @@
+# 公众号科普文章：每篇文章一条；url 填公众号文章链接，二维码图片放 static/images/wechat/。
+# 目前 4 条是示例（sample: true）：只在预览模式显示，上线后自动隐藏；
+# 填真实文章时把 sample: true 那行删掉，再改标题、摘要、日期和链接。
+
+- sample: true
+  date: "2026-11-28"
+  title:
+    zh: "病毒组是什么？一文读懂人体里的病毒世界"
+    en: "What is the virome? A short guide to the viruses inside us"
+  summary:
+    zh: "从肠道到呼吸道，病毒组测序能告诉我们什么？这篇科普梳理了病毒组的基本概念、常见研究方法和几个有意思的发现。"
+    en: "From gut to respiratory tract: what can virome sequencing tell us? A plain-language tour of the basic concepts, common methods, and a few surprising findings."
+  tag:
+    zh: "病毒组"
+    en: "Virome"
+  url: "https://mp.weixin.qq.com/"
+
+- sample: true
+  date: "2026-11-12"
+  title:
+    zh: "PCR、等温扩增与 CRISPR：病原检测三兄弟怎么选？"
+    en: "PCR, isothermal amplification and CRISPR: choosing a pathogen test"
+  summary:
+    zh: "同样是检测病毒核酸，不同技术各有擅长的场景。这篇文章用一张表说清它们的原理、速度和适用条件。"
+    en: "Different nucleic-acid tests suit different settings. A single table explains how they work, how fast they are, and when to use each."
+  tag:
+    zh: "分子诊断"
+    en: "Diagnostics"
+  url: "https://mp.weixin.qq.com/"
+
+- sample: true
+  date: "2026-10-30"
+  title:
+    zh: "噬菌体：被忽视的微生物组成员"
+    en: "Bacteriophages: the overlooked members of the microbiome"
+  summary:
+    zh: "它们数量最多、研究最少。噬菌体如何影响菌群结构，又怎样被用于对抗耐药菌？"
+    en: "The most abundant and least studied members of the microbiome: how phages shape microbial communities and how they are being explored against drug-resistant bacteria."
+  tag:
+    zh: "噬菌体"
+    en: "Phages"
+  url: "https://mp.weixin.qq.com/"
+
+- sample: true
+  date: "2026-10-16"
+  title:
+    zh: "宏基因组测序报告怎么看？给普通人的五个要点"
+    en: "How to read a metagenomic sequencing report: five points for non-specialists"
+  summary:
+    zh: "拿到一份病原宏基因组报告，哪些数字值得关注、哪些结论需要谨慎？"
+    en: "When you receive a clinical metagenomics report, which numbers matter and which conclusions deserve caution?"
+  tag:
+    zh: "测序"
+    en: "Sequencing"
+  url: "https://mp.weixin.qq.com/"

@@ -1,0 +1,9 @@
+{{ define "main" }}
+  {{ $sec := .Section }}
+  {{ if eq $sec "people" }}{{ partial "people-main.html" . }}
+  {{ else if eq $sec "publications" }}{{ partial "publications-main.html" . }}
+  {{ else if eq $sec "science" }}{{ partial "science-main.html" . }}
+  {{ else if eq $sec "contact" }}{{ partial "contact-main.html" . }}
+  {{ else }}{{ partial "generic-section.html" . }}
+  {{ end }}
+{{ end }}

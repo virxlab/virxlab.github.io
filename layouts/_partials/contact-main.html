@@ -1,0 +1,29 @@
+<header class="page-head">
+  <div class="wrap">
+    <p class="eyebrow">{{ i18n "eyebrow_contact" }}</p>
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.lead }}<p class="lead">{{ . }}</p>{{ end }}
+  </div>
+</header>
+<div class="wrap section-body">
+  {{ with .Content }}<div class="prose section-intro">{{ . }}</div>{{ end }}
+  <div class="contact-grid">
+    <div class="contact-card">
+      <p class="contact-label">{{ i18n "contact_email" }}</p>
+      <p class="contact-value"><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></p>
+    </div>
+    <div class="contact-card">
+      <p class="contact-label">{{ i18n "contact_address" }}</p>
+      <p class="contact-value">{{ site.Params.address }}</p>
+    </div>
+    <div class="contact-card">
+      <p class="contact-label">{{ i18n "contact_github" }}</p>
+      <p class="contact-value"><a href="{{ site.Params.github }}" target="_blank" rel="noopener">github.com/virxlab</a></p>
+    </div>
+    <div class="contact-card">
+      <p class="contact-label">{{ i18n "contact_wechat" }}</p>
+      <p class="contact-value">{{ site.Params.wechatName }}</p>
+      <p class="contact-hint">{{ i18n "contact_wechat_tbd" }}</p>
+    </div>
+  </div>
+</div>

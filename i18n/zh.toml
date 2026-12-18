@@ -1,0 +1,135 @@
+skip_to_content = "跳到正文"
+
+[nav_research]
+other = "研究方向"
+[nav_progress]
+other = "研究进展"
+[nav_people]
+other = "成员"
+[nav_publications]
+other = "论文"
+[nav_science]
+other = "科普"
+[nav_contact]
+other = "联系"
+
+[hero_eyebrow]
+other = "病毒组 · 分子诊断"
+[hero_cta_research]
+other = "查看研究方向"
+[hero_cta_people]
+other = "认识实验室成员"
+
+[home_research_kicker]
+other = "我们做什么"
+[home_research_title]
+other = "研究方向"
+[home_research_more]
+other = "全部方向"
+
+[home_pubs_kicker]
+other = "代表工作"
+[home_pubs_title]
+other = "精选论文"
+[home_pubs_more]
+other = "全部论文"
+
+[home_progress_kicker]
+other = "最新"
+[home_progress_title]
+other = "研究进展"
+[home_progress_more]
+other = "全部进展"
+
+[home_science_kicker]
+other = "写给每个人"
+[home_science_title]
+other = "科普时间"
+[home_science_more]
+other = "全部科普"
+
+[home_contact_title]
+other = "欢迎交流与合作"
+[home_contact_text]
+other = "欢迎对研究方向感兴趣的同学来信咨询，也期待与实验室和临床同行合作。"
+[home_contact_cta]
+other = "联系我们"
+
+[eyebrow_research]
+other = "研究方向"
+[eyebrow_progress]
+other = "研究进展"
+[eyebrow_people]
+other = "实验室成员"
+[eyebrow_publications]
+other = "论文成果"
+[eyebrow_science]
+other = "公众号科普"
+[eyebrow_contact]
+other = "联系我们"
+
+[badge_selected]
+other = "精选"
+[filter_label]
+other = "按研究方向筛选论文"
+[filter_all]
+other = "全部"
+[bibtex]
+other = "BibTeX"
+[link_pdf]
+other = "PDF"
+[link_doi]
+other = "DOI"
+[link_arxiv]
+other = "arXiv"
+[link_code]
+other = "代码"
+[link_article]
+other = "原文"
+
+[group_pi]
+other = "课题组负责人"
+[group_faculty]
+other = "课题组教师"
+[group_postdoc]
+other = "博士后"
+[group_phd]
+other = "博士研究生"
+[group_master]
+other = "硕士研究生"
+[group_alumni]
+other = "已毕业成员"
+
+[science_read]
+other = "阅读公众号原文"
+[science_note]
+other = "以下内容首发于实验室微信公众号，并在本站整理归档。"
+[science_empty]
+other = "科普文章正在整理中，敬请期待。"
+[progress_empty]
+other = "研究进展正在整理中，敬请期待。"
+
+[contact_email]
+other = "邮箱"
+[contact_github]
+other = "GitHub"
+[contact_address]
+other = "地址"
+[contact_wechat]
+other = "微信公众号"
+[contact_wechat_tbd]
+other = "二维码待上传"
+
+[back_research]
+other = "全部研究方向"
+[back_progress]
+other = "全部研究进展"
+[related_publications]
+other = "相关论文"
+
+[footer_explore]
+other = "快速导航"
+[footer_contact]
+other = "联系方式"
+[footer_note]
+other = "基于 Hugo 构建 · 托管于 GitHub Pages"

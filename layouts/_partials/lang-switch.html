@@ -1,0 +1,7 @@
+{{ $page := . }}
+{{ $current := site.Language.Lang }}
+{{ range $page.AllTranslations }}
+  {{ if ne .Lang $current }}
+    <a class="lang-link" href="{{ .RelPermalink }}" hreflang="{{ .Lang }}" lang="{{ .Lang }}">{{ .Site.Language.Label | default .Lang }}</a>
+  {{ end }}
+{{ end }}

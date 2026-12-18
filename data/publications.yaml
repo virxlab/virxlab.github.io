@@ -1,0 +1,34 @@
+# 论文数据（按年份从新到旧排列）
+# 字段说明：
+#   selected: true 的论文会出现在首页「精选论文」
+#   tags: 与研究方向文件夹名对应（content/*/research/<tag>.md）
+#   authors: 可用 <b></b> 标记实验室成员，用 * 标记通讯作者（拿到作者列表后补）
+#   链接字段（doi / pdf / arxiv / code / html）与 bibtex：没有就整行删掉或留空
+#   venue: 期刊名；year: 年份（数字）
+
+- title: "Investigating the human anellome across the lifespan reveals sex-specific biphasic trajectories"
+  venue: "npj Aging"
+  year: 2026
+  type: journal
+  tags: [virome-discovery, virome-informatics]
+  selected: true
+
+- title: "Large expansion of plasma commensal viruses is associated with SIV pathogenesis in Macaca leonina"
+  venue: "Science Advances"
+  year: 2024
+  type: journal
+  tags: [virome-discovery]
+  selected: true
+
+- title: "Novel circovirus in blood from intravenous drug users, Yunnan, China"
+  venue: "Emerging Infectious Diseases"
+  year: 2023
+  type: journal
+  tags: [virome-discovery, molecular-diagnostics]
+
+- title: "Altered respiratory virome and serum cytokine profile associated with recurrent respiratory tract infections in children"
+  venue: "Nature Communications"
+  year: 2019
+  type: journal
+  tags: [virome-discovery]
+  selected: true

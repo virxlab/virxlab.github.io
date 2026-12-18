@@ -1,0 +1,42 @@
+{{ define "main" }}
+{{ $sec := .Section }}
+<article class="single">
+  <header class="page-head">
+    <div class="wrap">
+      {{ if eq $sec "research" }}
+        {{ with site.GetPage "research" }}<a class="back-link" href="{{ .RelPermalink }}">← {{ i18n "back_research" }}</a>{{ end }}
+      {{ else if eq $sec "progress" }}
+        {{ with site.GetPage "progress" }}<a class="back-link" href="{{ .RelPermalink }}">← {{ i18n "back_progress" }}</a>{{ end }}
+      {{ end }}
+      <p class="eyebrow">
+        {{ if eq $sec "progress" }}
+          <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
+        {{ else }}
+          {{ i18n (printf "eyebrow_%s" $sec) }}
+        {{ end }}
+      </p>
+      <h1>{{ .Title }}</h1>
+      {{ with .Params.brief }}<p class="lead">{{ . }}</p>{{ end }}
+    </div>
+  </header>
+  <div class="wrap single-body">
+    <div class="prose">{{ .Content }}</div>
+    {{ if eq $sec "research" }}
+      {{ $area := .Params.area }}
+      {{ $rel := where hugo.Data.publications "tags" "intersect" (slice $area) }}
+      {{ with $rel }}
+        <section class="related">
+          <h2 class="related-title">{{ i18n "related_publications" }}</h2>
+          <div class="pub-list">{{ range . }}{{ partial "pub-item.html" . }}{{ end }}</div>
+        </section>
+      {{ end }}
+    {{ end }}
+    {{ if eq $sec "progress" }}
+      {{ $area := .Params.area }}
+      {{ with site.GetPage (printf "research/%s" $area) }}
+        <p class="single-area"><a href="{{ .RelPermalink }}">{{ .Title }} <span aria-hidden="true">→</span></a></p>
+      {{ end }}
+    {{ end }}
+  </div>
+</article>
+{{ end }}

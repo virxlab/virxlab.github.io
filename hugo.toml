@@ -12,10 +12,11 @@ disableKinds = ["taxonomy", "term", "rss"]
   preview = true
   labShort = "VirX Lab"
   labName = "Virome and Molecular Diagnostics Laboratory"
+  affiliation = "Shanghai Public Health Clinical Center, Fudan University"
   email = "contact@virxlab.org"
   github = "https://github.com/virxlab"
   wechatName = "VirX Lab"
-  address = "School / Department, University, City, China"
+  address = "Shanghai Public Health Clinical Center, Fudan University, Shanghai, China"
 
 [languages.en]
   contentDir = "content/en"
@@ -25,10 +26,11 @@ disableKinds = ["taxonomy", "term", "rss"]
   title = "VirX Lab · Virome and Molecular Diagnostics"
   [languages.en.params]
     labName = "Virome and Molecular Diagnostics Laboratory"
+    affiliation = "Shanghai Public Health Clinical Center, Fudan University"
     tagline = "We read the viral world — from metagenomic discovery to molecular diagnostics."
-    description = "VirX Lab works on virome metagenomics, phage biology, and molecular diagnostics for infectious disease."
+    description = "VirX Lab works on the transmission and evolution of important human viruses, disease virome and the human microbiome, and molecular diagnostics."
     previewText = "Preview build · sample content and placeholders — to be replaced before launch."
-    address = "School / Department, University, City, China"
+    address = "Shanghai Public Health Clinical Center, Fudan University, Shanghai, China"
     wechatName = "VirX Lab official account"
 
 [languages.zh]
@@ -39,8 +41,9 @@ disableKinds = ["taxonomy", "term", "rss"]
   title = "病毒组和分子诊断实验室 · VirX Lab"
   [languages.zh.params]
     labName = "病毒组和分子诊断实验室"
+    affiliation = "复旦大学附属上海市公共卫生临床中心"
     tagline = "从病毒组学发现到分子诊断，读懂病毒与感染。"
-    description = "VirX Lab（病毒组和分子诊断实验室）聚焦病毒组学、噬菌体生物学与分子诊断。"
+    description = "VirX Lab（病毒组和分子诊断实验室）聚焦重要人类病毒的传播与进化、疾病病毒组及人体微生态、分子诊断技术研发。"
     previewText = "预览版 · 页面文字与数据为占位，正式上线前替换。"
-    address = "中国 · 城市 · 大学 · 学院（地址待补充）"
+    address = "复旦大学附属上海市公共卫生临床中心，上海"
     wechatName = "VirX Lab 微信公众号"

@@ -9,6 +9,7 @@
         {{ with site.GetPage "research" }}<a class="btn btn-primary" href="{{ .RelPermalink }}">{{ i18n "hero_cta_research" }}</a>{{ end }}
         {{ with site.GetPage "people" }}<a class="btn btn-ghost" href="{{ .RelPermalink }}">{{ i18n "hero_cta_people" }}</a>{{ end }}
       </div>
+      {{ with site.Params.affiliation }}<p class="hero-affiliation">{{ . }}</p>{{ end }}
     </div>
     <div class="hero-art">{{ partial "hero-art.html" . }}</div>
   </div>

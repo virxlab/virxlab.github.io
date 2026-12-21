@@ -1,10 +1,12 @@
 # 论文数据（由 PubMed 检索结果生成，2026-12-21）
 # 来源：作者 Chiyu Zhang + 单位 Institut Pasteur of Shanghai / Shanghai Public Health Clinical Center；
 # 共 113 条候选，按麦壳确认剔除 1 条（PMID 30309383, Eur J Med Res 2018），保留 112 条。
+# tags 于 2026-12-21 按标题关键词自动标注 + 旧 4 篇人工校正，可随时调整。
+# tags 于 2026-12-21 按标题关键词自动标注 + 旧 4 篇人工校正，可随时调整。
 #
 # 字段说明：
 #   selected: true 的论文会出现在首页「精选论文」
-#   tags: 研究方向 id（virome-discovery / phage-biology / molecular-diagnostics / virome-informatics），不填则只出现在「全部」里
+#   tags: 研究方向 id（viral-transmission-evolution / disease-virome-microbiome / molecular-diagnostics），可多个；不填则只出现在「全部」里
 #   authors: 作者列表，按 PubMed 原序；没有加粗标记
 #   pmid: PubMed 编号，页面自动生成 PubMed 链接
 #   bibtex: 展开后可复制的条目
@@ -14,6 +16,7 @@
   authors: "Lingzhi Chen, Yongjuan Zhao, Min Zhang, Zhengfang Wang, Ziyan Wang, Zhi-Gang Song, Yu-Ye Li, Zhenzhou Wan, Hai Huang, Chiyu Zhang"
   venue: "Diagn Microbiol Infect Dis"
   year: 2027
+  tags: [molecular-diagnostics]
   doi: "10.1016/j.diagmicrobio.2026.117650"
   pmid: "42721731"
   bibtex: |
@@ -33,6 +36,7 @@
   authors: "Yongjuan Zhao, Ziyan Wang, Min Zhang, Xiuli Zhao, Beibei Yan, Yingying Ma, Zhi-Gang Song, Zhenzhou Wan, Chiyu Zhang"
   venue: "Anal Chem"
   year: 2026
+  tags: [molecular-diagnostics]
   doi: "10.1021/acs.analchem.6c01601"
   pmid: "42175894"
   bibtex: |
@@ -52,6 +56,7 @@
   authors: "Rongjing Dong, Youwang Lu, Jiarui Zheng, Yayun Zhuang, Yingying Ma, Le Cao, Yanpeng Li, Yakhouba Kane, Chiyu Zhang, Yu-Ye Li"
   venue: "J Transl Med"
   year: 2026
+  tags: [disease-virome-microbiome]
   doi: "10.1186/s12967-026-07827-6"
   pmid: "41654923"
   bibtex: |
@@ -70,6 +75,7 @@
   authors: "Zhengfang Wang, Yongjuan Zhao, Yuhua Shi, Shangwen Song, Yingkui Cao, Yumeng Pan, Yang Yang, Yi-Qun Kuang, Chiyu Zhang, Yu-Ye Li"
   venue: "Microbiol Spectr"
   year: 2026
+  tags: [molecular-diagnostics]
   doi: "10.1128/spectrum.03416-25"
   pmid: "42496105"
   bibtex: |
@@ -89,6 +95,7 @@
   authors: "Xiuli Zhao, Yinling Li, Ziyan Wang, Zhenzhou Wan, Chiyu Zhang"
   venue: "Pathogens"
   year: 2026
+  tags: [viral-transmission-evolution]
   doi: "10.3390/pathogens15070706"
   pmid: "42515033"
   bibtex: |
@@ -107,6 +114,7 @@
   authors: "Ziyan Wang, Zhenzhou Wan, Yongjuan Zhao, Zhengfang Wang, Shangwen Song, Zhi-Gang Song, Yu-Ye Li, Chiyu Zhang"
   venue: "Sci Rep"
   year: 2026
+  tags: [molecular-diagnostics]
   doi: "10.1038/s41598-026-50111-2"
   pmid: "42036505"
   bibtex: |
@@ -125,6 +133,7 @@
   authors: "Le Cao, Ying-Ying Ma, Guo-Wu Zhang, Jun Li, Wen-Jing Qi, Chuan-Chuan Wu, Meng-Xiao Tian, Yao Zhang, Zhuang-Zhi Zhang, Ming-Zhi Yan, Malike Aizezi, Yan-Peng Li, Chi-Yu Zhang, Wen-Bao Zhang"
   venue: "Zool Res"
   year: 2026
+  tags: [disease-virome-microbiome]
   doi: "10.24272/j.issn.2095-8137.2025.271"
   pmid: "41566711"
   bibtex: |
@@ -144,6 +153,7 @@
   authors: "Ting Ge, Tingting Zhao, Yangming Ruan, Lin Ye, Yongmei Xiao, Fangfei Xiao, Youran Li, Xiaolu Li, Ruixue Wang, Hui Hu, Chunyan Lu, Hong Sun, Chiyu Zhang, Guangjun Yu, Ting Zhang"
   venue: "mSystems"
   year: 2026
+  tags: [disease-virome-microbiome]
   doi: "10.1128/msystems.01489-25"
   pmid: "41800893"
   bibtex: |
@@ -163,9 +173,9 @@
   authors: "Yakhouba Kane, Yingying Ma, Beibei Yan, Xiuli Zhao, Ting Ge, Yanpeng Li, Le Cao, Min Zhang, Yuanyuan Pei, Zhenzhou Wan, Ting Zhang, Chiyu Zhang"
   venue: "npj Aging"
   year: 2026
+  tags: [disease-virome-microbiome]
   doi: "10.1038/s41514-026-00412-7"
   pmid: "42323352"
-  tags: [virome-discovery, virome-informatics]
   selected: true
   bibtex: |
     @article{kane2026investigating,
@@ -183,6 +193,7 @@
   authors: "Aijuan Xu, Longxu Xie, Liping Zhong, Xiuli Zhao, Zhenzhou Wan, Jian-Hua Wang, Chiyu Zhang"
   venue: "Front Cell Infect Microbiol"
   year: 2025
+  tags: [molecular-diagnostics]
   doi: "10.3389/fcimb.2025.1727780"
   pmid: "41602116"
   bibtex: |
@@ -201,6 +212,7 @@
   authors: "Yakhouba Kane, Yingying Ma, Beibei Yan, Xiuli Zhao, Ting Ge, Yanpeng Li, Le Cao, Min Zhang, Zhenzhou Wan, Ting Zhang, Chiyu Zhang"
   venue: "Front Microbiol"
   year: 2025
+  tags: [disease-virome-microbiome]
   doi: "10.3389/fmicb.2025.1716110"
   pmid: "41623638"
   bibtex: |
@@ -219,6 +231,7 @@
   authors: "Zhengfang Wang, Xi Yang, Zhi-Ze Wang, Xiu-Feng Yu, Zhe Li, Shangwen Song, Yongjuan Zhao, Yi-Qun Kuang, Yu-Ye Li, Chiyu Zhang"
   venue: "Int J Infect Dis"
   year: 2025
+  tags: [molecular-diagnostics]
   doi: "10.1016/j.ijid.2025.107835"
   pmid: "39929318"
   bibtex: |
@@ -237,6 +250,7 @@
   authors: "Xiuli Zhao, Chuyue Lu, Ziyan Wang, Feng Qiao, Chiyu Zhang, Zhenzhou Wan"
   venue: "J Med Virol"
   year: 2025
+  tags: [molecular-diagnostics]
   doi: "10.1002/jmv.70423"
   pmid: "40432330"
   bibtex: |
@@ -256,6 +270,7 @@
   authors: "Zhenzhou Wan, Yakhouba Kane, Chiyu Zhang"
   venue: "Lancet Microbe"
   year: 2025
+  tags: [viral-transmission-evolution]
   doi: "10.1016/j.lanmic.2024.101058"
   pmid: "39826563"
   bibtex: |
@@ -275,6 +290,7 @@
   authors: "Xi Yang, Zhengfang Wang, Yuliang Qin, Chiyu Zhang, Yu-Ye Li"
   venue: "Lancet Microbe"
   year: 2025
+  tags: [molecular-diagnostics]
   doi: "10.1016/j.lanmic.2024.101014"
   pmid: "39489899"
   bibtex: |
@@ -294,6 +310,7 @@
   authors: "Yingying Ma, Min Zhang, Le Cao, Zhenyan Wang, Renfang Zhang, Yanpeng Li, Yakhouba Kane, Zhenzhou Wan, Chiyu Zhang"
   venue: "Virulence"
   year: 2025
+  tags: [viral-transmission-evolution]
   doi: "10.1080/21505594.2025.2554301"
   pmid: "40889219"
   bibtex: |
@@ -313,6 +330,7 @@
   authors: "Yingying Ma, Min Zhang, Zhenyan Wang, Le Cao, Yanpeng Li, Zhenzhou Wan, Yakhouba Kane, Gang Wang, Xin Li, Chiyu Zhang"
   venue: "Virulence"
   year: 2025
+  tags: [viral-transmission-evolution, disease-virome-microbiome]
   doi: "10.1080/21505594.2025.2467168"
   pmid: "39950859"
   bibtex: |
@@ -332,6 +350,7 @@
   authors: "Yingying Ma, Zhenzhou Wan, Min Zhang, Chiyu Zhang"
   venue: "AIDS Res Hum Retroviruses"
   year: 2024
+  tags: [viral-transmission-evolution]
   doi: "10.1089/AID.2022.0182"
   pmid: "37312534"
   bibtex: |
@@ -351,6 +370,7 @@
   authors: "Xiaoling Zhang, Yongjuan Zhao, Xiaoyi Zhu, Weimin Tian, Chiyu Zhang"
   venue: "Anal Bioanal Chem"
   year: 2024
+  tags: [molecular-diagnostics]
   doi: "10.1007/s00216-024-05197-w"
   pmid: "38358534"
   bibtex: |
@@ -370,6 +390,7 @@
   authors: "Fanlei Hu, Xin Li, Kai Liu, Yanpeng Li, Yang Xie, Chaonan Wei, Shuyan Liu, Jing Song, Ping Wang, Lianjie Shi, Chun Li, Jing Li, Liling Xu, Jimeng Xue, Xi Zheng, Mingxin Bai, Xiangyu Fang, Xu Jin, Lulu Cao, Pei Hao, Jing He, Jun Wang, Chiyu Zhang, Zhanguo Li"
   venue: "Ann Rheum Dis"
   year: 2024
+  tags: [disease-virome-microbiome]
   doi: "10.1136/ard-2024-225564"
   pmid: "39084885"
   bibtex: |
@@ -389,6 +410,7 @@
   authors: "Aijuan Xu, Min Zhang, Xin Chen, Zhenzhou Wan, Yongjuan Zhao, Jian-Hua Wang, Chiyu Zhang"
   venue: "BMC Infect Dis"
   year: 2024
+  tags: [disease-virome-microbiome, molecular-diagnostics]
   doi: "10.1186/s12879-024-10283-6"
   pmid: "39639190"
   bibtex: |
@@ -408,6 +430,7 @@
   authors: "Ziyu Liu, Liyan Cai, Man Xing, Nan Qiao, Jiaojiao Liu, Xuejun Li, Chiyu Zhang, Naijun Tang, Zhelong Xu, Yingying Guo, Renfei Lu, Dongming Zhou"
   venue: "Biosaf Health"
   year: 2024
+  tags: [viral-transmission-evolution]
   doi: "10.1016/j.bsheal.2024.04.001"
   pmid: "40078728"
   bibtex: |
@@ -427,6 +450,7 @@
   authors: "Zhenzhou Wan, Chiyu Zhang"
   venue: "Front Microbiol"
   year: 2024
+  tags: [viral-transmission-evolution]
   doi: "10.3389/fmicb.2024.1343143"
   pmid: "38450164"
   bibtex: |
@@ -445,6 +469,7 @@
   authors: "Min Zhang, Yingying Ma, Gang Wang, Zhenyan Wang, Qianying Wang, Xin Li, Feng Lin, Jianping Qiu, Daihong Chen, Yinzhong Shen, Chiyu Zhang, Hongzhou Lu"
   venue: "J Antimicrob Chemother"
   year: 2024
+  tags: [viral-transmission-evolution]
   doi: "10.1093/jac/dkad370"
   pmid: "38300833"
   bibtex: |
@@ -464,6 +489,7 @@
   authors: "Xiuli Zhao, Yi Zeng, Beibei Yan, Yanping Liu, Yueqin Qian, Aiping Zhu, Yongjuan Zhao, Xiaoling Zhang, Chiyu Zhang, Zhenzhou Wan"
   venue: "Microbiol Spectr"
   year: 2024
+  tags: [molecular-diagnostics]
   doi: "10.1128/spectrum.04133-23"
   pmid: "38376361"
   bibtex: |
@@ -483,6 +509,7 @@
   authors: "Yinling Li, Xiuli Zhao, Jiewei Chen, Zhen Pu, Chiyu Zhang, Aizhen Zhou, Zhenzhou Wan"
   venue: "Microbiol Spectr"
   year: 2024
+  tags: [molecular-diagnostics]
   doi: "10.1128/spectrum.01549-24"
   pmid: "39377580"
   bibtex: |
@@ -502,6 +529,7 @@
   authors: "Yingying Ma, Nannan Wu, Tao Zhang, Yanpeng Li, Le Cao, Peng Zhang, Zhigang Zhang, Tongyu Zhu, Chiyu Zhang"
   venue: "Microbiol Spectr"
   year: 2024
+  tags: [disease-virome-microbiome]
   doi: "10.1128/spectrum.03900-23"
   pmid: "38132570"
   bibtex: |
@@ -521,9 +549,9 @@
   authors: "Yanpeng Li, Tian-Zhang Song, Le Cao, Han-Dan Zhang, Yingying Ma, Ren-Rong Tian, Yong-Tang Zheng, Chiyu Zhang"
   venue: "Sci Adv"
   year: 2024
+  tags: [disease-virome-microbiome]
   doi: "10.1126/sciadv.adq1152"
   pmid: "39356751"
-  tags: [virome-discovery]
   selected: true
   bibtex: |
     @article{li2024large,
@@ -542,6 +570,7 @@
   authors: "Yongjuan Zhao, Zhenzhou Wan, Min Zhang, Bing Li, Xiaoling Zhang, Weimin Tian, Yu-Ye Li, Chiyu Zhang"
   venue: "Talanta"
   year: 2024
+  tags: [molecular-diagnostics]
   doi: "10.1016/j.talanta.2024.126698"
   pmid: "39142130"
   bibtex: |
@@ -560,6 +589,7 @@
   authors: "Min Zhang, Yingying Ma, Zhenyan Wang, Gang Wang, Qianying Wang, Xin Li, Feng Lin, Chiyu Zhang"
   venue: "Virulence"
   year: 2024
+  tags: [viral-transmission-evolution]
   doi: "10.1080/21505594.2024.2373105"
   pmid: "38934465"
   bibtex: |
@@ -579,6 +609,7 @@
   authors: "Xiaoling Zhang, Yongjuan Zhao, Yi Zeng, Chiyu Zhang"
   venue: "Diagnostics (Basel)"
   year: 2023
+  tags: [molecular-diagnostics]
   doi: "10.3390/diagnostics13091530"
   pmid: "37174922"
   bibtex: |
@@ -597,9 +628,9 @@
   authors: "Yanpeng Li, Peng Zhang, Mei Ye, Ren-Rong Tian, Na Li, Le Cao, Yingying Ma, Feng-Liang Liu, Yong-Tang Zheng, Chiyu Zhang"
   venue: "Emerg Infect Dis"
   year: 2023
+  tags: [disease-virome-microbiome, molecular-diagnostics]
   doi: "10.3201/eid2905.221617"
   pmid: "37081583"
-  tags: [virome-discovery, molecular-diagnostics]
   bibtex: |
     @article{li2023novel,
       title   = {Novel Circovirus in Blood from Intravenous Drug Users, Yunnan, China},
@@ -617,6 +648,7 @@
   authors: "Yongjuan Zhao, Bing Li, Zhenzhou Wan, Yi Zeng, Xiaoling Zhang, Weimin Tian, Chiyu Zhang"
   venue: "Heliyon"
   year: 2023
+  tags: [molecular-diagnostics]
   doi: "10.1016/j.heliyon.2023.e21591"
   pmid: "38106664"
   bibtex: |
@@ -636,6 +668,7 @@
   authors: "Yi Zeng, Yongjuan Zhao, Xiaonan Ren, Xiaohui Zhou, Chiyu Zhang, Zhenzhou Wan, Yi-Qun Kuang"
   venue: "J Infect"
   year: 2023
+  tags: [molecular-diagnostics]
   doi: "10.1016/j.jinf.2023.02.003"
   pmid: "36792036"
   bibtex: |
@@ -655,6 +688,7 @@
   authors: "Yingying Ma, Yanpeng Li, Yanmei Liu, Le Cao, Xiao Han, Shujun Gao, Chiyu Zhang"
   venue: "J Microbiol"
   year: 2023
+  tags: [disease-virome-microbiome]
   doi: "10.1007/s12275-023-00039-3"
   pmid: "37010797"
   bibtex: |
@@ -674,6 +708,7 @@
   authors: "Peng Zhang, Yao Zhang, Le Cao, Jun Li, Chuanchuan Wu, Mengxiao Tian, Zhuangzhi Zhang, Chiyu Zhang, Wenbao Zhang, Yanpeng Li"
   venue: "Microbiol Spectr"
   year: 2023
+  tags: [disease-virome-microbiome]
   doi: "10.1128/spectrum.00702-23"
   pmid: "37042768"
   bibtex: |
@@ -693,6 +728,7 @@
   authors: "Yongjuan Zhao, Yi Zeng, Renfei Lu, Zhiying Wang, Xiaoling Zhang, Nannan Wu, Tongyu Zhu, Yang Wang, Chiyu Zhang"
   venue: "PeerJ"
   year: 2023
+  tags: [molecular-diagnostics]
   doi: "10.7717/peerj.14943"
   pmid: "36915661"
   bibtex: |
@@ -711,6 +747,7 @@
   authors: "Yanpeng Li, Le Cao, Xiao Han, Yingying Ma, Yanmei Liu, Shujun Gao, Chiyu Zhang"
   venue: "Virol Sin"
   year: 2023
+  tags: [disease-virome-microbiome]
   doi: "10.1016/j.virs.2022.12.004"
   pmid: "36565811"
   bibtex: |
@@ -730,6 +767,7 @@
   authors: "Le Cao, Yingying Ma, Zhenzhou Wan, Bing Li, Weimin Tian, Chiyu Zhang, Yanpeng Li"
   venue: "Virus Evol"
   year: 2023
+  tags: [disease-virome-microbiome]
   doi: "10.1093/ve/vead045"
   pmid: "37674817"
   bibtex: |
@@ -749,6 +787,7 @@
   authors: "Yajuan Dong, Yongjuan Zhao, Shenwei Li, Zhenzhou Wan, Renfei Lu, Xianguang Yang, Guoying Yu, Julien Reboud, Jonathan M Cooper, Zhengan Tian, Chiyu Zhang"
   venue: "ACS Sens"
   year: 2022
+  tags: [molecular-diagnostics]
   doi: "10.1021/acssensors.1c02079"
   pmid: "35192340"
   bibtex: |
@@ -768,6 +807,7 @@
   authors: "Yi Zeng, Yun Feng, Yongjuan Zhao, Xiaoling Zhang, Lifen Yang, Juan Wang, Zihou Gao, Chiyu Zhang"
   venue: "Diagnostics (Basel)"
   year: 2022
+  tags: [molecular-diagnostics]
   doi: "10.3390/diagnostics12081925"
   pmid: "36010275"
   bibtex: |
@@ -786,6 +826,7 @@
   authors: "Jianru Qin, Jilei Lin, Xiangfei Zhang, Shuhua Yuan, Chiyu Zhang, Yong Yin"
   venue: "Front Pharmacol"
   year: 2022
+  tags: [viral-transmission-evolution]
   doi: "10.3389/fphar.2022.849545"
   pmid: "35462914"
   bibtex: |
@@ -804,6 +845,7 @@
   authors: "Min Li, Jiaojiao Liu, Renfei Lu, Yuchao Zhang, Meng Du, Man Xing, Zhenchuan Wu, Xiangyin Kong, Yufei Zhu, Xianchao Zhou, Landian Hu, Chiyu Zhang, Dongming Zhou, Xia Jin"
   venue: "J Allergy Clin Immunol"
   year: 2022
+  tags: [viral-transmission-evolution]
   doi: "10.1016/j.jaci.2022.01.005"
   pmid: "35074422"
   bibtex: |
@@ -823,6 +865,7 @@
   authors: "Zhenzhou Wan, Renfei Lu, Yongjuan Zhao, Chiyu Zhang"
   venue: "J Infect"
   year: 2022
+  tags: [molecular-diagnostics]
   doi: "10.1016/j.jinf.2022.04.044"
   pmid: "35508273"
   bibtex: |
@@ -842,6 +885,7 @@
   authors: "Zhenzhou Wan, Yulin Wang, Jiao Liang, Yueqin Cao, Renfei Lu, Chiyu Zhang"
   venue: "J Infect Dev Ctries"
   year: 2022
+  tags: [viral-transmission-evolution]
   doi: "10.3855/jidc.15898"
   pmid: "35544619"
   bibtex: |
@@ -861,6 +905,7 @@
   authors: "Jingwan Han, Yan-Heng Zhou, Yingying Ma, Guoxin Zhu, Dong Zhang, Bo Zhu, Tong Cheng, Lanfeng Wang, Jian-Hua Wang, Lin Li, Chiyu Zhang"
   venue: "Microbiol Spectr"
   year: 2022
+  tags: [viral-transmission-evolution]
   doi: "10.1128/spectrum.02545-22"
   pmid: "36214682"
   bibtex: |
@@ -880,6 +925,7 @@
   authors: "Yanpeng Li, Le Cao, Mei Ye, Rong Xu, Xin Chen, Yingying Ma, Ren-Rong Tian, Feng-Liang Liu, Peng Zhang, Yi-Qun Kuang, Yong-Tang Zheng, Chiyu Zhang"
   venue: "Microbiol Spectr"
   year: 2022
+  tags: [viral-transmission-evolution, disease-virome-microbiome]
   doi: "10.1128/spectrum.01447-22"
   pmid: "35758682"
   bibtex: |
@@ -899,6 +945,7 @@
   authors: "Xiaoling Zhang, Hanping Li, Ziwei Liu, Yongjuan Zhao, Yi Zeng, Yajuan Dong, Lin Li, Chiyu Zhang"
   venue: "Mol Cell Probes"
   year: 2022
+  tags: [molecular-diagnostics]
   doi: "10.1016/j.mcp.2022.101834"
   pmid: "35732248"
   bibtex: |
@@ -917,6 +964,7 @@
   authors: "Mei Ye, Xin Chen, Lin Duo, Jin Ma, Le Cao, Chiyu Zhang, Yong-Tang Zheng"
   venue: "Virulence"
   year: 2022
+  tags: [viral-transmission-evolution]
   doi: "10.1080/21505594.2021.2010399"
   pmid: "34951549"
   bibtex: |
@@ -936,6 +984,7 @@
   authors: "Yaqi Yu, Zhenzhou Wan, Jian-Hua Wang, Xianguang Yang, Chiyu Zhang"
   venue: "Virulence"
   year: 2022
+  tags: [viral-transmission-evolution]
   doi: "10.1080/21505594.2022.2029328"
   pmid: "35132924"
   bibtex: |
@@ -955,6 +1004,7 @@
   authors: "Peng Zhang, Le Cao, Ying-Ying Ma, Bin Su, Chi-Yu Zhang, Yan-Peng Li"
   venue: "Zool Res"
   year: 2022
+  tags: [disease-virome-microbiome]
   doi: "10.24272/j.issn.2095-8137.2022.093"
   pmid: "35975611"
   bibtex: |
@@ -974,6 +1024,7 @@
   authors: "Yingxue Li, Xin Chen, Yongjuan Zhao, Zhenzhou Wan, Yi Zeng, Yingying Ma, Lianqun Zhou, Gaolian Xu, Julien Reboud, Jonathan M Cooper, Chiyu Zhang"
   venue: "Analyst"
   year: 2021
+  tags: [molecular-diagnostics]
   doi: "10.1039/d1an00598g"
   pmid: "34323889"
   bibtex: |
@@ -993,6 +1044,7 @@
   authors: "Yingying Ma, Haixia Jiang, Zhenzhou Wan, Shenwei Li, Yingxue Li, Wei Wang, Xia Jin, Yanpeng Li, Chiyu Zhang"
   venue: "Arch Virol"
   year: 2021
+  tags: [viral-transmission-evolution]
   doi: "10.1007/s00705-021-05139-2"
   pmid: "34131849"
   bibtex: |
@@ -1012,6 +1064,7 @@
   authors: "Yu Wang, Xin Chen, Mei Ye, Wei Pang, Chiyu Zhang, Si-Dong Xiong, Yong-Tang Zheng"
   venue: "BMC Infect Dis"
   year: 2021
+  tags: [viral-transmission-evolution]
   doi: "10.1186/s12879-021-06711-6"
   pmid: "34563139"
   bibtex: |
@@ -1031,6 +1084,7 @@
   authors: "Rong Xu, Renfei Lu, Tao Zhang, Qunfu Wu, Weihua Cai, Xudong Han, Zhenzhou Wan, Xia Jin, Zhigang Zhang, Chiyu Zhang"
   venue: "Commun Biol"
   year: 2021
+  tags: [disease-virome-microbiome]
   doi: "10.1038/s42003-021-01796-w"
   pmid: "33603076"
   bibtex: |
@@ -1050,6 +1104,7 @@
   authors: "Chiyu Zhang, Donald R Forsdyke"
   venue: "Comput Biol Chem"
   year: 2021
+  tags: [viral-transmission-evolution]
   doi: "10.1016/j.compbiolchem.2021.107570"
   pmid: "34500325"
   bibtex: |
@@ -1068,6 +1123,7 @@
   authors: "Rong Xu, Pengcheng Liu, Tao Zhang, Qunfu Wu, Mei Zeng, Yingying Ma, Xia Jin, Jin Xu, Zhigang Zhang, Chiyu Zhang"
   venue: "J Genet Genomics"
   year: 2021
+  tags: [disease-virome-microbiome]
   doi: "10.1016/j.jgg.2021.05.004"
   pmid: "34238684"
   bibtex: |
@@ -1087,6 +1143,7 @@
   authors: "Zhenzhou Wan, Yongjuan Zhao, Renfei Lu, Yajuan Dong, Chiyu Zhang"
   venue: "J Med Virol"
   year: 2021
+  tags: [molecular-diagnostics]
   doi: "10.1002/jmv.27236"
   pmid: "34314057"
   bibtex: |
@@ -1106,6 +1163,7 @@
   authors: "Yajuan Dong, Xiuming Wu, Shenwei Li, Renfei Lu, Yingxue Li, Zhenzhou Wan, Jianru Qin, Guoying Yu, Xia Jin, Chiyu Zhang"
   venue: "Sci Rep"
   year: 2021
+  tags: [molecular-diagnostics]
   doi: "10.1038/s41598-020-80314-0"
   pmid: "33536475"
   bibtex: |
@@ -1125,6 +1183,7 @@
   authors: "Yingxue Li, Zhenzhou Wan, Lulu Zuo, Shenwei Li, Honglian Liu, Yingying Ma, Lianqun Zhou, Xia Jin, Yuye Li, Chiyu Zhang"
   venue: "Virol Sin"
   year: 2021
+  tags: [molecular-diagnostics]
   doi: "10.1007/s12250-021-00354-2"
   pmid: "33635517"
   bibtex: |
@@ -1144,6 +1203,7 @@
   authors: "Kai Liu, Yanpeng Li, Rong Xu, Yan Zhang, Chenli Zheng, Zhenzhou Wan, Hao Li, Zhengrong Yang, Xia Jin, Pei Hao, Jin Zhao, Chiyu Zhang"
   venue: "mSphere"
   year: 2021
+  tags: [viral-transmission-evolution, disease-virome-microbiome]
   doi: "10.1128/mSphere.00081-21"
   pmid: "33952659"
   bibtex: |
@@ -1162,6 +1222,7 @@
   authors: "Lulu Zuo, Jianru Qin, Qinggang Xu, Chiyu Zhang"
   venue: "EClinicalMedicine"
   year: 2020
+  tags: [viral-transmission-evolution]
   doi: "10.1016/j.eclinm.2020.100272"
   pmid: "32149272"
   bibtex: |
@@ -1180,6 +1241,7 @@
   authors: "Lulu Zuo, Kai Liu, Honglian Liu, Yihong Hu, Zhijie Zhang, Jianru Qin, Qinggang Xu, Ke Peng, Xia Jin, Jian-Hua Wang, Chiyu Zhang"
   venue: "EClinicalMedicine"
   year: 2020
+  tags: [viral-transmission-evolution]
   doi: "10.1016/j.eclinm.2019.100238"
   pmid: "31922125"
   bibtex: |
@@ -1198,6 +1260,7 @@
   authors: "Yingying Ma, Kai Liu, Yong Yin, Jianru Qin, Yan-Heng Zhou, Juan Yang, Shenwei Li, Leo L M Poon, Chiyu Zhang"
   venue: "Front Microbiol"
   year: 2020
+  tags: [viral-transmission-evolution]
   doi: "10.3389/fmicb.2020.00735"
   pmid: "32457705"
   bibtex: |
@@ -1216,6 +1279,7 @@
   authors: "Mei Ye, Xin Chen, Yu Wang, Yan-Heng Zhou, Wei Pang, Chiyu Zhang, Yong-Tang Zheng"
   venue: "Infect Drug Resist"
   year: 2020
+  tags: [viral-transmission-evolution]
   doi: "10.2147/IDR.S246462"
   pmid: "32368103"
   bibtex: |
@@ -1234,6 +1298,7 @@
   authors: "Renfei Lu, Xiuming Wu, Zhenzhou Wan, Yingxue Li, Xia Jin, Chiyu Zhang"
   venue: "Int J Mol Sci"
   year: 2020
+  tags: [molecular-diagnostics]
   doi: "10.3390/ijms21082826"
   pmid: "32325642"
   bibtex: |
@@ -1252,6 +1317,7 @@
   authors: "Renfei Lu, Jianru Qin, Yan Wu, Jian Wang, Shengyong Huang, Lijun Tian, Tao Zhang, Xiuming Wu, Songping Huang, Xia Jin, Chiyu Zhang"
   venue: "J Infect Dev Ctries"
   year: 2020
+  tags: [viral-transmission-evolution]
   doi: "10.3855/jidc.12678"
   pmid: "32525828"
   bibtex: |
@@ -1271,6 +1337,7 @@
   authors: "Yingying Ma, Shenwei Li, Zhenzhou Wan, Xiaohui Huang, Xia Jin, Zhengan Tian, Chiyu Zhang"
   venue: "J Travel Med"
   year: 2020
+  tags: [viral-transmission-evolution]
   doi: "10.1093/jtm/taaa195"
   pmid: "33043361"
   bibtex: |
@@ -1289,6 +1356,7 @@
   authors: "Yingxue Li, Ping Xu, Zhenzhou Wan, Hong Du, Xia Jin, Chiyu Zhang"
   venue: "Mol Biol Rep"
   year: 2020
+  tags: [molecular-diagnostics]
   doi: "10.1007/s11033-020-05789-6"
   pmid: "32888129"
   bibtex: |
@@ -1308,6 +1376,7 @@
   authors: "Renfei Lu, Xiuming Wu, Zhenzhou Wan, Yingxue Li, Lulu Zuo, Jianru Qin, Xia Jin, Chiyu Zhang"
   venue: "Virol Sin"
   year: 2020
+  tags: [molecular-diagnostics]
   doi: "10.1007/s12250-020-00218-1"
   pmid: "32239445"
   bibtex: |
@@ -1327,6 +1396,7 @@
   authors: "Xin Chen, Mei Ye, Yu Wang, Chiyu Zhang, Yong-Tang Zheng"
   venue: "Virol Sin"
   year: 2020
+  tags: [viral-transmission-evolution]
   doi: "10.1007/s12250-020-00215-4"
   pmid: "32232730"
   bibtex: |
@@ -1346,6 +1416,7 @@
   authors: "Xuemin Fu, Zhenzhou Wan, Yanpeng Li, Yihong Hu, Xia Jin, Chiyu Zhang"
   venue: "Virol Sin"
   year: 2020
+  tags: [viral-transmission-evolution]
   doi: "10.1007/s12250-019-00169-2"
   pmid: "31664644"
   bibtex: |
@@ -1365,6 +1436,7 @@
   authors: "Li Ma, Qing-An Jiang, Li Sun, Xianguang Yang, Hai Huang, Xia Jin, Chiyu Zhang, Jian-Hua Wang"
   venue: "mBio"
   year: 2020
+  tags: [viral-transmission-evolution]
   doi: "10.1128/mBio.03424-19"
   pmid: "32317327"
   bibtex: |
@@ -1383,6 +1455,7 @@
   authors: "Yingxue Li, Yi Zhou, Yingying Ma, Rong Xu, Xia Jin, Chiyu Zhang"
   venue: "Bio Protoc"
   year: 2019
+  tags: [molecular-diagnostics]
   doi: "10.21769/BioProtoc.3415"
   pmid: "33654914"
   bibtex: |
@@ -1402,6 +1475,7 @@
   authors: "Yingxue Li, Zhenzhou Wan, Yihong Hu, Yi Zhou, Qin Chen, Chiyu Zhang"
   venue: "Biotechniques"
   year: 2019
+  tags: [molecular-diagnostics]
   doi: "10.2144/btn-2018-0184"
   pmid: "31050303"
   bibtex: |
@@ -1421,6 +1495,7 @@
   authors: "Jian Wang, Yanpeng Li, Xi He, Jinmin Ma, Wenxin Hong, Fengyu Hu, Lingzhai Zhao, Qiongfang Li, Jianhui Zhang, Chiyu Zhang, Fuchun Zhang"
   venue: "Clin Infect Dis"
   year: 2019
+  tags: [disease-virome-microbiome]
   doi: "10.1093/cid/ciz072"
   pmid: "30715242"
   bibtex: |
@@ -1440,6 +1515,7 @@
   authors: "Yi Zhou, Zhenzhou Wan, Shuting Yang, Yingxue Li, Min Li, Binghui Wang, Yihong Hu, Xueshan Xia, Xia Jin, Na Yu, Chiyu Zhang"
   venue: "Front Microbiol"
   year: 2019
+  tags: [molecular-diagnostics]
   doi: "10.3389/fmicb.2019.01056"
   pmid: "31139171"
   bibtex: |
@@ -1458,6 +1534,7 @@
   authors: "Mei Ye, Xin Chen, Yu Wang, Lin Duo, Chiyu Zhang, Yong-Tang Zheng"
   venue: "Front Microbiol"
   year: 2019
+  tags: [viral-transmission-evolution]
   doi: "10.3389/fmicb.2019.00814"
   pmid: "31057519"
   bibtex: |
@@ -1476,6 +1553,7 @@
   authors: "Xuemin Fu, Lingxiang Mao, Zhenzhou Wan, Rong Xu, Yingying Ma, Li Shen, Xia Jin, Chiyu Zhang"
   venue: "Int J Infect Dis"
   year: 2019
+  tags: [viral-transmission-evolution]
   doi: "10.1016/j.ijid.2019.07.012"
   pmid: "31330324"
   bibtex: |
@@ -1494,6 +1572,7 @@
   authors: "Yihong Hu, Zhenzhou Wan, Yonglin Mu, Yi Zhou, Jia Liu, Ke Lan, Chiyu Zhang"
   venue: "J Infect Dev Ctries"
   year: 2019
+  tags: [molecular-diagnostics]
   doi: "10.3855/jidc.11549"
   pmid: "32088701"
   bibtex: |
@@ -1513,9 +1592,9 @@
   authors: "Yanpeng Li, Xuemin Fu, Jinmin Ma, Jianhui Zhang, Yihong Hu, Wei Dong, Zhenzhou Wan, Qiongfang Li, Yi-Qun Kuang, Ke Lan, Xia Jin, Jian-Hua Wang, Chiyu Zhang"
   venue: "Nat Commun"
   year: 2019
+  tags: [disease-virome-microbiome]
   doi: "10.1038/s41467-019-10294-x"
   pmid: "31123265"
-  tags: [virome-discovery]
   selected: true
   bibtex: |
     @article{li2019altered,
@@ -1534,6 +1613,7 @@
   authors: "Lingxiang Mao, Xuemin Fu, Jing Wu, Li Shen, Jiaqi Gu, Zhaohu Yuan, Jianguo Chen, Xinran Zou, Chiyu Zhang"
   venue: "Future Microbiol"
   year: 2018
+  tags: [viral-transmission-evolution]
   doi: "10.2217/fmb-2018-0063"
   pmid: "29634358"
   bibtex: |
@@ -1552,6 +1632,7 @@
   authors: "Yanpeng Li, Xilong Deng, Fengyu Hu, Jian Wang, Ying Liu, Huang Huang, Jinmin Ma, Jianhui Zhang, Fuchun Zhang, Chiyu Zhang"
   venue: "J Infect"
   year: 2018
+  tags: [disease-virome-microbiome]
   doi: "10.1016/j.jinf.2017.10.012"
   pmid: "29111306"
   bibtex: |
@@ -1571,6 +1652,7 @@
   authors: "Xin Chen, Lin Duo, Mei Ye, Chiyu Zhang, Yong-Tang Zheng"
   venue: "Virol Sin"
   year: 2018
+  tags: [viral-transmission-evolution]
   doi: "10.1007/s12250-018-0038-x"
   pmid: "29931513"
   bibtex: |
@@ -1590,6 +1672,7 @@
   authors: "Xin Chen, Yan-Heng Zhou, Mei Ye, Yu Wang, Lin Duo, Wei Pang, Chiyu Zhang, Yong-Tang Zheng"
   venue: "Virulence"
   year: 2018
+  tags: [viral-transmission-evolution]
   doi: "10.1080/21505594.2018.1496777"
   pmid: "30001176"
   bibtex: |
@@ -1609,6 +1692,7 @@
   authors: "Xin Chen, Mei Ye, Wei Pang, Davey M Smith, Chiyu Zhang, Yong-Tang Zheng"
   venue: "AIDS Res Hum Retroviruses"
   year: 2017
+  tags: [viral-transmission-evolution]
   doi: "10.1089/AID.2016.0169"
   pmid: "27392826"
   bibtex: |
@@ -1628,6 +1712,7 @@
   authors: "Yihong Hu, Zhenzhou Wan, Yan-Heng Zhou, Davey Smith, Yong-Tang Zheng, Chiyu Zhang"
   venue: "AIDS Res Hum Retroviruses"
   year: 2017
+  tags: [viral-transmission-evolution]
   doi: "10.1089/AID.2016.0252"
   pmid: "27762598"
   bibtex: |
@@ -1647,6 +1732,7 @@
   authors: "Wen-Dong Kuang, Yan-Heng Zhou, Ping Zhong, Chiyu Zhang, Jian-Hua Wang"
   venue: "J Med Virol"
   year: 2017
+  tags: [viral-transmission-evolution]
   doi: "10.1002/jmv.24851"
   pmid: "28500742"
   bibtex: |
@@ -1666,6 +1752,7 @@
   authors: "Mengling Zhang, Kyle Liu, Yihong Hu, Yi Lin, Yang Li, Ping Zhong, Xia Jin, Xiaoli Zhu, Chiyu Zhang"
   venue: "Sci Rep"
   year: 2017
+  tags: [molecular-diagnostics]
   doi: "10.1038/s41598-017-10782-4"
   pmid: "28871131"
   bibtex: |
@@ -1685,6 +1772,7 @@
   authors: "Xin Chen, Mei Ye, Lin Duo, Wei Pang, Davey Smith, Chiyu Zhang, Yong-Tang Zheng"
   venue: "Virulence"
   year: 2017
+  tags: [viral-transmission-evolution]
   doi: "10.1080/21505594.2016.1226722"
   pmid: "27574950"
   bibtex: |
@@ -1704,6 +1792,7 @@
   authors: "Wei Dong, Qianqian Chen, Yihong Hu, Dongping He, Jia Liu, Huajie Yan, Ke Lan, Chiyu Zhang"
   venue: "Arch Virol"
   year: 2016
+  tags: [viral-transmission-evolution]
   doi: "10.1007/s00705-016-2866-z"
   pmid: "27138548"
   bibtex: |
@@ -1723,6 +1812,7 @@
   authors: "Zhenzhou Wan, Ya'nan Zhang, Zhixiang He, Jia Liu, Ke Lan, Yihong Hu, Chiyu Zhang"
   venue: "Int J Mol Sci"
   year: 2016
+  tags: [molecular-diagnostics]
   doi: "10.3390/ijms17111880"
   pmid: "27886052"
   bibtex: |
@@ -1741,6 +1831,7 @@
   authors: "Yinle Qi, Qianqian Chen, Fangyuan Hao, Zhenzhou Wan, Hongxiong Guo, Renfei Lu, Lingxiang Mao, Hong Du, Jian Lu, Chiyu Zhang"
   venue: "J Med Virol"
   year: 2016
+  tags: [viral-transmission-evolution]
   doi: "10.1002/jmv.24356"
   pmid: "26288243"
   bibtex: |
@@ -1760,6 +1851,7 @@
   authors: "Tianfu Liu, Zhenzhou Wan, Jia Liu, Lingyi Zhang, Yanheng Zhou, Ke Lan, Yihong Hu, Chiyu Zhang"
   venue: "J Virol Methods"
   year: 2016
+  tags: [molecular-diagnostics]
   doi: "10.1016/j.jviromet.2016.07.015"
   pmid: "27451264"
   bibtex: |
@@ -1778,6 +1870,7 @@
   authors: "Zhenzhou Wan, Qianqian Chen, Xin Chen, Lin Duo, Peilu Li, Yong-Tang Zheng, Chiyu Zhang"
   venue: "PLoS One"
   year: 2016
+  tags: [viral-transmission-evolution]
   doi: "10.1371/journal.pone.0163062"
   pmid: "27657722"
   bibtex: |
@@ -1797,6 +1890,7 @@
   authors: "Yongfeng Fu, Shibo Li, Zhao Zhang, Suqin Man, Xueping Li, Wenhong Zhang, Chiyu Zhang, Xunjia Cheng"
   venue: "Sci Rep"
   year: 2016
+  tags: [viral-transmission-evolution]
   doi: "10.1038/srep19563"
   pmid: "26806841"
   bibtex: |
@@ -1815,6 +1909,7 @@
   authors: "Jin Zhao, Lin Chen, Antoine Chaillon, Chenli Zheng, Wende Cai, Zhengrong Yang, Guilian Li, Yongxia Gan, Xiaohui Wang, Yihong Hu, Ping Zhong, Chiyu Zhang, Davey M Smith"
   venue: "Sci Rep"
   year: 2016
+  tags: [viral-transmission-evolution]
   doi: "10.1038/srep28703"
   pmid: "27352965"
   bibtex: |
@@ -1833,6 +1928,7 @@
   authors: "Di Qu, Chuan Li, Feng Sang, Qiang Li, Zhi-Qiang Jiang, Li-Ran Xu, Hui-Jun Guo, Chiyu Zhang, Jian-Hua Wang"
   venue: "Sci Rep"
   year: 2016
+  tags: [viral-transmission-evolution]
   doi: "10.1038/srep34532"
   pmid: "27698388"
   bibtex: |
@@ -1851,6 +1947,7 @@
   authors: "Yan-Heng Zhou, Xin Chen, Yue-Bo Liang, Wei Pang, Wei-Hong Qin, Chiyu Zhang, Yong-Tang Zheng"
   venue: "AIDS Res Hum Retroviruses"
   year: 2015
+  tags: [viral-transmission-evolution]
   doi: "10.1089/AID.2015.0021"
   pmid: "25970165"
   bibtex: |
@@ -1870,6 +1967,7 @@
   authors: "Chao Zhang, Rui Zhu, Yong Yang, Yudan Chi, Jieyun Yin, Xinying Tang, Luogang Yu, Chiyu Zhang, Zhong Huang, Dongming Zhou"
   venue: "Emerg Microbes Infect"
   year: 2015
+  tags: [viral-transmission-evolution]
   doi: "10.1038/emi.2015.12"
   pmid: "26038764"
   bibtex: |
@@ -1889,6 +1987,7 @@
   authors: "Lili Wang, Cécile Clavaud, Avner Bar-Hen, Meng Cui, Jun Gao, Yuanyuan Liu, Chen Liu, Nakako Shibagaki, Audrey Guéniche, Roland Jourdain, Ke Lan, Chiyu Zhang, Ralf Altmeyer, Lionel Breton"
   venue: "Exp Dermatol"
   year: 2015
+  tags: [disease-virome-microbiome]
   doi: "10.1111/exd.12684"
   pmid: "25739873"
   bibtex: |
@@ -1908,6 +2007,7 @@
   authors: "Xuemin Fu, Yanwei Cheng, Zhixiang He, Wei Dong, Ke Lan, Chiyu Zhang, Yihong Hu"
   venue: "Genome Announc"
   year: 2015
+  tags: [viral-transmission-evolution]
   doi: "10.1128/genomeA.00989-15"
   pmid: "26358591"
   bibtex: |
@@ -1926,6 +2026,7 @@
   authors: "Weiming Hao, Lujuan Fan, Qianqian Chen, Xiaoxiang Chen, Sichao Zhang, Ke Lan, Jian Lu, Chiyu Zhang"
   venue: "PLoS One"
   year: 2015
+  tags: [molecular-diagnostics]
   doi: "10.1371/journal.pone.0123468"
   pmid: "25915410"
   bibtex: |
@@ -1945,6 +2046,7 @@
   authors: "Yinfeng Zhang, Sai-Kam Li, Kevin Yi Yang, Minghua Liu, Nelson Lee, Xian Tang, Hui Wang, Li Liu, Zhiwei Chen, Chiyu Zhang, Jianhua Wang, Stephen Kwok-Wing Tsui"
   venue: "Sci Rep"
   year: 2015
+  tags: [viral-transmission-evolution]
   doi: "10.1038/srep10806"
   pmid: "26039376"
   bibtex: |
@@ -1963,6 +2065,7 @@
   authors: "Jia Liu, Yonglin Mu, Wei Dong, Fujia Yao, Lili Wang, Huajie Yan, Ke Lan, Chiyu Zhang"
   venue: "Infect Genet Evol"
   year: 2014
+  tags: [viral-transmission-evolution]
   doi: "10.1016/j.meegid.2014.07.011"
   pmid: "25046173"
   bibtex: |
@@ -1981,6 +2084,7 @@
   authors: "Jiankang Han, Jia Liu, Lili Wang, Peng Zhang, Guangtao Liu, Ke Lan, Chiyu Zhang"
   venue: "Int J Infect Dis"
   year: 2014
+  tags: [molecular-diagnostics]
   doi: "10.1016/j.ijid.2014.01.020"
   pmid: "25018091"
   bibtex: |
@@ -1999,6 +2103,7 @@
   authors: "Jin Zhao, Wende Cai, Chenli Zheng, Zhengrong Yang, Ruolei Xin, Guilian Li, Xiaohui Wang, Lin Chen, Ping Zhong, Chiyu Zhang"
   venue: "J Acquir Immune Defic Syndr"
   year: 2014
+  tags: [viral-transmission-evolution]
   doi: "10.1097/QAI.0000000000000144"
   pmid: "24662297"
   bibtex: |
@@ -2018,6 +2123,7 @@
   authors: "Yonglin Mu, Jiawei Zeng, Qianqian Chen, Jia Liu, Lili Wang, Fujia Yao, Meng Cui, Zhixiang He, Chiyu Zhang, Ming Xiao, Ke Lan"
   venue: "J Virol Methods"
   year: 2014
+  tags: [molecular-diagnostics]
   doi: "10.1016/j.jviromet.2014.06.005"
   pmid: "24925133"
   bibtex: |
@@ -2036,6 +2142,7 @@
   authors: "Jiankang Han, Na Zhang, Peng Zhang, Chunfu Yang, Meihua Jin, Juhao Yang, Xiaofang Wu, Guangtao Liu, Lei Ji, Chiyu Zhang, Dongming Zhou, Ke Lan, Qibin Leng"
   venue: "Microbes Infect"
   year: 2014
+  tags: [viral-transmission-evolution]
   doi: "10.1016/j.micinf.2014.04.002"
   pmid: "24769417"
   bibtex: |
@@ -2055,6 +2162,7 @@
   authors: "Jiankang Han, Furong Niu, Meihua Jin, Lili Wang, Jia Liu, Peng Zhang, Bo Xie, Xiaofang Wu, Dong Wen, Lei Ji, Guangtao Liu, Zhongrong Yang, Chiyu Zhang, Dongming Zhou, Qibin Leng, Ke Lan"
   venue: "Emerg Microbes Infect"
   year: 2013
+  tags: [viral-transmission-evolution]
   doi: "10.1038/emi.2013.28"
   pmid: "26038463"
   bibtex: |
@@ -2074,6 +2182,7 @@
   authors: "Chan-Juan Shen, Yan-Hui Jia, Ren-Rong Tian, Ming Ding, Chiyu Zhang, Jian-Hua Wang"
   venue: "FASEB J"
   year: 2012
+  tags: [viral-transmission-evolution]
   doi: "10.1096/fj.12-209023"
   pmid: "22835829"
   bibtex: |
@@ -2093,6 +2202,7 @@
   authors: "Zhefeng Meng, Ruolei Xin, Ping Zhong, Chiyu Zhang, Yassir F Abubakar, Jingyun Li, Wei Liu, Xiaoyan Zhang, Jianqing Xu"
   venue: "PLoS One"
   year: 2012
+  tags: [viral-transmission-evolution]
   doi: "10.1371/journal.pone.0052373"
   pmid: "23300654"
   bibtex: |

@@ -20,7 +20,8 @@
 
 ### 1. 加一位成员 → `data/people.yaml`
 
-在对应分组下复制一段改。分组 `group` 只能是：`pi`（负责人）、`faculty`（课题组教师）、`postdoc`（博士后）、`phd`（博士生）、`master`（硕士生）、`alumni`（校友）。
+在对应分组下复制一段改。分组 `group` 只能是：`pi`（负责人）、`faculty`（课题组教师）、`research-assistant`（研究助理）、`postdoc`（博士后）、`phd`（博士生）、`master`（硕士生）、`alumni`（校友）。
+同一位成员可以同时出现在两个分组（如赵勇娟、曹乐既是研究助理也是博士生），各写一段即可；两段的姓名、头像保持一致。
 
 ```yaml
 - group: phd
@@ -44,7 +45,7 @@
 
 - 不想填的可选字段（`email`、`photo`、`links`、`interests`）整行删掉即可。
 - 没有 `photo` 时显示 `initials` 的圆形头像。
-- 文件里带 `sample: true` 的是占位示例：预览模式才显示，上线后自动隐藏；填真实成员时把 `sample: true` 那行删掉。
+- 注意：每段缩进 2 个空格，`group` 和 `name` 顶格写 `- `；引号用英文引号。文件里已无占位示例，全部是真实成员。
 
 ### 2. 加论文 → `data/publications.yaml`
 

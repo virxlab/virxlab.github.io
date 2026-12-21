@@ -80,6 +80,8 @@ other = "BibTeX"
 other = "PDF"
 [link_doi]
 other = "DOI"
+[link_pubmed]
+other = "PubMed"
 [link_arxiv]
 other = "arXiv"
 [link_code]

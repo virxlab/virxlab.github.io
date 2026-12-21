@@ -1,34 +1,2110 @@
-# 论文数据（按年份从新到旧排列）
+# 论文数据（由 PubMed 检索结果生成，2026-12-21）
+# 来源：作者 Chiyu Zhang + 单位 Institut Pasteur of Shanghai / Shanghai Public Health Clinical Center；
+# 共 113 条候选，按麦壳确认剔除 1 条（PMID 30309383, Eur J Med Res 2018），保留 112 条。
+#
 # 字段说明：
 #   selected: true 的论文会出现在首页「精选论文」
-#   tags: 与研究方向文件夹名对应（content/*/research/<tag>.md）
-#   authors: 可用 <b></b> 标记实验室成员，用 * 标记通讯作者（拿到作者列表后补）
-#   链接字段（doi / pdf / arxiv / code / html）与 bibtex：没有就整行删掉或留空
-#   venue: 期刊名；year: 年份（数字）
+#   tags: 研究方向 id（virome-discovery / phage-biology / molecular-diagnostics / virome-informatics），不填则只出现在「全部」里
+#   authors: 作者列表，按 PubMed 原序；没有加粗标记
+#   pmid: PubMed 编号，页面自动生成 PubMed 链接
+#   bibtex: 展开后可复制的条目
+#   新增论文时复制一条改即可；没有的字段整行删掉。
+
+- title: "A rapid and sensitive HiFi-LAMP assay for the detection of varicella-zoster virus"
+  authors: "Lingzhi Chen, Yongjuan Zhao, Min Zhang, Zhengfang Wang, Ziyan Wang, Zhi-Gang Song, Yu-Ye Li, Zhenzhou Wan, Hai Huang, Chiyu Zhang"
+  venue: "Diagn Microbiol Infect Dis"
+  year: 2027
+  doi: "10.1016/j.diagmicrobio.2026.117650"
+  pmid: "42721731"
+  bibtex: |
+    @article{chen2027rapid,
+      title   = {A rapid and sensitive HiFi-LAMP assay for the detection of varicella-zoster virus},
+      author  = {Chen, Lingzhi and Zhao, Yongjuan and Zhang, Min and Wang, Zhengfang and Wang, Ziyan and Song, Zhi-Gang and Li, Yu-Ye and Wan, Zhenzhou and Huang, Hai and Zhang, Chiyu},
+      journal = {Diagn Microbiol Infect Dis},
+      year    = {2027},
+      volume  = {117},
+      number  = {1},
+      pages   = {117650},
+      doi     = {10.1016/j.diagmicrobio.2026.117650},
+      note    = {PMID: 42721731}
+    }
+
+- title: "Ribonucleotide-Modified Primer Overlapping Blocker Elongation (PROBE) Assay for Highly Specific Mutation Detection"
+  authors: "Yongjuan Zhao, Ziyan Wang, Min Zhang, Xiuli Zhao, Beibei Yan, Yingying Ma, Zhi-Gang Song, Zhenzhou Wan, Chiyu Zhang"
+  venue: "Anal Chem"
+  year: 2026
+  doi: "10.1021/acs.analchem.6c01601"
+  pmid: "42175894"
+  bibtex: |
+    @article{zhao2026ribonucleotide,
+      title   = {Ribonucleotide-Modified Primer Overlapping Blocker Elongation (PROBE) Assay for Highly Specific Mutation Detection},
+      author  = {Zhao, Yongjuan and Wang, Ziyan and Zhang, Min and Zhao, Xiuli and Yan, Beibei and Ma, Yingying and Song, Zhi-Gang and Wan, Zhenzhou and Zhang, Chiyu},
+      journal = {Anal Chem},
+      year    = {2026},
+      volume  = {98},
+      number  = {22},
+      pages   = {16480-16489},
+      doi     = {10.1021/acs.analchem.6c01601},
+      note    = {PMID: 42175894}
+    }
+
+- title: "First-year dynamics of the plasma virome and cytokine profile in infants born to mothers with syphilis"
+  authors: "Rongjing Dong, Youwang Lu, Jiarui Zheng, Yayun Zhuang, Yingying Ma, Le Cao, Yanpeng Li, Yakhouba Kane, Chiyu Zhang, Yu-Ye Li"
+  venue: "J Transl Med"
+  year: 2026
+  doi: "10.1186/s12967-026-07827-6"
+  pmid: "41654923"
+  bibtex: |
+    @article{dong2026first,
+      title   = {First-year dynamics of the plasma virome and cytokine profile in infants born to mothers with syphilis},
+      author  = {Dong, Rongjing and Lu, Youwang and Zheng, Jiarui and Zhuang, Yayun and Ma, Yingying and Cao, Le and Li, Yanpeng and Kane, Yakhouba and Zhang, Chiyu and Li, Yu-Ye},
+      journal = {J Transl Med},
+      year    = {2026},
+      volume  = {24},
+      number  = {1},
+      doi     = {10.1186/s12967-026-07827-6},
+      note    = {PMID: 41654923}
+    }
+
+- title: "Duplex, extraction-free, HiFi-LAMP assay for point-of-care detection of Chlamydia trachomatis and Neisseria gonorrhoeae"
+  authors: "Zhengfang Wang, Yongjuan Zhao, Yuhua Shi, Shangwen Song, Yingkui Cao, Yumeng Pan, Yang Yang, Yi-Qun Kuang, Chiyu Zhang, Yu-Ye Li"
+  venue: "Microbiol Spectr"
+  year: 2026
+  doi: "10.1128/spectrum.03416-25"
+  pmid: "42496105"
+  bibtex: |
+    @article{wang2026duplex,
+      title   = {Duplex, extraction-free, HiFi-LAMP assay for point-of-care detection of Chlamydia trachomatis and Neisseria gonorrhoeae},
+      author  = {Wang, Zhengfang and Zhao, Yongjuan and Shi, Yuhua and Song, Shangwen and Cao, Yingkui and Pan, Yumeng and Yang, Yang and Kuang, Yi-Qun and Zhang, Chiyu and Li, Yu-Ye},
+      journal = {Microbiol Spectr},
+      year    = {2026},
+      volume  = {14},
+      number  = {9},
+      pages   = {e0341625},
+      doi     = {10.1128/spectrum.03416-25},
+      note    = {PMID: 42496105}
+    }
+
+- title: "Human Pegivirus Type 1 Prevalence in the General Population, Type 2 Diabetes and Cancer Patients in Taizhou, Jiangsu, China"
+  authors: "Xiuli Zhao, Yinling Li, Ziyan Wang, Zhenzhou Wan, Chiyu Zhang"
+  venue: "Pathogens"
+  year: 2026
+  doi: "10.3390/pathogens15070706"
+  pmid: "42515033"
+  bibtex: |
+    @article{zhao2026human,
+      title   = {Human Pegivirus Type 1 Prevalence in the General Population, Type 2 Diabetes and Cancer Patients in Taizhou, Jiangsu, China},
+      author  = {Zhao, Xiuli and Li, Yinling and Wang, Ziyan and Wan, Zhenzhou and Zhang, Chiyu},
+      journal = {Pathogens},
+      year    = {2026},
+      volume  = {15},
+      number  = {7},
+      doi     = {10.3390/pathogens15070706},
+      note    = {PMID: 42515033}
+    }
+
+- title: "Development of a HiFi-LAMP assay for the detection of herpes simplex virus type 1"
+  authors: "Ziyan Wang, Zhenzhou Wan, Yongjuan Zhao, Zhengfang Wang, Shangwen Song, Zhi-Gang Song, Yu-Ye Li, Chiyu Zhang"
+  venue: "Sci Rep"
+  year: 2026
+  doi: "10.1038/s41598-026-50111-2"
+  pmid: "42036505"
+  bibtex: |
+    @article{wang2026development,
+      title   = {Development of a HiFi-LAMP assay for the detection of herpes simplex virus type 1},
+      author  = {Wang, Ziyan and Wan, Zhenzhou and Zhao, Yongjuan and Wang, Zhengfang and Song, Shangwen and Song, Zhi-Gang and Li, Yu-Ye and Zhang, Chiyu},
+      journal = {Sci Rep},
+      year    = {2026},
+      volume  = {16},
+      number  = {1},
+      doi     = {10.1038/s41598-026-50111-2},
+      note    = {PMID: 42036505}
+    }
+
+- title: "Highly divergent virome in wild rodents of Xinjiang, China: Implications for rodent origin of porcine reproductive and respiratory syndrome virus 1"
+  authors: "Le Cao, Ying-Ying Ma, Guo-Wu Zhang, Jun Li, Wen-Jing Qi, Chuan-Chuan Wu, Meng-Xiao Tian, Yao Zhang, Zhuang-Zhi Zhang, Ming-Zhi Yan, Malike Aizezi, Yan-Peng Li, Chi-Yu Zhang, Wen-Bao Zhang"
+  venue: "Zool Res"
+  year: 2026
+  doi: "10.24272/j.issn.2095-8137.2025.271"
+  pmid: "41566711"
+  bibtex: |
+    @article{cao2026highly,
+      title   = {Highly divergent virome in wild rodents of Xinjiang, China: Implications for rodent origin of porcine reproductive and respiratory syndrome virus 1},
+      author  = {Cao, Le and Ma, Ying-Ying and Zhang, Guo-Wu and Li, Jun and Qi, Wen-Jing and Wu, Chuan-Chuan and Tian, Meng-Xiao and Zhang, Yao and Zhang, Zhuang-Zhi and Yan, Ming-Zhi and Aizezi, Malike and Li, Yan-Peng and Zhang, Chi-Yu and Zhang, Wen-Bao},
+      journal = {Zool Res},
+      year    = {2026},
+      volume  = {47},
+      number  = {1},
+      pages   = {72-87},
+      doi     = {10.24272/j.issn.2095-8137.2025.271},
+      note    = {PMID: 41566711}
+    }
+
+- title: "Dysbiosis of fecal virome in pediatric Crohn's disease and its dynamic changes during infliximab therapy"
+  authors: "Ting Ge, Tingting Zhao, Yangming Ruan, Lin Ye, Yongmei Xiao, Fangfei Xiao, Youran Li, Xiaolu Li, Ruixue Wang, Hui Hu, Chunyan Lu, Hong Sun, Chiyu Zhang, Guangjun Yu, Ting Zhang"
+  venue: "mSystems"
+  year: 2026
+  doi: "10.1128/msystems.01489-25"
+  pmid: "41800893"
+  bibtex: |
+    @article{ge2026dysbiosis,
+      title   = {Dysbiosis of fecal virome in pediatric Crohn's disease and its dynamic changes during infliximab therapy},
+      author  = {Ge, Ting and Zhao, Tingting and Ruan, Yangming and Ye, Lin and Xiao, Yongmei and Xiao, Fangfei and Li, Youran and Li, Xiaolu and Wang, Ruixue and Hu, Hui and Lu, Chunyan and Sun, Hong and Zhang, Chiyu and Yu, Guangjun and Zhang, Ting},
+      journal = {mSystems},
+      year    = {2026},
+      volume  = {11},
+      number  = {4},
+      pages   = {e0148925},
+      doi     = {10.1128/msystems.01489-25},
+      note    = {PMID: 41800893}
+    }
 
 - title: "Investigating the human anellome across the lifespan reveals sex-specific biphasic trajectories"
+  authors: "Yakhouba Kane, Yingying Ma, Beibei Yan, Xiuli Zhao, Ting Ge, Yanpeng Li, Le Cao, Min Zhang, Yuanyuan Pei, Zhenzhou Wan, Ting Zhang, Chiyu Zhang"
   venue: "npj Aging"
   year: 2026
-  type: journal
+  doi: "10.1038/s41514-026-00412-7"
+  pmid: "42323352"
   tags: [virome-discovery, virome-informatics]
   selected: true
+  bibtex: |
+    @article{kane2026investigating,
+      title   = {Investigating the human anellome across the lifespan reveals sex-specific biphasic trajectories},
+      author  = {Kane, Yakhouba and Ma, Yingying and Yan, Beibei and Zhao, Xiuli and Ge, Ting and Li, Yanpeng and Cao, Le and Zhang, Min and Pei, Yuanyuan and Wan, Zhenzhou and Zhang, Ting and Zhang, Chiyu},
+      journal = {npj Aging},
+      year    = {2026},
+      volume  = {12},
+      number  = {1},
+      doi     = {10.1038/s41514-026-00412-7},
+      note    = {PMID: 42323352}
+    }
+
+- title: "Development of a multiplex real-time RT-PCR assay for simultaneous detection of 18 respiratory viruses"
+  authors: "Aijuan Xu, Longxu Xie, Liping Zhong, Xiuli Zhao, Zhenzhou Wan, Jian-Hua Wang, Chiyu Zhang"
+  venue: "Front Cell Infect Microbiol"
+  year: 2025
+  doi: "10.3389/fcimb.2025.1727780"
+  pmid: "41602116"
+  bibtex: |
+    @article{xu2025development,
+      title   = {Development of a multiplex real-time RT-PCR assay for simultaneous detection of 18 respiratory viruses},
+      author  = {Xu, Aijuan and Xie, Longxu and Zhong, Liping and Zhao, Xiuli and Wan, Zhenzhou and Wang, Jian-Hua and Zhang, Chiyu},
+      journal = {Front Cell Infect Microbiol},
+      year    = {2025},
+      volume  = {15},
+      pages   = {1727780},
+      doi     = {10.3389/fcimb.2025.1727780},
+      note    = {PMID: 41602116}
+    }
+
+- title: "The human plasma anellome exhibits age- and sex-dependent patterns with links to cardiometabolic health in older adults"
+  authors: "Yakhouba Kane, Yingying Ma, Beibei Yan, Xiuli Zhao, Ting Ge, Yanpeng Li, Le Cao, Min Zhang, Zhenzhou Wan, Ting Zhang, Chiyu Zhang"
+  venue: "Front Microbiol"
+  year: 2025
+  doi: "10.3389/fmicb.2025.1716110"
+  pmid: "41623638"
+  bibtex: |
+    @article{kane2025human,
+      title   = {The human plasma anellome exhibits age- and sex-dependent patterns with links to cardiometabolic health in older adults},
+      author  = {Kane, Yakhouba and Ma, Yingying and Yan, Beibei and Zhao, Xiuli and Ge, Ting and Li, Yanpeng and Cao, Le and Zhang, Min and Wan, Zhenzhou and Zhang, Ting and Zhang, Chiyu},
+      journal = {Front Microbiol},
+      year    = {2025},
+      volume  = {16},
+      pages   = {1716110},
+      doi     = {10.3389/fmicb.2025.1716110},
+      note    = {PMID: 41623638}
+    }
+
+- title: "A rapid and sensitive extraction-free HiFi-LAMP assay for detecting Mycobacterium leprae"
+  authors: "Zhengfang Wang, Xi Yang, Zhi-Ze Wang, Xiu-Feng Yu, Zhe Li, Shangwen Song, Yongjuan Zhao, Yi-Qun Kuang, Yu-Ye Li, Chiyu Zhang"
+  venue: "Int J Infect Dis"
+  year: 2025
+  doi: "10.1016/j.ijid.2025.107835"
+  pmid: "39929318"
+  bibtex: |
+    @article{wang2025rapid,
+      title   = {A rapid and sensitive extraction-free HiFi-LAMP assay for detecting Mycobacterium leprae},
+      author  = {Wang, Zhengfang and Yang, Xi and Wang, Zhi-Ze and Yu, Xiu-Feng and Li, Zhe and Song, Shangwen and Zhao, Yongjuan and Kuang, Yi-Qun and Li, Yu-Ye and Zhang, Chiyu},
+      journal = {Int J Infect Dis},
+      year    = {2025},
+      volume  = {152},
+      pages   = {107835},
+      doi     = {10.1016/j.ijid.2025.107835},
+      note    = {PMID: 39929318}
+    }
+
+- title: "Development of a HiFi-LAMP Assay for Detection of Human Pegivirus Type 1 RNA"
+  authors: "Xiuli Zhao, Chuyue Lu, Ziyan Wang, Feng Qiao, Chiyu Zhang, Zhenzhou Wan"
+  venue: "J Med Virol"
+  year: 2025
+  doi: "10.1002/jmv.70423"
+  pmid: "40432330"
+  bibtex: |
+    @article{zhao2025development,
+      title   = {Development of a HiFi-LAMP Assay for Detection of Human Pegivirus Type 1 RNA},
+      author  = {Zhao, Xiuli and Lu, Chuyue and Wang, Ziyan and Qiao, Feng and Zhang, Chiyu and Wan, Zhenzhou},
+      journal = {J Med Virol},
+      year    = {2025},
+      volume  = {97},
+      number  = {6},
+      pages   = {e70423},
+      doi     = {10.1002/jmv.70423},
+      note    = {PMID: 40432330}
+    }
+
+- title: "Paying more attention to HIV-1 recombinants among men who have sex with men"
+  authors: "Zhenzhou Wan, Yakhouba Kane, Chiyu Zhang"
+  venue: "Lancet Microbe"
+  year: 2025
+  doi: "10.1016/j.lanmic.2024.101058"
+  pmid: "39826563"
+  bibtex: |
+    @article{wan2025paying,
+      title   = {Paying more attention to HIV-1 recombinants among men who have sex with men},
+      author  = {Wan, Zhenzhou and Kane, Yakhouba and Zhang, Chiyu},
+      journal = {Lancet Microbe},
+      year    = {2025},
+      volume  = {6},
+      number  = {5},
+      pages   = {101058},
+      doi     = {10.1016/j.lanmic.2024.101058},
+      note    = {PMID: 39826563}
+    }
+
+- title: "Saliva as a reliable, non-invasive specimen for detecting and monitoring Mycobacterium leprae"
+  authors: "Xi Yang, Zhengfang Wang, Yuliang Qin, Chiyu Zhang, Yu-Ye Li"
+  venue: "Lancet Microbe"
+  year: 2025
+  doi: "10.1016/j.lanmic.2024.101014"
+  pmid: "39489899"
+  bibtex: |
+    @article{yang2025saliva,
+      title   = {Saliva as a reliable, non-invasive specimen for detecting and monitoring Mycobacterium leprae},
+      author  = {Yang, Xi and Wang, Zhengfang and Qin, Yuliang and Zhang, Chiyu and Li, Yu-Ye},
+      journal = {Lancet Microbe},
+      year    = {2025},
+      volume  = {6},
+      number  = {2},
+      pages   = {101014},
+      doi     = {10.1016/j.lanmic.2024.101014},
+      note    = {PMID: 39489899}
+    }
+
+- title: "Epidemic dynamics and clinical characteristics of HIV-1 CRF07_BC_N and CRF07_BC_O in Shanghai, 2017-2023"
+  authors: "Yingying Ma, Min Zhang, Le Cao, Zhenyan Wang, Renfang Zhang, Yanpeng Li, Yakhouba Kane, Zhenzhou Wan, Chiyu Zhang"
+  venue: "Virulence"
+  year: 2025
+  doi: "10.1080/21505594.2025.2554301"
+  pmid: "40889219"
+  bibtex: |
+    @article{ma2025epidemic,
+      title   = {Epidemic dynamics and clinical characteristics of HIV-1 CRF07_BC_N and CRF07_BC_O in Shanghai, 2017-2023},
+      author  = {Ma, Yingying and Zhang, Min and Cao, Le and Wang, Zhenyan and Zhang, Renfang and Li, Yanpeng and Kane, Yakhouba and Wan, Zhenzhou and Zhang, Chiyu},
+      journal = {Virulence},
+      year    = {2025},
+      volume  = {16},
+      number  = {1},
+      pages   = {2554301},
+      doi     = {10.1080/21505594.2025.2554301},
+      note    = {PMID: 40889219}
+    }
+
+- title: "Short-term antiretroviral therapy may not correct the dysregulations of plasma virome and cytokines induced by HIV-1 infection"
+  authors: "Yingying Ma, Min Zhang, Zhenyan Wang, Le Cao, Yanpeng Li, Zhenzhou Wan, Yakhouba Kane, Gang Wang, Xin Li, Chiyu Zhang"
+  venue: "Virulence"
+  year: 2025
+  doi: "10.1080/21505594.2025.2467168"
+  pmid: "39950859"
+  bibtex: |
+    @article{ma2025short,
+      title   = {Short-term antiretroviral therapy may not correct the dysregulations of plasma virome and cytokines induced by HIV-1 infection},
+      author  = {Ma, Yingying and Zhang, Min and Wang, Zhenyan and Cao, Le and Li, Yanpeng and Wan, Zhenzhou and Kane, Yakhouba and Wang, Gang and Li, Xin and Zhang, Chiyu},
+      journal = {Virulence},
+      year    = {2025},
+      volume  = {16},
+      number  = {1},
+      pages   = {2467168},
+      doi     = {10.1080/21505594.2025.2467168},
+      note    = {PMID: 39950859}
+    }
+
+- title: "Genomic Characteristics of the New HIV-1 CRF07_BC K28E32 Variant"
+  authors: "Yingying Ma, Zhenzhou Wan, Min Zhang, Chiyu Zhang"
+  venue: "AIDS Res Hum Retroviruses"
+  year: 2024
+  doi: "10.1089/AID.2022.0182"
+  pmid: "37312534"
+  bibtex: |
+    @article{ma2024genomic,
+      title   = {Genomic Characteristics of the New HIV-1 CRF07_BC K28E32 Variant},
+      author  = {Ma, Yingying and Wan, Zhenzhou and Zhang, Min and Zhang, Chiyu},
+      journal = {AIDS Res Hum Retroviruses},
+      year    = {2024},
+      volume  = {40},
+      number  = {1},
+      pages   = {42-53},
+      doi     = {10.1089/AID.2022.0182},
+      note    = {PMID: 37312534}
+    }
+
+- title: "Rapid detection of four major HFMD-associated enteroviruses by multiplex HiFi-LAMP assays"
+  authors: "Xiaoling Zhang, Yongjuan Zhao, Xiaoyi Zhu, Weimin Tian, Chiyu Zhang"
+  venue: "Anal Bioanal Chem"
+  year: 2024
+  doi: "10.1007/s00216-024-05197-w"
+  pmid: "38358534"
+  bibtex: |
+    @article{zhang2024rapid,
+      title   = {Rapid detection of four major HFMD-associated enteroviruses by multiplex HiFi-LAMP assays},
+      author  = {Zhang, Xiaoling and Zhao, Yongjuan and Zhu, Xiaoyi and Tian, Weimin and Zhang, Chiyu},
+      journal = {Anal Bioanal Chem},
+      year    = {2024},
+      volume  = {416},
+      number  = {8},
+      pages   = {1971-1982},
+      doi     = {10.1007/s00216-024-05197-w},
+      note    = {PMID: 38358534}
+    }
+
+- title: "Rheumatoid arthritis patients harbour aberrant enteric bacteriophages with autoimmunity-provoking potential: a paired sibling study"
+  authors: "Fanlei Hu, Xin Li, Kai Liu, Yanpeng Li, Yang Xie, Chaonan Wei, Shuyan Liu, Jing Song, Ping Wang, Lianjie Shi, Chun Li, Jing Li, Liling Xu, Jimeng Xue, Xi Zheng, Mingxin Bai, Xiangyu Fang, Xu Jin, Lulu Cao, Pei Hao, Jing He, Jun Wang, Chiyu Zhang, Zhanguo Li"
+  venue: "Ann Rheum Dis"
+  year: 2024
+  doi: "10.1136/ard-2024-225564"
+  pmid: "39084885"
+  bibtex: |
+    @article{hu2024rheumatoid,
+      title   = {Rheumatoid arthritis patients harbour aberrant enteric bacteriophages with autoimmunity-provoking potential: a paired sibling study},
+      author  = {Hu, Fanlei and Li, Xin and Liu, Kai and Li, Yanpeng and Xie, Yang and Wei, Chaonan and Liu, Shuyan and Song, Jing and Wang, Ping and Shi, Lianjie and Li, Chun and Li, Jing and Xu, Liling and Xue, Jimeng and Zheng, Xi and Bai, Mingxin and Fang, Xiangyu and Jin, Xu and Cao, Lulu and Hao, Pei and He, Jing and Wang, Jun and Zhang, Chiyu and Li, Zhanguo},
+      journal = {Ann Rheum Dis},
+      year    = {2024},
+      volume  = {83},
+      number  = {12},
+      pages   = {1677-1690},
+      doi     = {10.1136/ard-2024-225564},
+      note    = {PMID: 39084885}
+    }
+
+- title: "A duplex HiFi-LAMP assay for screening of two novel human circoviruses HCirV-1 and HCirV-2"
+  authors: "Aijuan Xu, Min Zhang, Xin Chen, Zhenzhou Wan, Yongjuan Zhao, Jian-Hua Wang, Chiyu Zhang"
+  venue: "BMC Infect Dis"
+  year: 2024
+  doi: "10.1186/s12879-024-10283-6"
+  pmid: "39639190"
+  bibtex: |
+    @article{xu2024duplex,
+      title   = {A duplex HiFi-LAMP assay for screening of two novel human circoviruses HCirV-1 and HCirV-2},
+      author  = {Xu, Aijuan and Zhang, Min and Chen, Xin and Wan, Zhenzhou and Zhao, Yongjuan and Wang, Jian-Hua and Zhang, Chiyu},
+      journal = {BMC Infect Dis},
+      year    = {2024},
+      volume  = {24},
+      number  = {1},
+      pages   = {1388},
+      doi     = {10.1186/s12879-024-10283-6},
+      note    = {PMID: 39639190}
+    }
+
+- title: "Evaluation of antibody responses in healthy individuals receiving SARS-CoV-2 inactivated vaccines"
+  authors: "Ziyu Liu, Liyan Cai, Man Xing, Nan Qiao, Jiaojiao Liu, Xuejun Li, Chiyu Zhang, Naijun Tang, Zhelong Xu, Yingying Guo, Renfei Lu, Dongming Zhou"
+  venue: "Biosaf Health"
+  year: 2024
+  doi: "10.1016/j.bsheal.2024.04.001"
+  pmid: "40078728"
+  bibtex: |
+    @article{liu2024evaluation,
+      title   = {Evaluation of antibody responses in healthy individuals receiving SARS-CoV-2 inactivated vaccines},
+      author  = {Liu, Ziyu and Cai, Liyan and Xing, Man and Qiao, Nan and Liu, Jiaojiao and Li, Xuejun and Zhang, Chiyu and Tang, Naijun and Xu, Zhelong and Guo, Yingying and Lu, Renfei and Zhou, Dongming},
+      journal = {Biosaf Health},
+      year    = {2024},
+      volume  = {6},
+      number  = {3},
+      pages   = {153-164},
+      doi     = {10.1016/j.bsheal.2024.04.001},
+      note    = {PMID: 40078728}
+    }
+
+- title: "How to report and make sense of a new HIV-1 circulating recombinant form?"
+  authors: "Zhenzhou Wan, Chiyu Zhang"
+  venue: "Front Microbiol"
+  year: 2024
+  doi: "10.3389/fmicb.2024.1343143"
+  pmid: "38450164"
+  bibtex: |
+    @article{wan2024report,
+      title   = {How to report and make sense of a new HIV-1 circulating recombinant form?},
+      author  = {Wan, Zhenzhou and Zhang, Chiyu},
+      journal = {Front Microbiol},
+      year    = {2024},
+      volume  = {15},
+      pages   = {1343143},
+      doi     = {10.3389/fmicb.2024.1343143},
+      note    = {PMID: 38450164}
+    }
+
+- title: "The profile of HIV-1 drug resistance in Shanghai, China: a retrospective study from 2017 to 2021"
+  authors: "Min Zhang, Yingying Ma, Gang Wang, Zhenyan Wang, Qianying Wang, Xin Li, Feng Lin, Jianping Qiu, Daihong Chen, Yinzhong Shen, Chiyu Zhang, Hongzhou Lu"
+  venue: "J Antimicrob Chemother"
+  year: 2024
+  doi: "10.1093/jac/dkad370"
+  pmid: "38300833"
+  bibtex: |
+    @article{zhang2024profile,
+      title   = {The profile of HIV-1 drug resistance in Shanghai, China: a retrospective study from 2017 to 2021},
+      author  = {Zhang, Min and Ma, Yingying and Wang, Gang and Wang, Zhenyan and Wang, Qianying and Li, Xin and Lin, Feng and Qiu, Jianping and Chen, Daihong and Shen, Yinzhong and Zhang, Chiyu and Lu, Hongzhou},
+      journal = {J Antimicrob Chemother},
+      year    = {2024},
+      volume  = {79},
+      number  = {3},
+      pages   = {526-530},
+      doi     = {10.1093/jac/dkad370},
+      note    = {PMID: 38300833}
+    }
+
+- title: "A novel extraction-free dual HiFi-LAMP assay for detection of methicillin-sensitive and methicillin-resistant Staphylococcus aureus"
+  authors: "Xiuli Zhao, Yi Zeng, Beibei Yan, Yanping Liu, Yueqin Qian, Aiping Zhu, Yongjuan Zhao, Xiaoling Zhang, Chiyu Zhang, Zhenzhou Wan"
+  venue: "Microbiol Spectr"
+  year: 2024
+  doi: "10.1128/spectrum.04133-23"
+  pmid: "38376361"
+  bibtex: |
+    @article{zhao2024novel,
+      title   = {A novel extraction-free dual HiFi-LAMP assay for detection of methicillin-sensitive and methicillin-resistant Staphylococcus aureus},
+      author  = {Zhao, Xiuli and Zeng, Yi and Yan, Beibei and Liu, Yanping and Qian, Yueqin and Zhu, Aiping and Zhao, Yongjuan and Zhang, Xiaoling and Zhang, Chiyu and Wan, Zhenzhou},
+      journal = {Microbiol Spectr},
+      year    = {2024},
+      volume  = {12},
+      number  = {4},
+      pages   = {e0413323},
+      doi     = {10.1128/spectrum.04133-23},
+      note    = {PMID: 38376361}
+    }
+
+- title: "Detection of varicella-zoster virus in saliva and plasma of patients with typical and atypical herpes zoster"
+  authors: "Yinling Li, Xiuli Zhao, Jiewei Chen, Zhen Pu, Chiyu Zhang, Aizhen Zhou, Zhenzhou Wan"
+  venue: "Microbiol Spectr"
+  year: 2024
+  doi: "10.1128/spectrum.01549-24"
+  pmid: "39377580"
+  bibtex: |
+    @article{li2024detection,
+      title   = {Detection of varicella-zoster virus in saliva and plasma of patients with typical and atypical herpes zoster},
+      author  = {Li, Yinling and Zhao, Xiuli and Chen, Jiewei and Pu, Zhen and Zhang, Chiyu and Zhou, Aizhen and Wan, Zhenzhou},
+      journal = {Microbiol Spectr},
+      year    = {2024},
+      volume  = {12},
+      number  = {11},
+      pages   = {e0154924},
+      doi     = {10.1128/spectrum.01549-24},
+      note    = {PMID: 39377580}
+    }
+
+- title: "The microbiome, resistome, and their co-evolution in sewage at a hospital for infectious diseases in Shanghai, China"
+  authors: "Yingying Ma, Nannan Wu, Tao Zhang, Yanpeng Li, Le Cao, Peng Zhang, Zhigang Zhang, Tongyu Zhu, Chiyu Zhang"
+  venue: "Microbiol Spectr"
+  year: 2024
+  doi: "10.1128/spectrum.03900-23"
+  pmid: "38132570"
+  bibtex: |
+    @article{ma2024microbiome,
+      title   = {The microbiome, resistome, and their co-evolution in sewage at a hospital for infectious diseases in Shanghai, China},
+      author  = {Ma, Yingying and Wu, Nannan and Zhang, Tao and Li, Yanpeng and Cao, Le and Zhang, Peng and Zhang, Zhigang and Zhu, Tongyu and Zhang, Chiyu},
+      journal = {Microbiol Spectr},
+      year    = {2024},
+      volume  = {12},
+      number  = {2},
+      pages   = {e0390023},
+      doi     = {10.1128/spectrum.03900-23},
+      note    = {PMID: 38132570}
+    }
 
 - title: "Large expansion of plasma commensal viruses is associated with SIV pathogenesis in Macaca leonina"
-  venue: "Science Advances"
+  authors: "Yanpeng Li, Tian-Zhang Song, Le Cao, Han-Dan Zhang, Yingying Ma, Ren-Rong Tian, Yong-Tang Zheng, Chiyu Zhang"
+  venue: "Sci Adv"
   year: 2024
-  type: journal
+  doi: "10.1126/sciadv.adq1152"
+  pmid: "39356751"
   tags: [virome-discovery]
   selected: true
+  bibtex: |
+    @article{li2024large,
+      title   = {Large expansion of plasma commensal viruses is associated with SIV pathogenesis in Macaca leonina},
+      author  = {Li, Yanpeng and Song, Tian-Zhang and Cao, Le and Zhang, Han-Dan and Ma, Yingying and Tian, Ren-Rong and Zheng, Yong-Tang and Zhang, Chiyu},
+      journal = {Sci Adv},
+      year    = {2024},
+      volume  = {10},
+      number  = {40},
+      pages   = {eadq1152},
+      doi     = {10.1126/sciadv.adq1152},
+      note    = {PMID: 39356751}
+    }
 
-- title: "Novel circovirus in blood from intravenous drug users, Yunnan, China"
-  venue: "Emerging Infectious Diseases"
+- title: "Multiplex competitive annealing mediated isothermal amplification with high fidelity DNA polymerase (HiFi-CAMP)"
+  authors: "Yongjuan Zhao, Zhenzhou Wan, Min Zhang, Bing Li, Xiaoling Zhang, Weimin Tian, Yu-Ye Li, Chiyu Zhang"
+  venue: "Talanta"
+  year: 2024
+  doi: "10.1016/j.talanta.2024.126698"
+  pmid: "39142130"
+  bibtex: |
+    @article{zhao2024multiplex,
+      title   = {Multiplex competitive annealing mediated isothermal amplification with high fidelity DNA polymerase (HiFi-CAMP)},
+      author  = {Zhao, Yongjuan and Wan, Zhenzhou and Zhang, Min and Li, Bing and Zhang, Xiaoling and Tian, Weimin and Li, Yu-Ye and Zhang, Chiyu},
+      journal = {Talanta},
+      year    = {2024},
+      volume  = {280},
+      pages   = {126698},
+      doi     = {10.1016/j.talanta.2024.126698},
+      note    = {PMID: 39142130}
+    }
+
+- title: "Prevalence and transmission of pretreatment drug resistance in people living with HIV-1 in Shanghai China, 2017-2021"
+  authors: "Min Zhang, Yingying Ma, Zhenyan Wang, Gang Wang, Qianying Wang, Xin Li, Feng Lin, Chiyu Zhang"
+  venue: "Virulence"
+  year: 2024
+  doi: "10.1080/21505594.2024.2373105"
+  pmid: "38934465"
+  bibtex: |
+    @article{zhang2024prevalence,
+      title   = {Prevalence and transmission of pretreatment drug resistance in people living with HIV-1 in Shanghai China, 2017-2021},
+      author  = {Zhang, Min and Ma, Yingying and Wang, Zhenyan and Wang, Gang and Wang, Qianying and Li, Xin and Lin, Feng and Zhang, Chiyu},
+      journal = {Virulence},
+      year    = {2024},
+      volume  = {15},
+      number  = {1},
+      pages   = {2373105},
+      doi     = {10.1080/21505594.2024.2373105},
+      note    = {PMID: 38934465}
+    }
+
+- title: "Evolution of the Probe-Based Loop-Mediated Isothermal Amplification (LAMP) Assays in Pathogen Detection"
+  authors: "Xiaoling Zhang, Yongjuan Zhao, Yi Zeng, Chiyu Zhang"
+  venue: "Diagnostics (Basel)"
   year: 2023
-  type: journal
+  doi: "10.3390/diagnostics13091530"
+  pmid: "37174922"
+  bibtex: |
+    @article{zhang2023evolution,
+      title   = {Evolution of the Probe-Based Loop-Mediated Isothermal Amplification (LAMP) Assays in Pathogen Detection},
+      author  = {Zhang, Xiaoling and Zhao, Yongjuan and Zeng, Yi and Zhang, Chiyu},
+      journal = {Diagnostics (Basel)},
+      year    = {2023},
+      volume  = {13},
+      number  = {9},
+      doi     = {10.3390/diagnostics13091530},
+      note    = {PMID: 37174922}
+    }
+
+- title: "Novel Circovirus in Blood from Intravenous Drug Users, Yunnan, China"
+  authors: "Yanpeng Li, Peng Zhang, Mei Ye, Ren-Rong Tian, Na Li, Le Cao, Yingying Ma, Feng-Liang Liu, Yong-Tang Zheng, Chiyu Zhang"
+  venue: "Emerg Infect Dis"
+  year: 2023
+  doi: "10.3201/eid2905.221617"
+  pmid: "37081583"
   tags: [virome-discovery, molecular-diagnostics]
+  bibtex: |
+    @article{li2023novel,
+      title   = {Novel Circovirus in Blood from Intravenous Drug Users, Yunnan, China},
+      author  = {Li, Yanpeng and Zhang, Peng and Ye, Mei and Tian, Ren-Rong and Li, Na and Cao, Le and Ma, Yingying and Liu, Feng-Liang and Zheng, Yong-Tang and Zhang, Chiyu},
+      journal = {Emerg Infect Dis},
+      year    = {2023},
+      volume  = {29},
+      number  = {5},
+      pages   = {1015-1019},
+      doi     = {10.3201/eid2905.221617},
+      note    = {PMID: 37081583}
+    }
+
+- title: "Rapid detection of human influenza A viruses by HFman probe-based loop-mediated isothermal amplification assays"
+  authors: "Yongjuan Zhao, Bing Li, Zhenzhou Wan, Yi Zeng, Xiaoling Zhang, Weimin Tian, Chiyu Zhang"
+  venue: "Heliyon"
+  year: 2023
+  doi: "10.1016/j.heliyon.2023.e21591"
+  pmid: "38106664"
+  bibtex: |
+    @article{zhao2023rapid,
+      title   = {Rapid detection of human influenza A viruses by HFman probe-based loop-mediated isothermal amplification assays},
+      author  = {Zhao, Yongjuan and Li, Bing and Wan, Zhenzhou and Zeng, Yi and Zhang, Xiaoling and Tian, Weimin and Zhang, Chiyu},
+      journal = {Heliyon},
+      year    = {2023},
+      volume  = {9},
+      number  = {11},
+      pages   = {e21591},
+      doi     = {10.1016/j.heliyon.2023.e21591},
+      note    = {PMID: 38106664}
+    }
+
+- title: "Rapid detection of monkeypox virus and monkey B virus by a multiplex loop-mediated isothermal amplification assay"
+  authors: "Yi Zeng, Yongjuan Zhao, Xiaonan Ren, Xiaohui Zhou, Chiyu Zhang, Zhenzhou Wan, Yi-Qun Kuang"
+  venue: "J Infect"
+  year: 2023
+  doi: "10.1016/j.jinf.2023.02.003"
+  pmid: "36792036"
+  bibtex: |
+    @article{zeng2023rapid,
+      title   = {Rapid detection of monkeypox virus and monkey B virus by a multiplex loop-mediated isothermal amplification assay},
+      author  = {Zeng, Yi and Zhao, Yongjuan and Ren, Xiaonan and Zhou, Xiaohui and Zhang, Chiyu and Wan, Zhenzhou and Kuang, Yi-Qun},
+      journal = {J Infect},
+      year    = {2023},
+      volume  = {86},
+      number  = {4},
+      pages   = {e114-e116},
+      doi     = {10.1016/j.jinf.2023.02.003},
+      note    = {PMID: 36792036}
+    }
+
+- title: "Vaginal Microbiome Dysbiosis is Associated with the Different Cervical Disease Status"
+  authors: "Yingying Ma, Yanpeng Li, Yanmei Liu, Le Cao, Xiao Han, Shujun Gao, Chiyu Zhang"
+  venue: "J Microbiol"
+  year: 2023
+  doi: "10.1007/s12275-023-00039-3"
+  pmid: "37010797"
+  bibtex: |
+    @article{ma2023vaginal,
+      title   = {Vaginal Microbiome Dysbiosis is Associated with the Different Cervical Disease Status},
+      author  = {Ma, Yingying and Li, Yanpeng and Liu, Yanmei and Cao, Le and Han, Xiao and Gao, Shujun and Zhang, Chiyu},
+      journal = {J Microbiol},
+      year    = {2023},
+      volume  = {61},
+      number  = {4},
+      pages   = {423-432},
+      doi     = {10.1007/s12275-023-00039-3},
+      note    = {PMID: 37010797}
+    }
+
+- title: "A Diverse Virome Is Identified in Parasitic Flatworms of Domestic Animals in Xinjiang, China"
+  authors: "Peng Zhang, Yao Zhang, Le Cao, Jun Li, Chuanchuan Wu, Mengxiao Tian, Zhuangzhi Zhang, Chiyu Zhang, Wenbao Zhang, Yanpeng Li"
+  venue: "Microbiol Spectr"
+  year: 2023
+  doi: "10.1128/spectrum.00702-23"
+  pmid: "37042768"
+  bibtex: |
+    @article{zhang2023diverse,
+      title   = {A Diverse Virome Is Identified in Parasitic Flatworms of Domestic Animals in Xinjiang, China},
+      author  = {Zhang, Peng and Zhang, Yao and Cao, Le and Li, Jun and Wu, Chuanchuan and Tian, Mengxiao and Zhang, Zhuangzhi and Zhang, Chiyu and Zhang, Wenbao and Li, Yanpeng},
+      journal = {Microbiol Spectr},
+      year    = {2023},
+      volume  = {11},
+      number  = {3},
+      pages   = {e0070223},
+      doi     = {10.1128/spectrum.00702-23},
+      note    = {PMID: 37042768}
+    }
+
+- title: "Rapid point-of-care detection of BK virus in urine by an HFman probe-based loop-mediated isothermal amplification assay and a finger-driven microfluidic chip"
+  authors: "Yongjuan Zhao, Yi Zeng, Renfei Lu, Zhiying Wang, Xiaoling Zhang, Nannan Wu, Tongyu Zhu, Yang Wang, Chiyu Zhang"
+  venue: "PeerJ"
+  year: 2023
+  doi: "10.7717/peerj.14943"
+  pmid: "36915661"
+  bibtex: |
+    @article{zhao2023rapidb,
+      title   = {Rapid point-of-care detection of BK virus in urine by an HFman probe-based loop-mediated isothermal amplification assay and a finger-driven microfluidic chip},
+      author  = {Zhao, Yongjuan and Zeng, Yi and Lu, Renfei and Wang, Zhiying and Zhang, Xiaoling and Wu, Nannan and Zhu, Tongyu and Wang, Yang and Zhang, Chiyu},
+      journal = {PeerJ},
+      year    = {2023},
+      volume  = {11},
+      pages   = {e14943},
+      doi     = {10.7717/peerj.14943},
+      note    = {PMID: 36915661}
+    }
+
+- title: "Altered vaginal eukaryotic virome is associated with different cervical disease status"
+  authors: "Yanpeng Li, Le Cao, Xiao Han, Yingying Ma, Yanmei Liu, Shujun Gao, Chiyu Zhang"
+  venue: "Virol Sin"
+  year: 2023
+  doi: "10.1016/j.virs.2022.12.004"
+  pmid: "36565811"
+  bibtex: |
+    @article{li2023altered,
+      title   = {Altered vaginal eukaryotic virome is associated with different cervical disease status},
+      author  = {Li, Yanpeng and Cao, Le and Han, Xiao and Ma, Yingying and Liu, Yanmei and Gao, Shujun and Zhang, Chiyu},
+      journal = {Virol Sin},
+      year    = {2023},
+      volume  = {38},
+      number  = {2},
+      pages   = {184-197},
+      doi     = {10.1016/j.virs.2022.12.004},
+      note    = {PMID: 36565811}
+    }
+
+- title: "Longitudinal anellome dynamics in the upper respiratory tract of children with acute respiratory tract infections"
+  authors: "Le Cao, Yingying Ma, Zhenzhou Wan, Bing Li, Weimin Tian, Chiyu Zhang, Yanpeng Li"
+  venue: "Virus Evol"
+  year: 2023
+  doi: "10.1093/ve/vead045"
+  pmid: "37674817"
+  bibtex: |
+    @article{cao2023longitudinal,
+      title   = {Longitudinal anellome dynamics in the upper respiratory tract of children with acute respiratory tract infections},
+      author  = {Cao, Le and Ma, Yingying and Wan, Zhenzhou and Li, Bing and Tian, Weimin and Zhang, Chiyu and Li, Yanpeng},
+      journal = {Virus Evol},
+      year    = {2023},
+      volume  = {9},
+      number  = {2},
+      pages   = {vead045},
+      doi     = {10.1093/ve/vead045},
+      note    = {PMID: 37674817}
+    }
+
+- title: "Multiplex, Real-Time, Point-of-care RT-LAMP for SARS-CoV-2 Detection Using the HFman Probe"
+  authors: "Yajuan Dong, Yongjuan Zhao, Shenwei Li, Zhenzhou Wan, Renfei Lu, Xianguang Yang, Guoying Yu, Julien Reboud, Jonathan M Cooper, Zhengan Tian, Chiyu Zhang"
+  venue: "ACS Sens"
+  year: 2022
+  doi: "10.1021/acssensors.1c02079"
+  pmid: "35192340"
+  bibtex: |
+    @article{dong2022multiplex,
+      title   = {Multiplex, Real-Time, Point-of-care RT-LAMP for SARS-CoV-2 Detection Using the HFman Probe},
+      author  = {Dong, Yajuan and Zhao, Yongjuan and Li, Shenwei and Wan, Zhenzhou and Lu, Renfei and Yang, Xianguang and Yu, Guoying and Reboud, Julien and Cooper, Jonathan M and Tian, Zhengan and Zhang, Chiyu},
+      journal = {ACS Sens},
+      year    = {2022},
+      volume  = {7},
+      number  = {3},
+      pages   = {730-739},
+      doi     = {10.1021/acssensors.1c02079},
+      note    = {PMID: 35192340}
+    }
+
+- title: "An HFman Probe-Based Multiplex Reverse Transcription Loop-Mediated Isothermal Amplification Assay for Simultaneous Detection of Hantaan and Seoul Viruses"
+  authors: "Yi Zeng, Yun Feng, Yongjuan Zhao, Xiaoling Zhang, Lifen Yang, Juan Wang, Zihou Gao, Chiyu Zhang"
+  venue: "Diagnostics (Basel)"
+  year: 2022
+  doi: "10.3390/diagnostics12081925"
+  pmid: "36010275"
+  bibtex: |
+    @article{zeng2022hfman,
+      title   = {An HFman Probe-Based Multiplex Reverse Transcription Loop-Mediated Isothermal Amplification Assay for Simultaneous Detection of Hantaan and Seoul Viruses},
+      author  = {Zeng, Yi and Feng, Yun and Zhao, Yongjuan and Zhang, Xiaoling and Yang, Lifen and Wang, Juan and Gao, Zihou and Zhang, Chiyu},
+      journal = {Diagnostics (Basel)},
+      year    = {2022},
+      volume  = {12},
+      number  = {8},
+      doi     = {10.3390/diagnostics12081925},
+      note    = {PMID: 36010275}
+    }
+
+- title: "Evaluation of the Clinical Effectiveness of Oseltamivir for Influenza Treatment in Children"
+  authors: "Jianru Qin, Jilei Lin, Xiangfei Zhang, Shuhua Yuan, Chiyu Zhang, Yong Yin"
+  venue: "Front Pharmacol"
+  year: 2022
+  doi: "10.3389/fphar.2022.849545"
+  pmid: "35462914"
+  bibtex: |
+    @article{qin2022evaluation,
+      title   = {Evaluation of the Clinical Effectiveness of Oseltamivir for Influenza Treatment in Children},
+      author  = {Qin, Jianru and Lin, Jilei and Zhang, Xiangfei and Yuan, Shuhua and Zhang, Chiyu and Yin, Yong},
+      journal = {Front Pharmacol},
+      year    = {2022},
+      volume  = {13},
+      pages   = {849545},
+      doi     = {10.3389/fphar.2022.849545},
+      note    = {PMID: 35462914}
+    }
+
+- title: "Longitudinal immune profiling reveals dominant epitopes mediating long-term humoral immunity in COVID-19-convalescent individuals"
+  authors: "Min Li, Jiaojiao Liu, Renfei Lu, Yuchao Zhang, Meng Du, Man Xing, Zhenchuan Wu, Xiangyin Kong, Yufei Zhu, Xianchao Zhou, Landian Hu, Chiyu Zhang, Dongming Zhou, Xia Jin"
+  venue: "J Allergy Clin Immunol"
+  year: 2022
+  doi: "10.1016/j.jaci.2022.01.005"
+  pmid: "35074422"
+  bibtex: |
+    @article{li2022longitudinal,
+      title   = {Longitudinal immune profiling reveals dominant epitopes mediating long-term humoral immunity in COVID-19-convalescent individuals},
+      author  = {Li, Min and Liu, Jiaojiao and Lu, Renfei and Zhang, Yuchao and Du, Meng and Xing, Man and Wu, Zhenchuan and Kong, Xiangyin and Zhu, Yufei and Zhou, Xianchao and Hu, Landian and Zhang, Chiyu and Zhou, Dongming and Jin, Xia},
+      journal = {J Allergy Clin Immunol},
+      year    = {2022},
+      volume  = {149},
+      number  = {4},
+      pages   = {1225-1241},
+      doi     = {10.1016/j.jaci.2022.01.005},
+      note    = {PMID: 35074422}
+    }
+
+- title: "Diagnostic strategy of SARS-CoV-2 for containment under China's zero-COVID-19 policy"
+  authors: "Zhenzhou Wan, Renfei Lu, Yongjuan Zhao, Chiyu Zhang"
+  venue: "J Infect"
+  year: 2022
+  doi: "10.1016/j.jinf.2022.04.044"
+  pmid: "35508273"
+  bibtex: |
+    @article{wan2022diagnostic,
+      title   = {Diagnostic strategy of SARS-CoV-2 for containment under China's zero-COVID-19 policy},
+      author  = {Wan, Zhenzhou and Lu, Renfei and Zhao, Yongjuan and Zhang, Chiyu},
+      journal = {J Infect},
+      year    = {2022},
+      volume  = {85},
+      number  = {1},
+      pages   = {e7-e9},
+      doi     = {10.1016/j.jinf.2022.04.044},
+      note    = {PMID: 35508273}
+    }
+
+- title: "COVID-19 public health measures reduce the incidence of respiratory infectious diseases"
+  authors: "Zhenzhou Wan, Yulin Wang, Jiao Liang, Yueqin Cao, Renfei Lu, Chiyu Zhang"
+  venue: "J Infect Dev Ctries"
+  year: 2022
+  doi: "10.3855/jidc.15898"
+  pmid: "35544619"
+  bibtex: |
+    @article{wan2022covid,
+      title   = {COVID-19 public health measures reduce the incidence of respiratory infectious diseases},
+      author  = {Wan, Zhenzhou and Wang, Yulin and Liang, Jiao and Cao, Yueqin and Lu, Renfei and Zhang, Chiyu},
+      journal = {J Infect Dev Ctries},
+      year    = {2022},
+      volume  = {16},
+      number  = {4},
+      pages   = {600-603},
+      doi     = {10.3855/jidc.15898},
+      note    = {PMID: 35544619}
+    }
+
+- title: "A New HIV-1 K28E32-Reverse Transcriptase Variant Associated with the Rapid Expansion of CRF07_BC among Men Who Have Sex with Men"
+  authors: "Jingwan Han, Yan-Heng Zhou, Yingying Ma, Guoxin Zhu, Dong Zhang, Bo Zhu, Tong Cheng, Lanfeng Wang, Jian-Hua Wang, Lin Li, Chiyu Zhang"
+  venue: "Microbiol Spectr"
+  year: 2022
+  doi: "10.1128/spectrum.02545-22"
+  pmid: "36214682"
+  bibtex: |
+    @article{han2022k28e32,
+      title   = {A New HIV-1 K28E32-Reverse Transcriptase Variant Associated with the Rapid Expansion of CRF07_BC among Men Who Have Sex with Men},
+      author  = {Han, Jingwan and Zhou, Yan-Heng and Ma, Yingying and Zhu, Guoxin and Zhang, Dong and Zhu, Bo and Cheng, Tong and Wang, Lanfeng and Wang, Jian-Hua and Li, Lin and Zhang, Chiyu},
+      journal = {Microbiol Spectr},
+      year    = {2022},
+      volume  = {10},
+      number  = {5},
+      pages   = {e0254522},
+      doi     = {10.1128/spectrum.02545-22},
+      note    = {PMID: 36214682}
+    }
+
+- title: "Plasma Virome Reveals Blooms and Transmission of Anellovirus in Intravenous Drug Users with HIV-1, HCV, and/or HBV Infections"
+  authors: "Yanpeng Li, Le Cao, Mei Ye, Rong Xu, Xin Chen, Yingying Ma, Ren-Rong Tian, Feng-Liang Liu, Peng Zhang, Yi-Qun Kuang, Yong-Tang Zheng, Chiyu Zhang"
+  venue: "Microbiol Spectr"
+  year: 2022
+  doi: "10.1128/spectrum.01447-22"
+  pmid: "35758682"
+  bibtex: |
+    @article{li2022plasma,
+      title   = {Plasma Virome Reveals Blooms and Transmission of Anellovirus in Intravenous Drug Users with HIV-1, HCV, and/or HBV Infections},
+      author  = {Li, Yanpeng and Cao, Le and Ye, Mei and Xu, Rong and Chen, Xin and Ma, Yingying and Tian, Ren-Rong and Liu, Feng-Liang and Zhang, Peng and Kuang, Yi-Qun and Zheng, Yong-Tang and Zhang, Chiyu},
+      journal = {Microbiol Spectr},
+      year    = {2022},
+      volume  = {10},
+      number  = {4},
+      pages   = {e0144722},
+      doi     = {10.1128/spectrum.01447-22},
+      note    = {PMID: 35758682}
+    }
+
+- title: "An HFman probe-based reverse transcription loop-mediated isothermal amplification (RT-LAMP) assay for HIV-1 detection"
+  authors: "Xiaoling Zhang, Hanping Li, Ziwei Liu, Yongjuan Zhao, Yi Zeng, Yajuan Dong, Lin Li, Chiyu Zhang"
+  venue: "Mol Cell Probes"
+  year: 2022
+  doi: "10.1016/j.mcp.2022.101834"
+  pmid: "35732248"
+  bibtex: |
+    @article{zhang2022hfman,
+      title   = {An HFman probe-based reverse transcription loop-mediated isothermal amplification (RT-LAMP) assay for HIV-1 detection},
+      author  = {Zhang, Xiaoling and Li, Hanping and Liu, Ziwei and Zhao, Yongjuan and Zeng, Yi and Dong, Yajuan and Li, Lin and Zhang, Chiyu},
+      journal = {Mol Cell Probes},
+      year    = {2022},
+      volume  = {64},
+      pages   = {101834},
+      doi     = {10.1016/j.mcp.2022.101834},
+      note    = {PMID: 35732248}
+    }
+
+- title: "Identification of two novel HIV-1 circulating recombinant forms of CRF111_01C and CRF116_0108 in southwestern Yunnan, China"
+  authors: "Mei Ye, Xin Chen, Lin Duo, Jin Ma, Le Cao, Chiyu Zhang, Yong-Tang Zheng"
+  venue: "Virulence"
+  year: 2022
+  doi: "10.1080/21505594.2021.2010399"
+  pmid: "34951549"
+  bibtex: |
+    @article{ye2022identification,
+      title   = {Identification of two novel HIV-1 circulating recombinant forms of CRF111_01C and CRF116_0108 in southwestern Yunnan, China},
+      author  = {Ye, Mei and Chen, Xin and Duo, Lin and Ma, Jin and Cao, Le and Zhang, Chiyu and Zheng, Yong-Tang},
+      journal = {Virulence},
+      year    = {2022},
+      volume  = {13},
+      number  = {1},
+      pages   = {19-29},
+      doi     = {10.1080/21505594.2021.2010399},
+      note    = {PMID: 34951549}
+    }
+
+- title: "Review of human pegivirus: Prevalence, transmission, pathogenesis, and clinical implication"
+  authors: "Yaqi Yu, Zhenzhou Wan, Jian-Hua Wang, Xianguang Yang, Chiyu Zhang"
+  venue: "Virulence"
+  year: 2022
+  doi: "10.1080/21505594.2022.2029328"
+  pmid: "35132924"
+  bibtex: |
+    @article{yu2022review,
+      title   = {Review of human pegivirus: Prevalence, transmission, pathogenesis, and clinical implication},
+      author  = {Yu, Yaqi and Wan, Zhenzhou and Wang, Jian-Hua and Yang, Xianguang and Zhang, Chiyu},
+      journal = {Virulence},
+      year    = {2022},
+      volume  = {13},
+      number  = {1},
+      pages   = {324-341},
+      doi     = {10.1080/21505594.2022.2029328},
+      note    = {PMID: 35132924}
+    }
+
+- title: "Metagenomic analysis reveals presence of different animal viruses in commercial fetal bovine serum and trypsin"
+  authors: "Peng Zhang, Le Cao, Ying-Ying Ma, Bin Su, Chi-Yu Zhang, Yan-Peng Li"
+  venue: "Zool Res"
+  year: 2022
+  doi: "10.24272/j.issn.2095-8137.2022.093"
+  pmid: "35975611"
+  bibtex: |
+    @article{zhang2022metagenomic,
+      title   = {Metagenomic analysis reveals presence of different animal viruses in commercial fetal bovine serum and trypsin},
+      author  = {Zhang, Peng and Cao, Le and Ma, Ying-Ying and Su, Bin and Zhang, Chi-Yu and Li, Yan-Peng},
+      journal = {Zool Res},
+      year    = {2022},
+      volume  = {43},
+      number  = {5},
+      pages   = {756-766},
+      doi     = {10.24272/j.issn.2095-8137.2022.093},
+      note    = {PMID: 35975611}
+    }
+
+- title: "A rapid variant-tolerant reverse transcription loop-mediated isothermal amplification assay for the point of care detection of HIV-1"
+  authors: "Yingxue Li, Xin Chen, Yongjuan Zhao, Zhenzhou Wan, Yi Zeng, Yingying Ma, Lianqun Zhou, Gaolian Xu, Julien Reboud, Jonathan M Cooper, Chiyu Zhang"
+  venue: "Analyst"
+  year: 2021
+  doi: "10.1039/d1an00598g"
+  pmid: "34323889"
+  bibtex: |
+    @article{li2021rapid,
+      title   = {A rapid variant-tolerant reverse transcription loop-mediated isothermal amplification assay for the point of care detection of HIV-1},
+      author  = {Li, Yingxue and Chen, Xin and Zhao, Yongjuan and Wan, Zhenzhou and Zeng, Yi and Ma, Yingying and Zhou, Lianqun and Xu, Gaolian and Reboud, Julien and Cooper, Jonathan M and Zhang, Chiyu},
+      journal = {Analyst},
+      year    = {2021},
+      volume  = {146},
+      number  = {17},
+      pages   = {5347-5356},
+      doi     = {10.1039/d1an00598g},
+      note    = {PMID: 34323889}
+    }
+
+- title: "Evolutionary dynamics of group A and B respiratory syncytial virus in China, 2009-2018"
+  authors: "Yingying Ma, Haixia Jiang, Zhenzhou Wan, Shenwei Li, Yingxue Li, Wei Wang, Xia Jin, Yanpeng Li, Chiyu Zhang"
+  venue: "Arch Virol"
+  year: 2021
+  doi: "10.1007/s00705-021-05139-2"
+  pmid: "34131849"
+  bibtex: |
+    @article{ma2021evolutionary,
+      title   = {Evolutionary dynamics of group A and B respiratory syncytial virus in China, 2009-2018},
+      author  = {Ma, Yingying and Jiang, Haixia and Wan, Zhenzhou and Li, Shenwei and Li, Yingxue and Wang, Wei and Jin, Xia and Li, Yanpeng and Zhang, Chiyu},
+      journal = {Arch Virol},
+      year    = {2021},
+      volume  = {166},
+      number  = {9},
+      pages   = {2407-2418},
+      doi     = {10.1007/s00705-021-05139-2},
+      note    = {PMID: 34131849}
+    }
+
+- title: "Consistency of spatial dynamics of HIV-1 and HCV among HIV-1/HCV coinfected drug users in China"
+  authors: "Yu Wang, Xin Chen, Mei Ye, Wei Pang, Chiyu Zhang, Si-Dong Xiong, Yong-Tang Zheng"
+  venue: "BMC Infect Dis"
+  year: 2021
+  doi: "10.1186/s12879-021-06711-6"
+  pmid: "34563139"
+  bibtex: |
+    @article{wang2021consistency,
+      title   = {Consistency of spatial dynamics of HIV-1 and HCV among HIV-1/HCV coinfected drug users in China},
+      author  = {Wang, Yu and Chen, Xin and Ye, Mei and Pang, Wei and Zhang, Chiyu and Xiong, Si-Dong and Zheng, Yong-Tang},
+      journal = {BMC Infect Dis},
+      year    = {2021},
+      volume  = {21},
+      number  = {1},
+      pages   = {1001},
+      doi     = {10.1186/s12879-021-06711-6},
+      note    = {PMID: 34563139}
+    }
+
+- title: "Temporal association between human upper respiratory and gut bacterial microbiomes during the course of COVID-19 in adults"
+  authors: "Rong Xu, Renfei Lu, Tao Zhang, Qunfu Wu, Weihua Cai, Xudong Han, Zhenzhou Wan, Xia Jin, Zhigang Zhang, Chiyu Zhang"
+  venue: "Commun Biol"
+  year: 2021
+  doi: "10.1038/s42003-021-01796-w"
+  pmid: "33603076"
+  bibtex: |
+    @article{xu2021temporal,
+      title   = {Temporal association between human upper respiratory and gut bacterial microbiomes during the course of COVID-19 in adults},
+      author  = {Xu, Rong and Lu, Renfei and Zhang, Tao and Wu, Qunfu and Cai, Weihua and Han, Xudong and Wan, Zhenzhou and Jin, Xia and Zhang, Zhigang and Zhang, Chiyu},
+      journal = {Commun Biol},
+      year    = {2021},
+      volume  = {4},
+      number  = {1},
+      pages   = {240},
+      doi     = {10.1038/s42003-021-01796-w},
+      note    = {PMID: 33603076}
+    }
+
+- title: "Potential Achilles heels of SARS-CoV-2 are best displayed by the base order-dependent component of RNA folding energy"
+  authors: "Chiyu Zhang, Donald R Forsdyke"
+  venue: "Comput Biol Chem"
+  year: 2021
+  doi: "10.1016/j.compbiolchem.2021.107570"
+  pmid: "34500325"
+  bibtex: |
+    @article{zhang2021potential,
+      title   = {Potential Achilles heels of SARS-CoV-2 are best displayed by the base order-dependent component of RNA folding energy},
+      author  = {Zhang, Chiyu and Forsdyke, Donald R},
+      journal = {Comput Biol Chem},
+      year    = {2021},
+      volume  = {94},
+      pages   = {107570},
+      doi     = {10.1016/j.compbiolchem.2021.107570},
+      note    = {PMID: 34500325}
+    }
+
+- title: "Progressive deterioration of the upper respiratory tract and the gut microbiomes in children during the early infection stages of COVID-19"
+  authors: "Rong Xu, Pengcheng Liu, Tao Zhang, Qunfu Wu, Mei Zeng, Yingying Ma, Xia Jin, Jin Xu, Zhigang Zhang, Chiyu Zhang"
+  venue: "J Genet Genomics"
+  year: 2021
+  doi: "10.1016/j.jgg.2021.05.004"
+  pmid: "34238684"
+  bibtex: |
+    @article{xu2021progressive,
+      title   = {Progressive deterioration of the upper respiratory tract and the gut microbiomes in children during the early infection stages of COVID-19},
+      author  = {Xu, Rong and Liu, Pengcheng and Zhang, Tao and Wu, Qunfu and Zeng, Mei and Ma, Yingying and Jin, Xia and Xu, Jin and Zhang, Zhigang and Zhang, Chiyu},
+      journal = {J Genet Genomics},
+      year    = {2021},
+      volume  = {48},
+      number  = {9},
+      pages   = {803-814},
+      doi     = {10.1016/j.jgg.2021.05.004},
+      note    = {PMID: 34238684}
+    }
+
+- title: "Rapid antigen detection alone may not be sufficient for early diagnosis and/or mass screening of COVID-19"
+  authors: "Zhenzhou Wan, Yongjuan Zhao, Renfei Lu, Yajuan Dong, Chiyu Zhang"
+  venue: "J Med Virol"
+  year: 2021
+  doi: "10.1002/jmv.27236"
+  pmid: "34314057"
+  bibtex: |
+    @article{wan2021rapid,
+      title   = {Rapid antigen detection alone may not be sufficient for early diagnosis and/or mass screening of COVID-19},
+      author  = {Wan, Zhenzhou and Zhao, Yongjuan and Lu, Renfei and Dong, Yajuan and Zhang, Chiyu},
+      journal = {J Med Virol},
+      year    = {2021},
+      volume  = {93},
+      number  = {12},
+      pages   = {6462-6464},
+      doi     = {10.1002/jmv.27236},
+      note    = {PMID: 34314057}
+    }
+
+- title: "Comparative evaluation of 19 reverse transcription loop-mediated isothermal amplification assays for detection of SARS-CoV-2"
+  authors: "Yajuan Dong, Xiuming Wu, Shenwei Li, Renfei Lu, Yingxue Li, Zhenzhou Wan, Jianru Qin, Guoying Yu, Xia Jin, Chiyu Zhang"
+  venue: "Sci Rep"
+  year: 2021
+  doi: "10.1038/s41598-020-80314-0"
+  pmid: "33536475"
+  bibtex: |
+    @article{dong2021comparative,
+      title   = {Comparative evaluation of 19 reverse transcription loop-mediated isothermal amplification assays for detection of SARS-CoV-2},
+      author  = {Dong, Yajuan and Wu, Xiuming and Li, Shenwei and Lu, Renfei and Li, Yingxue and Wan, Zhenzhou and Qin, Jianru and Yu, Guoying and Jin, Xia and Zhang, Chiyu},
+      journal = {Sci Rep},
+      year    = {2021},
+      volume  = {11},
+      number  = {1},
+      pages   = {2936},
+      doi     = {10.1038/s41598-020-80314-0},
+      note    = {PMID: 33536475}
+    }
+
+- title: "A Novel 2-dimensional Multiplex qPCR Assay for Single-Tube Detection of Nine Human Herpesviruses"
+  authors: "Yingxue Li, Zhenzhou Wan, Lulu Zuo, Shenwei Li, Honglian Liu, Yingying Ma, Lianqun Zhou, Xia Jin, Yuye Li, Chiyu Zhang"
+  venue: "Virol Sin"
+  year: 2021
+  doi: "10.1007/s12250-021-00354-2"
+  pmid: "33635517"
+  bibtex: |
+    @article{li2021novel,
+      title   = {A Novel 2-dimensional Multiplex qPCR Assay for Single-Tube Detection of Nine Human Herpesviruses},
+      author  = {Li, Yingxue and Wan, Zhenzhou and Zuo, Lulu and Li, Shenwei and Liu, Honglian and Ma, Yingying and Zhou, Lianqun and Jin, Xia and Li, Yuye and Zhang, Chiyu},
+      journal = {Virol Sin},
+      year    = {2021},
+      volume  = {36},
+      number  = {4},
+      pages   = {746-754},
+      doi     = {10.1007/s12250-021-00354-2},
+      note    = {PMID: 33635517}
+    }
+
+- title: "HIV-1 Infection Alters the Viral Composition of Plasma in Men Who Have Sex with Men"
+  authors: "Kai Liu, Yanpeng Li, Rong Xu, Yan Zhang, Chenli Zheng, Zhenzhou Wan, Hao Li, Zhengrong Yang, Xia Jin, Pei Hao, Jin Zhao, Chiyu Zhang"
+  venue: "mSphere"
+  year: 2021
+  doi: "10.1128/mSphere.00081-21"
+  pmid: "33952659"
+  bibtex: |
+    @article{liu2021infection,
+      title   = {HIV-1 Infection Alters the Viral Composition of Plasma in Men Who Have Sex with Men},
+      author  = {Liu, Kai and Li, Yanpeng and Xu, Rong and Zhang, Yan and Zheng, Chenli and Wan, Zhenzhou and Li, Hao and Yang, Zhengrong and Jin, Xia and Hao, Pei and Zhao, Jin and Zhang, Chiyu},
+      journal = {mSphere},
+      year    = {2021},
+      volume  = {6},
+      number  = {3},
+      doi     = {10.1128/mSphere.00081-21},
+      note    = {PMID: 33952659}
+    }
+
+- title: "HIV drug resistance and antiretroviral therapy programs in Henan, China-authors' reply"
+  authors: "Lulu Zuo, Jianru Qin, Qinggang Xu, Chiyu Zhang"
+  venue: "EClinicalMedicine"
+  year: 2020
+  doi: "10.1016/j.eclinm.2020.100272"
+  pmid: "32149272"
+  bibtex: |
+    @article{zuo2020drug,
+      title   = {HIV drug resistance and antiretroviral therapy programs in Henan, China-authors' reply},
+      author  = {Zuo, Lulu and Qin, Jianru and Xu, Qinggang and Zhang, Chiyu},
+      journal = {EClinicalMedicine},
+      year    = {2020},
+      volume  = {19},
+      pages   = {100272},
+      doi     = {10.1016/j.eclinm.2020.100272},
+      note    = {PMID: 32149272}
+    }
+
+- title: "Trend of HIV-1 drug resistance in China: A systematic review and meta-analysis of data accumulated over 17 years (2001-2017)"
+  authors: "Lulu Zuo, Kai Liu, Honglian Liu, Yihong Hu, Zhijie Zhang, Jianru Qin, Qinggang Xu, Ke Peng, Xia Jin, Jian-Hua Wang, Chiyu Zhang"
+  venue: "EClinicalMedicine"
+  year: 2020
+  doi: "10.1016/j.eclinm.2019.100238"
+  pmid: "31922125"
+  bibtex: |
+    @article{zuo2020trend,
+      title   = {Trend of HIV-1 drug resistance in China: A systematic review and meta-analysis of data accumulated over 17 years (2001-2017)},
+      author  = {Zuo, Lulu and Liu, Kai and Liu, Honglian and Hu, Yihong and Zhang, Zhijie and Qin, Jianru and Xu, Qinggang and Peng, Ke and Jin, Xia and Wang, Jian-Hua and Zhang, Chiyu},
+      journal = {EClinicalMedicine},
+      year    = {2020},
+      volume  = {18},
+      pages   = {100238},
+      doi     = {10.1016/j.eclinm.2019.100238},
+      note    = {PMID: 31922125}
+    }
+
+- title: "The Phylodynamics of Seasonal Influenza A/H1N1pdm Virus in China Between 2009 and 2019"
+  authors: "Yingying Ma, Kai Liu, Yong Yin, Jianru Qin, Yan-Heng Zhou, Juan Yang, Shenwei Li, Leo L M Poon, Chiyu Zhang"
+  venue: "Front Microbiol"
+  year: 2020
+  doi: "10.3389/fmicb.2020.00735"
+  pmid: "32457705"
+  bibtex: |
+    @article{ma2020phylodynamics,
+      title   = {The Phylodynamics of Seasonal Influenza A/H1N1pdm Virus in China Between 2009 and 2019},
+      author  = {Ma, Yingying and Liu, Kai and Yin, Yong and Qin, Jianru and Zhou, Yan-Heng and Yang, Juan and Li, Shenwei and Poon, Leo L M and Zhang, Chiyu},
+      journal = {Front Microbiol},
+      year    = {2020},
+      volume  = {11},
+      pages   = {735},
+      doi     = {10.3389/fmicb.2020.00735},
+      note    = {PMID: 32457705}
+    }
+
+- title: "HIV-1 Drug Resistance in ART-Naïve Individuals in Myanmar"
+  authors: "Mei Ye, Xin Chen, Yu Wang, Yan-Heng Zhou, Wei Pang, Chiyu Zhang, Yong-Tang Zheng"
+  venue: "Infect Drug Resist"
+  year: 2020
+  doi: "10.2147/IDR.S246462"
+  pmid: "32368103"
+  bibtex: |
+    @article{ye2020drug,
+      title   = {HIV-1 Drug Resistance in ART-Naïve Individuals in Myanmar},
+      author  = {Ye, Mei and Chen, Xin and Wang, Yu and Zhou, Yan-Heng and Pang, Wei and Zhang, Chiyu and Zheng, Yong-Tang},
+      journal = {Infect Drug Resist},
+      year    = {2020},
+      volume  = {13},
+      pages   = {1123-1132},
+      doi     = {10.2147/IDR.S246462},
+      note    = {PMID: 32368103}
+    }
+
+- title: "A Novel Reverse Transcription Loop-Mediated Isothermal Amplification Method for Rapid Detection of SARS-CoV-2"
+  authors: "Renfei Lu, Xiuming Wu, Zhenzhou Wan, Yingxue Li, Xia Jin, Chiyu Zhang"
+  venue: "Int J Mol Sci"
+  year: 2020
+  doi: "10.3390/ijms21082826"
+  pmid: "32325642"
+  bibtex: |
+    @article{lu2020novel,
+      title   = {A Novel Reverse Transcription Loop-Mediated Isothermal Amplification Method for Rapid Detection of SARS-CoV-2},
+      author  = {Lu, Renfei and Wu, Xiuming and Wan, Zhenzhou and Li, Yingxue and Jin, Xia and Zhang, Chiyu},
+      journal = {Int J Mol Sci},
+      year    = {2020},
+      volume  = {21},
+      number  = {8},
+      doi     = {10.3390/ijms21082826},
+      note    = {PMID: 32325642}
+    }
+
+- title: "Epidemiological and clinical characteristics of COVID-19 patients in Nantong, China"
+  authors: "Renfei Lu, Jianru Qin, Yan Wu, Jian Wang, Shengyong Huang, Lijun Tian, Tao Zhang, Xiuming Wu, Songping Huang, Xia Jin, Chiyu Zhang"
+  venue: "J Infect Dev Ctries"
+  year: 2020
+  doi: "10.3855/jidc.12678"
+  pmid: "32525828"
+  bibtex: |
+    @article{lu2020epidemiological,
+      title   = {Epidemiological and clinical characteristics of COVID-19 patients in Nantong, China},
+      author  = {Lu, Renfei and Qin, Jianru and Wu, Yan and Wang, Jian and Huang, Shengyong and Tian, Lijun and Zhang, Tao and Wu, Xiuming and Huang, Songping and Jin, Xia and Zhang, Chiyu},
+      journal = {J Infect Dev Ctries},
+      year    = {2020},
+      volume  = {14},
+      number  = {5},
+      pages   = {440-446},
+      doi     = {10.3855/jidc.12678},
+      note    = {PMID: 32525828}
+    }
+
+- title: "Phylogenetic analyses of dengue virus serotypes imported to Shanghai, China"
+  authors: "Yingying Ma, Shenwei Li, Zhenzhou Wan, Xiaohui Huang, Xia Jin, Zhengan Tian, Chiyu Zhang"
+  venue: "J Travel Med"
+  year: 2020
+  doi: "10.1093/jtm/taaa195"
+  pmid: "33043361"
+  bibtex: |
+    @article{ma2020phylogenetic,
+      title   = {Phylogenetic analyses of dengue virus serotypes imported to Shanghai, China},
+      author  = {Ma, Yingying and Li, Shenwei and Wan, Zhenzhou and Huang, Xiaohui and Jin, Xia and Tian, Zhengan and Zhang, Chiyu},
+      journal = {J Travel Med},
+      year    = {2020},
+      volume  = {27},
+      number  = {7},
+      doi     = {10.1093/jtm/taaa195},
+      note    = {PMID: 33043361}
+    }
+
+- title: "Single-tube detection of nine bacterial antibiotic-resistance genes by a 2-dimensional multiplex qPCR assay based on fluorescence and melting temperature"
+  authors: "Yingxue Li, Ping Xu, Zhenzhou Wan, Hong Du, Xia Jin, Chiyu Zhang"
+  venue: "Mol Biol Rep"
+  year: 2020
+  doi: "10.1007/s11033-020-05789-6"
+  pmid: "32888129"
+  bibtex: |
+    @article{li2020single,
+      title   = {Single-tube detection of nine bacterial antibiotic-resistance genes by a 2-dimensional multiplex qPCR assay based on fluorescence and melting temperature},
+      author  = {Li, Yingxue and Xu, Ping and Wan, Zhenzhou and Du, Hong and Jin, Xia and Zhang, Chiyu},
+      journal = {Mol Biol Rep},
+      year    = {2020},
+      volume  = {47},
+      number  = {10},
+      pages   = {7341-7348},
+      doi     = {10.1007/s11033-020-05789-6},
+      note    = {PMID: 32888129}
+    }
+
+- title: "Development of a Novel Reverse Transcription Loop-Mediated Isothermal Amplification Method for Rapid Detection of SARS-CoV-2"
+  authors: "Renfei Lu, Xiuming Wu, Zhenzhou Wan, Yingxue Li, Lulu Zuo, Jianru Qin, Xia Jin, Chiyu Zhang"
+  venue: "Virol Sin"
+  year: 2020
+  doi: "10.1007/s12250-020-00218-1"
+  pmid: "32239445"
+  bibtex: |
+    @article{lu2020development,
+      title   = {Development of a Novel Reverse Transcription Loop-Mediated Isothermal Amplification Method for Rapid Detection of SARS-CoV-2},
+      author  = {Lu, Renfei and Wu, Xiuming and Wan, Zhenzhou and Li, Yingxue and Zuo, Lulu and Qin, Jianru and Jin, Xia and Zhang, Chiyu},
+      journal = {Virol Sin},
+      year    = {2020},
+      volume  = {35},
+      number  = {3},
+      pages   = {344-347},
+      doi     = {10.1007/s12250-020-00218-1},
+      note    = {PMID: 32239445}
+    }
+
+- title: "Laos is Affected by HIV CRF01_AE and the Newly Identified CRF97_01B"
+  authors: "Xin Chen, Mei Ye, Yu Wang, Chiyu Zhang, Yong-Tang Zheng"
+  venue: "Virol Sin"
+  year: 2020
+  doi: "10.1007/s12250-020-00215-4"
+  pmid: "32232730"
+  bibtex: |
+    @article{chen2020laos,
+      title   = {Laos is Affected by HIV CRF01_AE and the Newly Identified CRF97_01B},
+      author  = {Chen, Xin and Ye, Mei and Wang, Yu and Zhang, Chiyu and Zheng, Yong-Tang},
+      journal = {Virol Sin},
+      year    = {2020},
+      volume  = {35},
+      number  = {5},
+      pages   = {538-547},
+      doi     = {10.1007/s12250-020-00215-4},
+      note    = {PMID: 32232730}
+    }
+
+- title: "National Epidemiology and Evolutionary History of Four Hand, Foot and Mouth Disease-Related Enteroviruses in China from 2008 to 2016"
+  authors: "Xuemin Fu, Zhenzhou Wan, Yanpeng Li, Yihong Hu, Xia Jin, Chiyu Zhang"
+  venue: "Virol Sin"
+  year: 2020
+  doi: "10.1007/s12250-019-00169-2"
+  pmid: "31664644"
+  bibtex: |
+    @article{fu2020national,
+      title   = {National Epidemiology and Evolutionary History of Four Hand, Foot and Mouth Disease-Related Enteroviruses in China from 2008 to 2016},
+      author  = {Fu, Xuemin and Wan, Zhenzhou and Li, Yanpeng and Hu, Yihong and Jin, Xia and Zhang, Chiyu},
+      journal = {Virol Sin},
+      year    = {2020},
+      volume  = {35},
+      number  = {1},
+      pages   = {21-33},
+      doi     = {10.1007/s12250-019-00169-2},
+      note    = {PMID: 31664644}
+    }
+
+- title: "X-Linked RNA-Binding Motif Protein Modulates HIV-1 Infection of CD4+ T Cells by Maintaining the Trimethylation of Histone H3 Lysine 9 at the Downstream Region of the 5' Long Terminal Repeat of HIV Proviral DNA"
+  authors: "Li Ma, Qing-An Jiang, Li Sun, Xianguang Yang, Hai Huang, Xia Jin, Chiyu Zhang, Jian-Hua Wang"
+  venue: "mBio"
+  year: 2020
+  doi: "10.1128/mBio.03424-19"
+  pmid: "32317327"
+  bibtex: |
+    @article{ma2020linked,
+      title   = {X-Linked RNA-Binding Motif Protein Modulates HIV-1 Infection of CD4+ T Cells by Maintaining the Trimethylation of Histone H3 Lysine 9 at the Downstream Region of the 5' Long Terminal Repeat of HIV Proviral DNA},
+      author  = {Ma, Li and Jiang, Qing-An and Sun, Li and Yang, Xianguang and Huang, Hai and Jin, Xia and Zhang, Chiyu and Wang, Jian-Hua},
+      journal = {mBio},
+      year    = {2020},
+      volume  = {11},
+      number  = {2},
+      doi     = {10.1128/mBio.03424-19},
+      note    = {PMID: 32317327}
+    }
+
+- title: "A Mismatch-tolerant RT-LAMP Method for Molecular Diagnosis of Highly Variable Viruses"
+  authors: "Yingxue Li, Yi Zhou, Yingying Ma, Rong Xu, Xia Jin, Chiyu Zhang"
+  venue: "Bio Protoc"
+  year: 2019
+  doi: "10.21769/BioProtoc.3415"
+  pmid: "33654914"
+  bibtex: |
+    @article{li2019mismatch,
+      title   = {A Mismatch-tolerant RT-LAMP Method for Molecular Diagnosis of Highly Variable Viruses},
+      author  = {Li, Yingxue and Zhou, Yi and Ma, Yingying and Xu, Rong and Jin, Xia and Zhang, Chiyu},
+      journal = {Bio Protoc},
+      year    = {2019},
+      volume  = {9},
+      number  = {21},
+      pages   = {e3415},
+      doi     = {10.21769/BioProtoc.3415},
+      note    = {PMID: 33654914}
+    }
+
+- title: "A mismatch-tolerant RT-quantitative PCR: application to broad-spectrum detection of respiratory syncytial virus"
+  authors: "Yingxue Li, Zhenzhou Wan, Yihong Hu, Yi Zhou, Qin Chen, Chiyu Zhang"
+  venue: "Biotechniques"
+  year: 2019
+  doi: "10.2144/btn-2018-0184"
+  pmid: "31050303"
+  bibtex: |
+    @article{li2019mismatchb,
+      title   = {A mismatch-tolerant RT-quantitative PCR: application to broad-spectrum detection of respiratory syncytial virus},
+      author  = {Li, Yingxue and Wan, Zhenzhou and Hu, Yihong and Zhou, Yi and Chen, Qin and Zhang, Chiyu},
+      journal = {Biotechniques},
+      year    = {2019},
+      volume  = {66},
+      number  = {5},
+      pages   = {225-230},
+      doi     = {10.2144/btn-2018-0184},
+      note    = {PMID: 31050303}
+    }
+
+- title: "Gemykibivirus Genome in Lower Respiratory Tract of Elderly Woman With Unexplained Acute Respiratory Distress Syndrome"
+  authors: "Jian Wang, Yanpeng Li, Xi He, Jinmin Ma, Wenxin Hong, Fengyu Hu, Lingzhai Zhao, Qiongfang Li, Jianhui Zhang, Chiyu Zhang, Fuchun Zhang"
+  venue: "Clin Infect Dis"
+  year: 2019
+  doi: "10.1093/cid/ciz072"
+  pmid: "30715242"
+  bibtex: |
+    @article{wang2019gemykibivirus,
+      title   = {Gemykibivirus Genome in Lower Respiratory Tract of Elderly Woman With Unexplained Acute Respiratory Distress Syndrome},
+      author  = {Wang, Jian and Li, Yanpeng and He, Xi and Ma, Jinmin and Hong, Wenxin and Hu, Fengyu and Zhao, Lingzhai and Li, Qiongfang and Zhang, Jianhui and Zhang, Chiyu and Zhang, Fuchun},
+      journal = {Clin Infect Dis},
+      year    = {2019},
+      volume  = {69},
+      number  = {5},
+      pages   = {861-864},
+      doi     = {10.1093/cid/ciz072},
+      note    = {PMID: 30715242}
+    }
+
+- title: "A Mismatch-Tolerant Reverse Transcription Loop-Mediated Isothermal Amplification Method and Its Application on Simultaneous Detection of All Four Serotype of Dengue Viruses"
+  authors: "Yi Zhou, Zhenzhou Wan, Shuting Yang, Yingxue Li, Min Li, Binghui Wang, Yihong Hu, Xueshan Xia, Xia Jin, Na Yu, Chiyu Zhang"
+  venue: "Front Microbiol"
+  year: 2019
+  doi: "10.3389/fmicb.2019.01056"
+  pmid: "31139171"
+  bibtex: |
+    @article{zhou2019mismatch,
+      title   = {A Mismatch-Tolerant Reverse Transcription Loop-Mediated Isothermal Amplification Method and Its Application on Simultaneous Detection of All Four Serotype of Dengue Viruses},
+      author  = {Zhou, Yi and Wan, Zhenzhou and Yang, Shuting and Li, Yingxue and Li, Min and Wang, Binghui and Hu, Yihong and Xia, Xueshan and Jin, Xia and Yu, Na and Zhang, Chiyu},
+      journal = {Front Microbiol},
+      year    = {2019},
+      volume  = {10},
+      pages   = {1056},
+      doi     = {10.3389/fmicb.2019.01056},
+      note    = {PMID: 31139171}
+    }
+
+- title: "Identification of a New HCV Subtype 6xg Among Injection Drug Users in Kachin, Myanmar"
+  authors: "Mei Ye, Xin Chen, Yu Wang, Lin Duo, Chiyu Zhang, Yong-Tang Zheng"
+  venue: "Front Microbiol"
+  year: 2019
+  doi: "10.3389/fmicb.2019.00814"
+  pmid: "31057519"
+  bibtex: |
+    @article{ye2019identification,
+      title   = {Identification of a New HCV Subtype 6xg Among Injection Drug Users in Kachin, Myanmar},
+      author  = {Ye, Mei and Chen, Xin and Wang, Yu and Duo, Lin and Zhang, Chiyu and Zheng, Yong-Tang},
+      journal = {Front Microbiol},
+      year    = {2019},
+      volume  = {10},
+      pages   = {814},
+      doi     = {10.3389/fmicb.2019.00814},
+      note    = {PMID: 31057519}
+    }
+
+- title: "High proportion of coxsackievirus B3 genotype A in hand, foot and mouth disease in Zhenjiang, China, 2011-2016"
+  authors: "Xuemin Fu, Lingxiang Mao, Zhenzhou Wan, Rong Xu, Yingying Ma, Li Shen, Xia Jin, Chiyu Zhang"
+  venue: "Int J Infect Dis"
+  year: 2019
+  doi: "10.1016/j.ijid.2019.07.012"
+  pmid: "31330324"
+  bibtex: |
+    @article{fu2019high,
+      title   = {High proportion of coxsackievirus B3 genotype A in hand, foot and mouth disease in Zhenjiang, China, 2011-2016},
+      author  = {Fu, Xuemin and Mao, Lingxiang and Wan, Zhenzhou and Xu, Rong and Ma, Yingying and Shen, Li and Jin, Xia and Zhang, Chiyu},
+      journal = {Int J Infect Dis},
+      year    = {2019},
+      volume  = {87},
+      pages   = {1-7},
+      doi     = {10.1016/j.ijid.2019.07.012},
+      note    = {PMID: 31330324}
+    }
+
+- title: "A quite sensitive fluorescent loop-mediated isothermal amplification for rapid detection of respiratory syncytial virus"
+  authors: "Yihong Hu, Zhenzhou Wan, Yonglin Mu, Yi Zhou, Jia Liu, Ke Lan, Chiyu Zhang"
+  venue: "J Infect Dev Ctries"
+  year: 2019
+  doi: "10.3855/jidc.11549"
+  pmid: "32088701"
+  bibtex: |
+    @article{hu2019quite,
+      title   = {A quite sensitive fluorescent loop-mediated isothermal amplification for rapid detection of respiratory syncytial virus},
+      author  = {Hu, Yihong and Wan, Zhenzhou and Mu, Yonglin and Zhou, Yi and Liu, Jia and Lan, Ke and Zhang, Chiyu},
+      journal = {J Infect Dev Ctries},
+      year    = {2019},
+      volume  = {13},
+      number  = {12},
+      pages   = {1135-1141},
+      doi     = {10.3855/jidc.11549},
+      note    = {PMID: 32088701}
+    }
 
 - title: "Altered respiratory virome and serum cytokine profile associated with recurrent respiratory tract infections in children"
-  venue: "Nature Communications"
+  authors: "Yanpeng Li, Xuemin Fu, Jinmin Ma, Jianhui Zhang, Yihong Hu, Wei Dong, Zhenzhou Wan, Qiongfang Li, Yi-Qun Kuang, Ke Lan, Xia Jin, Jian-Hua Wang, Chiyu Zhang"
+  venue: "Nat Commun"
   year: 2019
-  type: journal
+  doi: "10.1038/s41467-019-10294-x"
+  pmid: "31123265"
   tags: [virome-discovery]
   selected: true
+  bibtex: |
+    @article{li2019altered,
+      title   = {Altered respiratory virome and serum cytokine profile associated with recurrent respiratory tract infections in children},
+      author  = {Li, Yanpeng and Fu, Xuemin and Ma, Jinmin and Zhang, Jianhui and Hu, Yihong and Dong, Wei and Wan, Zhenzhou and Li, Qiongfang and Kuang, Yi-Qun and Lan, Ke and Jin, Xia and Wang, Jian-Hua and Zhang, Chiyu},
+      journal = {Nat Commun},
+      year    = {2019},
+      volume  = {10},
+      number  = {1},
+      pages   = {2288},
+      doi     = {10.1038/s41467-019-10294-x},
+      note    = {PMID: 31123265}
+    }
+
+- title: "The dynamics of the hand, foot and mouth disease epidemic from 2008 to 2016 in Zhenjiang city, China"
+  authors: "Lingxiang Mao, Xuemin Fu, Jing Wu, Li Shen, Jiaqi Gu, Zhaohu Yuan, Jianguo Chen, Xinran Zou, Chiyu Zhang"
+  venue: "Future Microbiol"
+  year: 2018
+  doi: "10.2217/fmb-2018-0063"
+  pmid: "29634358"
+  bibtex: |
+    @article{mao2018dynamics,
+      title   = {The dynamics of the hand, foot and mouth disease epidemic from 2008 to 2016 in Zhenjiang city, China},
+      author  = {Mao, Lingxiang and Fu, Xuemin and Wu, Jing and Shen, Li and Gu, Jiaqi and Yuan, Zhaohu and Chen, Jianguo and Zou, Xinran and Zhang, Chiyu},
+      journal = {Future Microbiol},
+      year    = {2018},
+      volume  = {13},
+      pages   = {1029-1040},
+      doi     = {10.2217/fmb-2018-0063},
+      note    = {PMID: 29634358}
+    }
+
+- title: "Metagenomic analysis identified co-infection with human rhinovirus C and bocavirus 1 in an adult suffering from severe pneumonia"
+  authors: "Yanpeng Li, Xilong Deng, Fengyu Hu, Jian Wang, Ying Liu, Huang Huang, Jinmin Ma, Jianhui Zhang, Fuchun Zhang, Chiyu Zhang"
+  venue: "J Infect"
+  year: 2018
+  doi: "10.1016/j.jinf.2017.10.012"
+  pmid: "29111306"
+  bibtex: |
+    @article{li2018metagenomic,
+      title   = {Metagenomic analysis identified co-infection with human rhinovirus C and bocavirus 1 in an adult suffering from severe pneumonia},
+      author  = {Li, Yanpeng and Deng, Xilong and Hu, Fengyu and Wang, Jian and Liu, Ying and Huang, Huang and Ma, Jinmin and Zhang, Jianhui and Zhang, Fuchun and Zhang, Chiyu},
+      journal = {J Infect},
+      year    = {2018},
+      volume  = {76},
+      number  = {3},
+      pages   = {311-313},
+      doi     = {10.1016/j.jinf.2017.10.012},
+      note    = {PMID: 29111306}
+    }
+
+- title: "Non-Chinese Immigrants: Challenge Faced by Yunnan of China to Achieve the 90-90-90 Goals"
+  authors: "Xin Chen, Lin Duo, Mei Ye, Chiyu Zhang, Yong-Tang Zheng"
+  venue: "Virol Sin"
+  year: 2018
+  doi: "10.1007/s12250-018-0038-x"
+  pmid: "29931513"
+  bibtex: |
+    @article{chen2018chinese,
+      title   = {Non-Chinese Immigrants: Challenge Faced by Yunnan of China to Achieve the 90-90-90 Goals},
+      author  = {Chen, Xin and Duo, Lin and Ye, Mei and Zhang, Chiyu and Zheng, Yong-Tang},
+      journal = {Virol Sin},
+      year    = {2018},
+      volume  = {33},
+      number  = {3},
+      pages   = {291-293},
+      doi     = {10.1007/s12250-018-0038-x},
+      note    = {PMID: 29931513}
+    }
+
+- title: "Burmese injecting drug users in Yunnan play a pivotal role in the cross-border transmission of HIV-1 in the China-Myanmar border region"
+  authors: "Xin Chen, Yan-Heng Zhou, Mei Ye, Yu Wang, Lin Duo, Wei Pang, Chiyu Zhang, Yong-Tang Zheng"
+  venue: "Virulence"
+  year: 2018
+  doi: "10.1080/21505594.2018.1496777"
+  pmid: "30001176"
+  bibtex: |
+    @article{chen2018burmese,
+      title   = {Burmese injecting drug users in Yunnan play a pivotal role in the cross-border transmission of HIV-1 in the China-Myanmar border region},
+      author  = {Chen, Xin and Zhou, Yan-Heng and Ye, Mei and Wang, Yu and Duo, Lin and Pang, Wei and Zhang, Chiyu and Zheng, Yong-Tang},
+      journal = {Virulence},
+      year    = {2018},
+      volume  = {9},
+      number  = {1},
+      pages   = {1195-1204},
+      doi     = {10.1080/21505594.2018.1496777},
+      note    = {PMID: 30001176}
+    }
+
+- title: "First Appearance of HIV-1 CRF07_BC and CRF08_BC Outside China"
+  authors: "Xin Chen, Mei Ye, Wei Pang, Davey M Smith, Chiyu Zhang, Yong-Tang Zheng"
+  venue: "AIDS Res Hum Retroviruses"
+  year: 2017
+  doi: "10.1089/AID.2016.0169"
+  pmid: "27392826"
+  bibtex: |
+    @article{chen2017first,
+      title   = {First Appearance of HIV-1 CRF07_BC and CRF08_BC Outside China},
+      author  = {Chen, Xin and Ye, Mei and Pang, Wei and Smith, Davey M and Zhang, Chiyu and Zheng, Yong-Tang},
+      journal = {AIDS Res Hum Retroviruses},
+      year    = {2017},
+      volume  = {33},
+      number  = {1},
+      pages   = {74-76},
+      doi     = {10.1089/AID.2016.0169},
+      note    = {PMID: 27392826}
+    }
+
+- title: "Identification of Two New HIV-1 Circulating Recombinant Forms (CRF87_cpx and CRF88_BC) from Reported Unique Recombinant Forms in Asia"
+  authors: "Yihong Hu, Zhenzhou Wan, Yan-Heng Zhou, Davey Smith, Yong-Tang Zheng, Chiyu Zhang"
+  venue: "AIDS Res Hum Retroviruses"
+  year: 2017
+  doi: "10.1089/AID.2016.0252"
+  pmid: "27762598"
+  bibtex: |
+    @article{hu2017identification,
+      title   = {Identification of Two New HIV-1 Circulating Recombinant Forms (CRF87_cpx and CRF88_BC) from Reported Unique Recombinant Forms in Asia},
+      author  = {Hu, Yihong and Wan, Zhenzhou and Zhou, Yan-Heng and Smith, Davey and Zheng, Yong-Tang and Zhang, Chiyu},
+      journal = {AIDS Res Hum Retroviruses},
+      year    = {2017},
+      volume  = {33},
+      number  = {4},
+      pages   = {353-358},
+      doi     = {10.1089/AID.2016.0252},
+      note    = {PMID: 27762598}
+    }
+
+- title: "Amino acids at positions 3, 168, and 169 are associated with the ability of Nef proteins from HIV-1 CRF01_AE to downmodulate CD4"
+  authors: "Wen-Dong Kuang, Yan-Heng Zhou, Ping Zhong, Chiyu Zhang, Jian-Hua Wang"
+  venue: "J Med Virol"
+  year: 2017
+  doi: "10.1002/jmv.24851"
+  pmid: "28500742"
+  bibtex: |
+    @article{kuang2017amino,
+      title   = {Amino acids at positions 3, 168, and 169 are associated with the ability of Nef proteins from HIV-1 CRF01_AE to downmodulate CD4},
+      author  = {Kuang, Wen-Dong and Zhou, Yan-Heng and Zhong, Ping and Zhang, Chiyu and Wang, Jian-Hua},
+      journal = {J Med Virol},
+      year    = {2017},
+      volume  = {89},
+      number  = {10},
+      pages   = {1788-1795},
+      doi     = {10.1002/jmv.24851},
+      note    = {PMID: 28500742}
+    }
+
+- title: "A novel quantitative PCR mediated by high-fidelity DNA polymerase"
+  authors: "Mengling Zhang, Kyle Liu, Yihong Hu, Yi Lin, Yang Li, Ping Zhong, Xia Jin, Xiaoli Zhu, Chiyu Zhang"
+  venue: "Sci Rep"
+  year: 2017
+  doi: "10.1038/s41598-017-10782-4"
+  pmid: "28871131"
+  bibtex: |
+    @article{zhang2017novel,
+      title   = {A novel quantitative PCR mediated by high-fidelity DNA polymerase},
+      author  = {Zhang, Mengling and Liu, Kyle and Hu, Yihong and Lin, Yi and Li, Yang and Zhong, Ping and Jin, Xia and Zhu, Xiaoli and Zhang, Chiyu},
+      journal = {Sci Rep},
+      year    = {2017},
+      volume  = {7},
+      number  = {1},
+      pages   = {10365},
+      doi     = {10.1038/s41598-017-10782-4},
+      note    = {PMID: 28871131}
+    }
+
+- title: "First description of two new HIV-1 recombinant forms CRF82_cpx and CRF83_cpx among drug users in Northern Myanmar"
+  authors: "Xin Chen, Mei Ye, Lin Duo, Wei Pang, Davey Smith, Chiyu Zhang, Yong-Tang Zheng"
+  venue: "Virulence"
+  year: 2017
+  doi: "10.1080/21505594.2016.1226722"
+  pmid: "27574950"
+  bibtex: |
+    @article{chen2017firstb,
+      title   = {First description of two new HIV-1 recombinant forms CRF82_cpx and CRF83_cpx among drug users in Northern Myanmar},
+      author  = {Chen, Xin and Ye, Mei and Duo, Lin and Pang, Wei and Smith, Davey and Zhang, Chiyu and Zheng, Yong-Tang},
+      journal = {Virulence},
+      year    = {2017},
+      volume  = {8},
+      number  = {5},
+      pages   = {497-503},
+      doi     = {10.1080/21505594.2016.1226722},
+      note    = {PMID: 27574950}
+    }
+
+- title: "Epidemiological and clinical characteristics of respiratory viral infections in children in Shanghai, China"
+  authors: "Wei Dong, Qianqian Chen, Yihong Hu, Dongping He, Jia Liu, Huajie Yan, Ke Lan, Chiyu Zhang"
+  venue: "Arch Virol"
+  year: 2016
+  doi: "10.1007/s00705-016-2866-z"
+  pmid: "27138548"
+  bibtex: |
+    @article{dong2016epidemiological,
+      title   = {Epidemiological and clinical characteristics of respiratory viral infections in children in Shanghai, China},
+      author  = {Dong, Wei and Chen, Qianqian and Hu, Yihong and He, Dongping and Liu, Jia and Yan, Huajie and Lan, Ke and Zhang, Chiyu},
+      journal = {Arch Virol},
+      year    = {2016},
+      volume  = {161},
+      number  = {7},
+      pages   = {1907-13},
+      doi     = {10.1007/s00705-016-2866-z},
+      note    = {PMID: 27138548}
+    }
+
+- title: "A Melting Curve-Based Multiplex RT-qPCR Assay for Simultaneous Detection of Four Human Coronaviruses"
+  authors: "Zhenzhou Wan, Ya'nan Zhang, Zhixiang He, Jia Liu, Ke Lan, Yihong Hu, Chiyu Zhang"
+  venue: "Int J Mol Sci"
+  year: 2016
+  doi: "10.3390/ijms17111880"
+  pmid: "27886052"
+  bibtex: |
+    @article{wan2016melting,
+      title   = {A Melting Curve-Based Multiplex RT-qPCR Assay for Simultaneous Detection of Four Human Coronaviruses},
+      author  = {Wan, Zhenzhou and Zhang, Ya'nan and He, Zhixiang and Liu, Jia and Lan, Ke and Hu, Yihong and Zhang, Chiyu},
+      journal = {Int J Mol Sci},
+      year    = {2016},
+      volume  = {17},
+      number  = {11},
+      doi     = {10.3390/ijms17111880},
+      note    = {PMID: 27886052}
+    }
+
+- title: "Subtype distribution of hepatitis C virus in Jiangsu, China"
+  authors: "Yinle Qi, Qianqian Chen, Fangyuan Hao, Zhenzhou Wan, Hongxiong Guo, Renfei Lu, Lingxiang Mao, Hong Du, Jian Lu, Chiyu Zhang"
+  venue: "J Med Virol"
+  year: 2016
+  doi: "10.1002/jmv.24356"
+  pmid: "26288243"
+  bibtex: |
+    @article{qi2016subtype,
+      title   = {Subtype distribution of hepatitis C virus in Jiangsu, China},
+      author  = {Qi, Yinle and Chen, Qianqian and Hao, Fangyuan and Wan, Zhenzhou and Guo, Hongxiong and Lu, Renfei and Mao, Lingxiang and Du, Hong and Lu, Jian and Zhang, Chiyu},
+      journal = {J Med Virol},
+      year    = {2016},
+      volume  = {88},
+      number  = {3},
+      pages   = {498-505},
+      doi     = {10.1002/jmv.24356},
+      note    = {PMID: 26288243}
+    }
+
+- title: "A novel real-time reverse transcription-polymerase chain reaction assay with partially double-stranded linear DNA probe for sensitive detection of hepatitis C viral RNA"
+  authors: "Tianfu Liu, Zhenzhou Wan, Jia Liu, Lingyi Zhang, Yanheng Zhou, Ke Lan, Yihong Hu, Chiyu Zhang"
+  venue: "J Virol Methods"
+  year: 2016
+  doi: "10.1016/j.jviromet.2016.07.015"
+  pmid: "27451264"
+  bibtex: |
+    @article{liu2016novel,
+      title   = {A novel real-time reverse transcription-polymerase chain reaction assay with partially double-stranded linear DNA probe for sensitive detection of hepatitis C viral RNA},
+      author  = {Liu, Tianfu and Wan, Zhenzhou and Liu, Jia and Zhang, Lingyi and Zhou, Yanheng and Lan, Ke and Hu, Yihong and Zhang, Chiyu},
+      journal = {J Virol Methods},
+      year    = {2016},
+      volume  = {236},
+      pages   = {132-138},
+      doi     = {10.1016/j.jviromet.2016.07.015},
+      note    = {PMID: 27451264}
+    }
+
+- title: "HCV Diversity among Chinese and Burmese IDUs in Dehong, Yunnan, China"
+  authors: "Zhenzhou Wan, Qianqian Chen, Xin Chen, Lin Duo, Peilu Li, Yong-Tang Zheng, Chiyu Zhang"
+  venue: "PLoS One"
+  year: 2016
+  doi: "10.1371/journal.pone.0163062"
+  pmid: "27657722"
+  bibtex: |
+    @article{wan2016diversity,
+      title   = {HCV Diversity among Chinese and Burmese IDUs in Dehong, Yunnan, China},
+      author  = {Wan, Zhenzhou and Chen, Qianqian and Chen, Xin and Duo, Lin and Li, Peilu and Zheng, Yong-Tang and Zhang, Chiyu},
+      journal = {PLoS One},
+      year    = {2016},
+      volume  = {11},
+      number  = {9},
+      pages   = {e0163062},
+      doi     = {10.1371/journal.pone.0163062},
+      note    = {PMID: 27657722}
+    }
+
+- title: "Phylogeographic analysis of severe fever with thrombocytopenia syndrome virus from Zhoushan Islands, China: implication for transmission across the ocean"
+  authors: "Yongfeng Fu, Shibo Li, Zhao Zhang, Suqin Man, Xueping Li, Wenhong Zhang, Chiyu Zhang, Xunjia Cheng"
+  venue: "Sci Rep"
+  year: 2016
+  doi: "10.1038/srep19563"
+  pmid: "26806841"
+  bibtex: |
+    @article{fu2016phylogeographic,
+      title   = {Phylogeographic analysis of severe fever with thrombocytopenia syndrome virus from Zhoushan Islands, China: implication for transmission across the ocean},
+      author  = {Fu, Yongfeng and Li, Shibo and Zhang, Zhao and Man, Suqin and Li, Xueping and Zhang, Wenhong and Zhang, Chiyu and Cheng, Xunjia},
+      journal = {Sci Rep},
+      year    = {2016},
+      volume  = {6},
+      pages   = {19563},
+      doi     = {10.1038/srep19563},
+      note    = {PMID: 26806841}
+    }
+
+- title: "The dynamics of the HIV epidemic among men who have sex with men (MSM) from 2005 to 2012 in Shenzhen, China"
+  authors: "Jin Zhao, Lin Chen, Antoine Chaillon, Chenli Zheng, Wende Cai, Zhengrong Yang, Guilian Li, Yongxia Gan, Xiaohui Wang, Yihong Hu, Ping Zhong, Chiyu Zhang, Davey M Smith"
+  venue: "Sci Rep"
+  year: 2016
+  doi: "10.1038/srep28703"
+  pmid: "27352965"
+  bibtex: |
+    @article{zhao2016dynamics,
+      title   = {The dynamics of the HIV epidemic among men who have sex with men (MSM) from 2005 to 2012 in Shenzhen, China},
+      author  = {Zhao, Jin and Chen, Lin and Chaillon, Antoine and Zheng, Chenli and Cai, Wende and Yang, Zhengrong and Li, Guilian and Gan, Yongxia and Wang, Xiaohui and Hu, Yihong and Zhong, Ping and Zhang, Chiyu and Smith, Davey M},
+      journal = {Sci Rep},
+      year    = {2016},
+      volume  = {6},
+      pages   = {28703},
+      doi     = {10.1038/srep28703},
+      note    = {PMID: 27352965}
+    }
+
+- title: "The variances of Sp1 and NF-κB elements correlate with the greater capacity of Chinese HIV-1 B'-LTR for driving gene expression"
+  authors: "Di Qu, Chuan Li, Feng Sang, Qiang Li, Zhi-Qiang Jiang, Li-Ran Xu, Hui-Jun Guo, Chiyu Zhang, Jian-Hua Wang"
+  venue: "Sci Rep"
+  year: 2016
+  doi: "10.1038/srep34532"
+  pmid: "27698388"
+  bibtex: |
+    @article{qu2016variances,
+      title   = {The variances of Sp1 and NF-κB elements correlate with the greater capacity of Chinese HIV-1 B'-LTR for driving gene expression},
+      author  = {Qu, Di and Li, Chuan and Sang, Feng and Li, Qiang and Jiang, Zhi-Qiang and Xu, Li-Ran and Guo, Hui-Jun and Zhang, Chiyu and Wang, Jian-Hua},
+      journal = {Sci Rep},
+      year    = {2016},
+      volume  = {6},
+      pages   = {34532},
+      doi     = {10.1038/srep34532},
+      note    = {PMID: 27698388}
+    }
+
+- title: "Near Full-Length Identification of a Novel HIV-1 CRF01_AE/B/C Recombinant in Northern Myanmar"
+  authors: "Yan-Heng Zhou, Xin Chen, Yue-Bo Liang, Wei Pang, Wei-Hong Qin, Chiyu Zhang, Yong-Tang Zheng"
+  venue: "AIDS Res Hum Retroviruses"
+  year: 2015
+  doi: "10.1089/AID.2015.0021"
+  pmid: "25970165"
+  bibtex: |
+    @article{zhou2015near,
+      title   = {Near Full-Length Identification of a Novel HIV-1 CRF01_AE/B/C Recombinant in Northern Myanmar},
+      author  = {Zhou, Yan-Heng and Chen, Xin and Liang, Yue-Bo and Pang, Wei and Qin, Wei-Hong and Zhang, Chiyu and Zheng, Yong-Tang},
+      journal = {AIDS Res Hum Retroviruses},
+      year    = {2015},
+      volume  = {31},
+      number  = {8},
+      pages   = {845-50},
+      doi     = {10.1089/AID.2015.0021},
+      note    = {PMID: 25970165}
+    }
+
+- title: "Phylogenetic analysis of the major causative agents of hand, foot and mouth disease in Suzhou City, Jiangsu province, China, in 2012-2013"
+  authors: "Chao Zhang, Rui Zhu, Yong Yang, Yudan Chi, Jieyun Yin, Xinying Tang, Luogang Yu, Chiyu Zhang, Zhong Huang, Dongming Zhou"
+  venue: "Emerg Microbes Infect"
+  year: 2015
+  doi: "10.1038/emi.2015.12"
+  pmid: "26038764"
+  bibtex: |
+    @article{zhang2015phylogenetic,
+      title   = {Phylogenetic analysis of the major causative agents of hand, foot and mouth disease in Suzhou City, Jiangsu province, China, in 2012-2013},
+      author  = {Zhang, Chao and Zhu, Rui and Yang, Yong and Chi, Yudan and Yin, Jieyun and Tang, Xinying and Yu, Luogang and Zhang, Chiyu and Huang, Zhong and Zhou, Dongming},
+      journal = {Emerg Microbes Infect},
+      year    = {2015},
+      volume  = {4},
+      number  = {2},
+      pages   = {e12},
+      doi     = {10.1038/emi.2015.12},
+      note    = {PMID: 26038764}
+    }
+
+- title: "Characterization of the major bacterial-fungal populations colonizing dandruff scalps in Shanghai, China, shows microbial disequilibrium"
+  authors: "Lili Wang, Cécile Clavaud, Avner Bar-Hen, Meng Cui, Jun Gao, Yuanyuan Liu, Chen Liu, Nakako Shibagaki, Audrey Guéniche, Roland Jourdain, Ke Lan, Chiyu Zhang, Ralf Altmeyer, Lionel Breton"
+  venue: "Exp Dermatol"
+  year: 2015
+  doi: "10.1111/exd.12684"
+  pmid: "25739873"
+  bibtex: |
+    @article{wang2015characterization,
+      title   = {Characterization of the major bacterial-fungal populations colonizing dandruff scalps in Shanghai, China, shows microbial disequilibrium},
+      author  = {Wang, Lili and Clavaud, Cécile and Bar-Hen, Avner and Cui, Meng and Gao, Jun and Liu, Yuanyuan and Liu, Chen and Shibagaki, Nakako and Guéniche, Audrey and Jourdain, Roland and Lan, Ke and Zhang, Chiyu and Altmeyer, Ralf and Breton, Lionel},
+      journal = {Exp Dermatol},
+      year    = {2015},
+      volume  = {24},
+      number  = {5},
+      pages   = {398-400},
+      doi     = {10.1111/exd.12684},
+      note    = {PMID: 25739873}
+    }
+
+- title: "Complete Genome Sequence of Human Respiratory Syncytial Virus from Shanghai, China"
+  authors: "Xuemin Fu, Yanwei Cheng, Zhixiang He, Wei Dong, Ke Lan, Chiyu Zhang, Yihong Hu"
+  venue: "Genome Announc"
+  year: 2015
+  doi: "10.1128/genomeA.00989-15"
+  pmid: "26358591"
+  bibtex: |
+    @article{fu2015complete,
+      title   = {Complete Genome Sequence of Human Respiratory Syncytial Virus from Shanghai, China},
+      author  = {Fu, Xuemin and Cheng, Yanwei and He, Zhixiang and Dong, Wei and Lan, Ke and Zhang, Chiyu and Hu, Yihong},
+      journal = {Genome Announc},
+      year    = {2015},
+      volume  = {3},
+      number  = {5},
+      doi     = {10.1128/genomeA.00989-15},
+      note    = {PMID: 26358591}
+    }
+
+- title: "Modified Proofreading PCR for Detection of Point Mutations, Insertions and Deletions Using a ddNTP-Blocked Primer"
+  authors: "Weiming Hao, Lujuan Fan, Qianqian Chen, Xiaoxiang Chen, Sichao Zhang, Ke Lan, Jian Lu, Chiyu Zhang"
+  venue: "PLoS One"
+  year: 2015
+  doi: "10.1371/journal.pone.0123468"
+  pmid: "25915410"
+  bibtex: |
+    @article{hao2015modified,
+      title   = {Modified Proofreading PCR for Detection of Point Mutations, Insertions and Deletions Using a ddNTP-Blocked Primer},
+      author  = {Hao, Weiming and Fan, Lujuan and Chen, Qianqian and Chen, Xiaoxiang and Zhang, Sichao and Lan, Ke and Lu, Jian and Zhang, Chiyu},
+      journal = {PLoS One},
+      year    = {2015},
+      volume  = {10},
+      number  = {4},
+      pages   = {e0123468},
+      doi     = {10.1371/journal.pone.0123468},
+      note    = {PMID: 25915410}
+    }
+
+- title: "Whole genome methylation array reveals the down-regulation of IGFBP6 and SATB2 by HIV-1"
+  authors: "Yinfeng Zhang, Sai-Kam Li, Kevin Yi Yang, Minghua Liu, Nelson Lee, Xian Tang, Hui Wang, Li Liu, Zhiwei Chen, Chiyu Zhang, Jianhua Wang, Stephen Kwok-Wing Tsui"
+  venue: "Sci Rep"
+  year: 2015
+  doi: "10.1038/srep10806"
+  pmid: "26039376"
+  bibtex: |
+    @article{zhang2015whole,
+      title   = {Whole genome methylation array reveals the down-regulation of IGFBP6 and SATB2 by HIV-1},
+      author  = {Zhang, Yinfeng and Li, Sai-Kam and Yi Yang, Kevin and Liu, Minghua and Lee, Nelson and Tang, Xian and Wang, Hui and Liu, Li and Chen, Zhiwei and Zhang, Chiyu and Wang, Jianhua and Kwok-Wing Tsui, Stephen},
+      journal = {Sci Rep},
+      year    = {2015},
+      volume  = {5},
+      pages   = {10806},
+      doi     = {10.1038/srep10806},
+      note    = {PMID: 26039376}
+    }
+
+- title: "Genetic variation of human respiratory syncytial virus among children with fever and respiratory symptoms in Shanghai, China, from 2009 to 2012"
+  authors: "Jia Liu, Yonglin Mu, Wei Dong, Fujia Yao, Lili Wang, Huajie Yan, Ke Lan, Chiyu Zhang"
+  venue: "Infect Genet Evol"
+  year: 2014
+  doi: "10.1016/j.meegid.2014.07.011"
+  pmid: "25046173"
+  bibtex: |
+    @article{liu2014genetic,
+      title   = {Genetic variation of human respiratory syncytial virus among children with fever and respiratory symptoms in Shanghai, China, from 2009 to 2012},
+      author  = {Liu, Jia and Mu, Yonglin and Dong, Wei and Yao, Fujia and Wang, Lili and Yan, Huajie and Lan, Ke and Zhang, Chiyu},
+      journal = {Infect Genet Evol},
+      year    = {2014},
+      volume  = {27},
+      pages   = {131-6},
+      doi     = {10.1016/j.meegid.2014.07.011},
+      note    = {PMID: 25046173}
+    }
+
+- title: "Persistent detection of avian influenza A/H7N9 virus among poultry in Huzhou City, China, in the summer of 2013"
+  authors: "Jiankang Han, Jia Liu, Lili Wang, Peng Zhang, Guangtao Liu, Ke Lan, Chiyu Zhang"
+  venue: "Int J Infect Dis"
+  year: 2014
+  doi: "10.1016/j.ijid.2014.01.020"
+  pmid: "25018091"
+  bibtex: |
+    @article{han2014persistent,
+      title   = {Persistent detection of avian influenza A/H7N9 virus among poultry in Huzhou City, China, in the summer of 2013},
+      author  = {Han, Jiankang and Liu, Jia and Wang, Lili and Zhang, Peng and Liu, Guangtao and Lan, Ke and Zhang, Chiyu},
+      journal = {Int J Infect Dis},
+      year    = {2014},
+      volume  = {26},
+      pages   = {72-5},
+      doi     = {10.1016/j.ijid.2014.01.020},
+      note    = {PMID: 25018091}
+    }
+
+- title: "Origin and outbreak of HIV-1 CRF55_01B among MSM in Shenzhen, China"
+  authors: "Jin Zhao, Wende Cai, Chenli Zheng, Zhengrong Yang, Ruolei Xin, Guilian Li, Xiaohui Wang, Lin Chen, Ping Zhong, Chiyu Zhang"
+  venue: "J Acquir Immune Defic Syndr"
+  year: 2014
+  doi: "10.1097/QAI.0000000000000144"
+  pmid: "24662297"
+  bibtex: |
+    @article{zhao2014origin,
+      title   = {Origin and outbreak of HIV-1 CRF55_01B among MSM in Shenzhen, China},
+      author  = {Zhao, Jin and Cai, Wende and Zheng, Chenli and Yang, Zhengrong and Xin, Ruolei and Li, Guilian and Wang, Xiaohui and Chen, Lin and Zhong, Ping and Zhang, Chiyu},
+      journal = {J Acquir Immune Defic Syndr},
+      year    = {2014},
+      volume  = {66},
+      number  = {3},
+      pages   = {e65-7},
+      doi     = {10.1097/QAI.0000000000000144},
+      note    = {PMID: 24662297}
+    }
+
+- title: "New method for the visual detection of human respiratory syncytial virus using reverse transcription loop-mediated amplification"
+  authors: "Yonglin Mu, Jiawei Zeng, Qianqian Chen, Jia Liu, Lili Wang, Fujia Yao, Meng Cui, Zhixiang He, Chiyu Zhang, Ming Xiao, Ke Lan"
+  venue: "J Virol Methods"
+  year: 2014
+  doi: "10.1016/j.jviromet.2014.06.005"
+  pmid: "24925133"
+  bibtex: |
+    @article{mu2014method,
+      title   = {New method for the visual detection of human respiratory syncytial virus using reverse transcription loop-mediated amplification},
+      author  = {Mu, Yonglin and Zeng, Jiawei and Chen, Qianqian and Liu, Jia and Wang, Lili and Yao, Fujia and Cui, Meng and He, Zhixiang and Zhang, Chiyu and Xiao, Ming and Lan, Ke},
+      journal = {J Virol Methods},
+      year    = {2014},
+      volume  = {206},
+      pages   = {84-8},
+      doi     = {10.1016/j.jviromet.2014.06.005},
+      note    = {PMID: 24925133}
+    }
+
+- title: "Th2-type inflammation under conditions of pre-existing chronic disease is associated with liver damage in patients with avian influenza H7N9 virus"
+  authors: "Jiankang Han, Na Zhang, Peng Zhang, Chunfu Yang, Meihua Jin, Juhao Yang, Xiaofang Wu, Guangtao Liu, Lei Ji, Chiyu Zhang, Dongming Zhou, Ke Lan, Qibin Leng"
+  venue: "Microbes Infect"
+  year: 2014
+  doi: "10.1016/j.micinf.2014.04.002"
+  pmid: "24769417"
+  bibtex: |
+    @article{han2014type,
+      title   = {Th2-type inflammation under conditions of pre-existing chronic disease is associated with liver damage in patients with avian influenza H7N9 virus},
+      author  = {Han, Jiankang and Zhang, Na and Zhang, Peng and Yang, Chunfu and Jin, Meihua and Yang, Juhao and Wu, Xiaofang and Liu, Guangtao and Ji, Lei and Zhang, Chiyu and Zhou, Dongming and Lan, Ke and Leng, Qibin},
+      journal = {Microbes Infect},
+      year    = {2014},
+      volume  = {16},
+      number  = {8},
+      pages   = {672-7},
+      doi     = {10.1016/j.micinf.2014.04.002},
+      note    = {PMID: 24769417}
+    }
+
+- title: "Clinical presentation and sequence analyses of HA and NA antigens of the novel H7N9 viruses"
+  authors: "Jiankang Han, Furong Niu, Meihua Jin, Lili Wang, Jia Liu, Peng Zhang, Bo Xie, Xiaofang Wu, Dong Wen, Lei Ji, Guangtao Liu, Zhongrong Yang, Chiyu Zhang, Dongming Zhou, Qibin Leng, Ke Lan"
+  venue: "Emerg Microbes Infect"
+  year: 2013
+  doi: "10.1038/emi.2013.28"
+  pmid: "26038463"
+  bibtex: |
+    @article{han2013clinical,
+      title   = {Clinical presentation and sequence analyses of HA and NA antigens of the novel H7N9 viruses},
+      author  = {Han, Jiankang and Niu, Furong and Jin, Meihua and Wang, Lili and Liu, Jia and Zhang, Peng and Xie, Bo and Wu, Xiaofang and Wen, Dong and Ji, Lei and Liu, Guangtao and Yang, Zhongrong and Zhang, Chiyu and Zhou, Dongming and Leng, Qibin and Lan, Ke},
+      journal = {Emerg Microbes Infect},
+      year    = {2013},
+      volume  = {2},
+      number  = {5},
+      pages   = {e23},
+      doi     = {10.1038/emi.2013.28},
+      note    = {PMID: 26038463}
+    }
+
+- title: "Translation of Pur-α is targeted by cellular miRNAs to modulate the differentiation-dependent susceptibility of monocytes to HIV-1 infection"
+  authors: "Chan-Juan Shen, Yan-Hui Jia, Ren-Rong Tian, Ming Ding, Chiyu Zhang, Jian-Hua Wang"
+  venue: "FASEB J"
+  year: 2012
+  doi: "10.1096/fj.12-209023"
+  pmid: "22835829"
+  bibtex: |
+    @article{shen2012translation,
+      title   = {Translation of Pur-α is targeted by cellular miRNAs to modulate the differentiation-dependent susceptibility of monocytes to HIV-1 infection},
+      author  = {Shen, Chan-Juan and Jia, Yan-Hui and Tian, Ren-Rong and Ding, Ming and Zhang, Chiyu and Wang, Jian-Hua},
+      journal = {FASEB J},
+      year    = {2012},
+      volume  = {26},
+      number  = {11},
+      pages   = {4755-64},
+      doi     = {10.1096/fj.12-209023},
+      note    = {PMID: 22835829}
+    }
+
+- title: "A new migration map of HIV-1 CRF07_BC in China: analysis of sequences from 12 provinces over a decade"
+  authors: "Zhefeng Meng, Ruolei Xin, Ping Zhong, Chiyu Zhang, Yassir F Abubakar, Jingyun Li, Wei Liu, Xiaoyan Zhang, Jianqing Xu"
+  venue: "PLoS One"
+  year: 2012
+  doi: "10.1371/journal.pone.0052373"
+  pmid: "23300654"
+  bibtex: |
+    @article{meng2012migration,
+      title   = {A new migration map of HIV-1 CRF07_BC in China: analysis of sequences from 12 provinces over a decade},
+      author  = {Meng, Zhefeng and Xin, Ruolei and Zhong, Ping and Zhang, Chiyu and Abubakar, Yassir F and Li, Jingyun and Liu, Wei and Zhang, Xiaoyan and Xu, Jianqing},
+      journal = {PLoS One},
+      year    = {2012},
+      volume  = {7},
+      number  = {12},
+      pages   = {e52373},
+      doi     = {10.1371/journal.pone.0052373},
+      note    = {PMID: 23300654}
+    }
+

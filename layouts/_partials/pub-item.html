@@ -10,10 +10,11 @@
       {{ with .year }}<span class="dot" aria-hidden="true">·</span><span>{{ . }}</span>{{ end }}
       {{ if .selected }}<span class="pill">{{ i18n "badge_selected" }}</span>{{ end }}
     </p>
-    {{ if or .pdf .doi .arxiv .code .html }}
+    {{ if or .pdf .doi .arxiv .code .html .pmid }}
     <div class="pub-links">
-      {{ with .pdf }}<a href="{{ . }}" target="_blank" rel="noopener">{{ i18n "link_pdf" }}</a>{{ end }}
       {{ with .doi }}<a href="https://doi.org/{{ . }}" target="_blank" rel="noopener">{{ i18n "link_doi" }}</a>{{ end }}
+      {{ with .pmid }}<a href="https://pubmed.ncbi.nlm.nih.gov/{{ . }}/" target="_blank" rel="noopener">{{ i18n "link_pubmed" }}</a>{{ end }}
+      {{ with .pdf }}<a href="{{ . }}" target="_blank" rel="noopener">{{ i18n "link_pdf" }}</a>{{ end }}
       {{ with .arxiv }}<a href="{{ . }}" target="_blank" rel="noopener">{{ i18n "link_arxiv" }}</a>{{ end }}
       {{ with .code }}<a href="{{ . }}" target="_blank" rel="noopener">{{ i18n "link_code" }}</a>{{ end }}
       {{ with .html }}<a href="{{ . }}" target="_blank" rel="noopener">{{ i18n "link_article" }}</a>{{ end }}

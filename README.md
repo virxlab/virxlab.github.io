@@ -52,19 +52,20 @@
 
 ```yaml
 - title: "论文标题（保留英文原题）"
-  authors: "Author A, Author B, <b>Chiyu Zhang*</b>"   # <b> 标本组作者，* 标通讯作者；没有作者就先省略这一行
+  authors: "Author A, Author B, Chiyu Zhang"   # 作者按原序、用逗号分隔；不加粗
   venue: "Journal Name"
   year: 2026
-  tags: [virome-discovery, virome-informatics]   # 可选，对应研究方向（见下）
+  tags: [viral-transmission-evolution, molecular-diagnostics]   # 可选，对应研究方向（见下）
   selected: true      # true 会进首页「精选论文」
   doi: "10.xxxx/xxxxx"     # 有 doi 时标题自动变链接
+  pmid: "12345678"         # PubMed 编号，页面自动生成 PubMed 链接
   pdf: "https://…"         # 可选
   code: "https://github.com/…"   # 可选
   bibtex: |
     @article{...}
 ```
 
-- `tags` 可填的方向 id：`virome-discovery`、`phage-biology`、`molecular-diagnostics`、`virome-informatics`（可以多个，也可以先不写）。
+- `tags` 可填的方向 id：`viral-transmission-evolution`（重要人类病毒的传播与进化）、`disease-virome-microbiome`（疾病病毒组及人体微生态）、`molecular-diagnostics`（分子诊断技术研发），可以填多个。
 - 没有的字段整行删掉，不要留空引号。
 - 首页只显示 `selected: true` 里最新的 3 篇。
 
@@ -77,7 +78,7 @@
 title: "课题组论文被 Nature Communications 接收"
 translationKey: "progress-2026-12-20"
 date: 2026-12-20
-area: "virome-discovery"     # 对应研究方向，会在卡片上显示方向标签
+area: "disease-virome-microbiome"     # 对应研究方向，会在卡片上显示方向标签
 brief: "一句话摘要，显示在列表页。"
 ---
 

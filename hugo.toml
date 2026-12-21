@@ -13,10 +13,10 @@ disableKinds = ["taxonomy", "term", "rss"]
   labShort = "VirX Lab"
   labName = "Virome and Molecular Diagnostics Laboratory"
   affiliation = "Shanghai Public Health Clinical Center, Fudan University"
-  email = "contact@virxlab.org"
+  email = "chiyu_zhang1999@163.com"
   github = "https://github.com/virxlab"
   wechatName = "VirX Lab"
-  address = "Shanghai Public Health Clinical Center, Fudan University, Shanghai, China"
+  address = "Shanghai Public Health Clinical Center, 2901 Caolang Highway, Jinshan District, Shanghai, China"
 
 [languages.en]
   contentDir = "content/en"
@@ -30,7 +30,7 @@ disableKinds = ["taxonomy", "term", "rss"]
     tagline = "We read the viral world — from metagenomic discovery to molecular diagnostics."
     description = "VirX Lab works on the transmission and evolution of important human viruses, disease virome and the human microbiome, and molecular diagnostics."
     previewText = "Preview build · sample content and placeholders — to be replaced before launch."
-    address = "Shanghai Public Health Clinical Center, Fudan University, Shanghai, China"
+    address = "Shanghai Public Health Clinical Center, 2901 Caolang Highway, Jinshan District, Shanghai, China"
     wechatName = "VirX Lab official account"
 
 [languages.zh]
@@ -45,5 +45,5 @@ disableKinds = ["taxonomy", "term", "rss"]
     tagline = "从病毒组学发现到分子诊断，读懂病毒与感染。"
     description = "VirX Lab（病毒组和分子诊断实验室）聚焦重要人类病毒的传播与进化、疾病病毒组及人体微生态、分子诊断技术研发。"
     previewText = "预览版 · 页面文字与数据为占位，正式上线前替换。"
-    address = "复旦大学附属上海市公共卫生临床中心，上海"
+    address = "上海市金山区漕廊公路2901号上海市公共卫生临床中心"
     wechatName = "VirX Lab 微信公众号"

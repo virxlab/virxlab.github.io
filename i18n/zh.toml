@@ -93,6 +93,8 @@ other = "原文"
 other = "课题组负责人"
 [group_faculty]
 other = "课题组教师"
+[group_research-assistant]
+other = "研究助理"
 [group_postdoc]
 other = "博士后"
 [group_phd]

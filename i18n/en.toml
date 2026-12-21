@@ -93,6 +93,8 @@ other = "Article"
 other = "Principal Investigator"
 [group_faculty]
 other = "Faculty"
+[group_research-assistant]
+other = "Research Assistants"
 [group_postdoc]
 other = "Postdoctoral researchers"
 [group_phd]

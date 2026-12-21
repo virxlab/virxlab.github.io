@@ -1,5 +1,6 @@
 # 成员数据：每新增一位成员，在对应分组下加一段即可。
-# group 可选：pi（负责人）/ faculty（课题组教师）/ postdoc（博士后）/ phd（博士生）/ master（硕士生）/ alumni（校友）
+# group 可选：pi（负责人）/ faculty（课题组教师）/ research-assistant（研究助理）/ postdoc（博士后）/ phd（博士生）/ master（硕士生）/ alumni（校友）
+# 同一位成员可以同时出现在两个分组：例如赵勇娟、曹乐既是研究助理、也是博士生，各写一段即可。
 # 不再需要的字段（interests / email / links / photo）可整行删除；
 # photo 填 static/images/people/ 下的文件名（如 "zhangchiyu.jpg"）。
 # 链接写法：
@@ -7,7 +8,7 @@
 #     scholar: "https://scholar.google.com/..."
 #     orcid: "https://orcid.org/0000-0000-0000-0000"
 #     github: "https://github.com/..."
-# 若某项信息暂不公开或未定，可留空/删除该字段；英文名为拼音暂译，可随时改。
+# 英文名为拼音暂译，可随时改。
 
 - group: pi
   name:
@@ -42,15 +43,35 @@
   initials: "宋"
   email: "ys02261059@163.com"
 
-- group: faculty
+- group: research-assistant
   name:
     en: "Yingying Ma"
     zh: "马英英"
   role:
-    en: "Assistant Professor"
+    en: "Assistant Researcher"
     zh: "助理研究员"
   initials: "马"
   email: "mayingying@shaphc.org"
+
+- group: research-assistant
+  name:
+    en: "Yongjuan Zhao"
+    zh: "赵勇娟"
+  role:
+    en: "Research Assistant"
+    zh: "研究助理"
+  initials: "赵"
+  email: "zhaoyongjuan@shaphc.org"
+
+- group: research-assistant
+  name:
+    en: "Le Cao"
+    zh: "曹乐"
+  role:
+    en: "Research Assistant"
+    zh: "研究助理"
+  initials: "曹"
+  email: "caole@shaphc.org"
 
 - group: postdoc
   name:
@@ -67,8 +88,8 @@
     en: "Yongjuan Zhao"
     zh: "赵勇娟"
   role:
-    en: "PhD student (in-service)"
-    zh: "在职博士研究生"
+    en: "PhD student"
+    zh: "博士研究生"
   initials: "赵"
   email: "zhaoyongjuan@shaphc.org"
 
@@ -77,8 +98,8 @@
     en: "Le Cao"
     zh: "曹乐"
   role:
-    en: "PhD student (in-service)"
-    zh: "在职博士研究生"
+    en: "PhD student"
+    zh: "博士研究生"
   initials: "曹"
   email: "caole@shaphc.org"
 

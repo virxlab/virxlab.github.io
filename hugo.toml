@@ -9,13 +9,13 @@ timeZone = "Asia/Shanghai"
 disableKinds = ["taxonomy", "term", "rss"]
 
 [params]
-  preview = true
+  preview = false
   labShort = "VirX Lab"
   labName = "Virome and Molecular Diagnostics Laboratory"
   affiliation = "Shanghai Public Health Clinical Center, Fudan University"
   email = "chiyu_zhang1999@163.com"
   github = "https://github.com/virxlab"
-  wechatName = "VirX Lab"
+  wechatName = "VironInsight"
   address = "Shanghai Public Health Clinical Center, 2901 Caolang Highway, Jinshan District, Shanghai, China"
 
 [languages.en]
@@ -31,7 +31,7 @@ disableKinds = ["taxonomy", "term", "rss"]
     description = "VirX Lab works on the transmission and evolution of important human viruses, disease virome and the human microbiome, and molecular diagnostics."
     previewText = "Preview build · sample content and placeholders — to be replaced before launch."
     address = "Shanghai Public Health Clinical Center, 2901 Caolang Highway, Jinshan District, Shanghai, China"
-    wechatName = "VirX Lab official account"
+    wechatName = "VironInsight"
 
 [languages.zh]
   contentDir = "content/zh"
@@ -46,4 +46,4 @@ disableKinds = ["taxonomy", "term", "rss"]
     description = "VirX Lab（病毒组和分子诊断实验室）聚焦重要人类病毒的传播与进化、疾病病毒组及人体微生态、分子诊断技术研发。"
     previewText = "预览版 · 页面文字与数据为占位，正式上线前替换。"
     address = "上海市金山区漕廊公路2901号上海市公共卫生临床中心"
-    wechatName = "VirX Lab 微信公众号"
+    wechatName = "VironInsight"

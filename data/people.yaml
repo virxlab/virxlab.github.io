@@ -123,6 +123,15 @@
 
 - group: master
   name:
+    en: "Hongjun Chen"
+    zh: "陈宏骏"
+  role:
+    en: "Master's student"
+    zh: "硕士研究生"
+  initials: "陈"
+
+- group: master
+  name:
     en: "Xuanliang Zhang"
     zh: "张轩靓"
   role:

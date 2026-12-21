@@ -1,7 +1,5 @@
 # 成员数据：每新增一位成员，在对应分组下加一段即可。
-# group 可选：pi / faculty / postdoc / phd / master / alumni
-# 标了 sample: true 的条目是占位示例，只会在预览模式显示，上线后自动隐藏；
-# 填真实成员时把 sample 那行删掉即可（或直接替换整段）。
+# group 可选：pi（负责人）/ faculty（课题组教师）/ postdoc（博士后）/ phd（博士生）/ master（硕士生）/ alumni（校友）
 # 不再需要的字段（interests / email / links / photo）可整行删除；
 # photo 填 static/images/people/ 下的文件名（如 "zhangchiyu.jpg"）。
 # 链接写法：
@@ -9,6 +7,7 @@
 #     scholar: "https://scholar.google.com/..."
 #     orcid: "https://orcid.org/0000-0000-0000-0000"
 #     github: "https://github.com/..."
+# 若某项信息暂不公开或未定，可留空/删除该字段；英文名为拼音暂译，可随时改。
 
 - group: pi
   name:
@@ -21,6 +20,7 @@
     en: "Virome · Molecular diagnostics"
     zh: "病毒组学 · 分子诊断"
   initials: "张"
+  email: "chiyu_zhang1999@163.com"
 
 - group: faculty
   name:
@@ -30,81 +30,117 @@
     en: "Associate Professor · Master's supervisor"
     zh: "副研究员 · 硕士生导师"
   initials: "李"
+  email: "alphaleeyp@hotmail.com"
+
+- group: faculty
+  name:
+    en: "Zhigang Song"
+    zh: "宋志刚"
+  role:
+    en: "Associate Professor"
+    zh: "副研究员"
+  initials: "宋"
+  email: "ys02261059@163.com"
+
+- group: faculty
+  name:
+    en: "Yingying Ma"
+    zh: "马英英"
+  role:
+    en: "Assistant Professor"
+    zh: "助理研究员"
+  initials: "马"
+  email: "mayingying@shaphc.org"
 
 - group: postdoc
-  sample: true
   name:
-    en: "Postdoc name (to be added)"
-    zh: "博士后姓名（待补充）"
+    en: "Yakhouba Kane"
+    zh: "Yakhouba Kane"
   role:
     en: "Postdoctoral researcher"
     zh: "博士后"
-  interests:
-    en: "Gut virome · Bacteriophage isolation"
-    zh: "肠道病毒组 · 噬菌体分离"
-  initials: "PD"
+  initials: "YK"
+  email: "yalem9285@outlook.com"
 
 - group: phd
-  sample: true
   name:
-    en: "PhD student A (to be added)"
-    zh: "博士生 A（待补充）"
+    en: "Yongjuan Zhao"
+    zh: "赵勇娟"
   role:
-    en: "PhD student · since 2025"
-    zh: "博士研究生 · 2025 级"
-  interests:
-    en: "Long-read metagenomics · Novel virus discovery"
-    zh: "长读长宏基因组 · 新病毒发现"
-  initials: "A"
+    en: "PhD student (in-service)"
+    zh: "在职博士研究生"
+  initials: "赵"
+  email: "zhaoyongjuan@shaphc.org"
 
 - group: phd
-  sample: true
   name:
-    en: "PhD student B (to be added)"
-    zh: "博士生 B（待补充）"
+    en: "Le Cao"
+    zh: "曹乐"
   role:
-    en: "PhD student · since 2025"
-    zh: "博士研究生 · 2025 级"
-  interests:
-    en: "CRISPR diagnostics · Point-of-care testing"
-    zh: "CRISPR 诊断 · 即时检测"
-  initials: "B"
+    en: "PhD student (in-service)"
+    zh: "在职博士研究生"
+  initials: "曹"
+  email: "caole@shaphc.org"
+
+- group: phd
+  name:
+    en: "Kaicheng Gao"
+    zh: "高开成"
+  role:
+    en: "PhD student"
+    zh: "博士研究生"
+  initials: "高"
 
 - group: master
-  sample: true
   name:
-    en: "Master's student A (to be added)"
-    zh: "硕士生 A（待补充）"
+    en: "Zhengyang Han"
+    zh: "韩正洋"
   role:
-    en: "Master's student · since 2026"
-    zh: "硕士研究生 · 2026 级"
-  interests:
-    en: "Virome bioinformatics · Pipeline development"
-    zh: "病毒组生物信息 · 分析流程开发"
-  initials: "A"
+    en: "Master's student"
+    zh: "硕士研究生"
+  initials: "韩"
 
 - group: master
-  sample: true
   name:
-    en: "Master's student B (to be added)"
-    zh: "硕士生 B（待补充）"
+    en: "Xuanliang Zhang"
+    zh: "张轩靓"
   role:
-    en: "Master's student · since 2026"
-    zh: "硕士研究生 · 2026 级"
-  interests:
-    en: "Phage–host interactions · Microbial genomics"
-    zh: "噬菌体与宿主互作 · 微生物基因组学"
-  initials: "B"
+    en: "Master's student (joint training)"
+    zh: "硕士研究生 · 联合培养"
+  initials: "张"
 
-- group: alumni
-  sample: true
+- group: master
   name:
-    en: "Alumni name (to be added)"
-    zh: "校友姓名（待补充）"
+    en: "Ziyan Wang"
+    zh: "王紫嫣"
   role:
-    en: "Former PhD student · now at (to be added)"
-    zh: "博士毕业生 · 现就职于（待补充）"
-  interests:
-    en: "Thesis: Phage communities in the human gut"
-    zh: "博士论文：人体肠道噬菌体群落"
-  initials: "AL"
+    en: "Master's student (joint training)"
+    zh: "硕士研究生 · 联合培养"
+  initials: "王"
+
+- group: master
+  name:
+    en: "Jiadong Liu"
+    zh: "刘家东"
+  role:
+    en: "Master's student (joint training)"
+    zh: "硕士研究生 · 联合培养"
+  initials: "刘"
+
+- group: master
+  name:
+    en: "Wen Du"
+    zh: "杜文"
+  role:
+    en: "Master's student (joint training)"
+    zh: "硕士研究生 · 联合培养"
+  initials: "杜"
+
+- group: master
+  name:
+    en: "Zhixiang Bai"
+    zh: "拜志翔"
+  role:
+    en: "Master's student (joint training)"
+    zh: "硕士研究生 · 联合培养"
+  initials: "拜"
